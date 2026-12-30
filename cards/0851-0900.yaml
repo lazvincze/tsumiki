@@ -86,7 +86,7 @@
   meaning: line
   sentence: ここに{線[せん]}を引[ひ]いて。
   translation: Draw a line here.
-  voice: female
+  voice: mature-female
   sentence_accent: ココニセ＼ンオ ヒイテ
 
 - id: tantou
@@ -125,7 +125,7 @@
   meaning: moon; month
   sentence: "{月[つき]}がきれいだね。"
   translation: The moon's beautiful, isn't it?
-  voice: mature-male
+  voice: female
 
 - id: noboru
   word: 登[のぼ]る
@@ -292,7 +292,7 @@
   meaning: to become empty, to get less crowded
   sentence: お腹[なか]{すいた}！
   translation: I'm hungry!
-  voice: male
+  voice: mature-female
   accent: 0
   note: Also written 空く, which can be read あく ("to become free") as well.
   sentence_note: お腹がすく means "to get hungry".

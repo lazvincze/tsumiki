@@ -216,7 +216,7 @@
   meaning: how many (small things)
   sentence: "{何個[なんこ]}要[い]る？"
   translation: How many do you need?
-  voice: female
+  voice: male
   note: "個 is an alternative to 一つ, 二つ for small things: 一個 (いっこ), 二個 (にこ)."
 
 - id: tatoeba

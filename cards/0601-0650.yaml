@@ -185,7 +185,7 @@
   meaning: hospital, clinic
   sentence: "{病院[びょういん]}には行[い]ったの？"
   translation: Did you go to the hospital?
-  voice: male
+  voice: mature-female
 
 - id: tochuu
   word: 途中[とちゅう]

@@ -37,7 +37,7 @@
   meaning: to play (piano, guitar …)
   sentence: どんな曲[きょく]{弾[ひ]く}の？
   translation: What kind of music do you play?
-  voice: mature-male
+  voice: mature-female
 
 - id: nebusoku
   word: 寝不足[ねぶそく]
@@ -77,14 +77,14 @@
   meaning: to have, to keep (a pet)
   sentence: 何[なに]か{飼[か]ってる}？
   translation: Do you have any pets?
-  voice: mature-female
+  voice: male
 
 - id: kabe
   word: 壁[かべ]
   meaning: wall
   sentence: "{壁[かべ]}に何[なに]か書[か]いてあるよ。"
   translation: There's something written on the wall.
-  voice: mature-male
+  voice: mature-female
   sentence_note: "〜てある means that someone has done something and it is still that way: 書いてある, \"is written\"."
 
 - id: jishin
@@ -368,7 +368,7 @@
   meaning: tongue
   sentence: さっきのお茶[ちゃ]で、{舌[した]}やけどした。
   translation: I burned my tongue on that tea.
-  voice: mature-male
+  voice: mature-female
   sentence_accent: サ＼ッキノ オチャデ シタ ヤケドシタ
   note: 猫舌 (ねこじた) is someone who cannot eat or drink hot things.
 

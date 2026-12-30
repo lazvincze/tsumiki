@@ -28,7 +28,7 @@
   meaning: Japanese (as a school subject)
   sentence: "{国語[こくご]}の先生[せんせい]、怖[こわ]かったなあ。"
   translation: Our Japanese teacher was scary.
-  voice: mature-female
+  voice: male
   note: The language as learned by foreigners is 日本語.
 
 - id: nedan
@@ -145,7 +145,7 @@
   meaning: girl (often at school); women's (in sports)
   sentence: "{女子[じょし]}は何人[なんにん]いるの？"
   translation: How many girls are there?
-  voice: female
+  voice: mature-female
   sentence_accent: ジョ＼シワ ナ＼ンニン イル＼ノ
 
 - id: aisu
@@ -228,7 +228,7 @@
   meaning: character, letter; handwriting
   sentence: "{字[じ]}がきれいですね。"
   translation: You have beautiful handwriting.
-  voice: mature-male
+  voice: mature-female
 
 - id: ofuro
   word: お風呂[ふろ]

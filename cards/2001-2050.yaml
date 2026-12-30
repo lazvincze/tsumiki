@@ -61,7 +61,7 @@
   meaning: line, row
   sentence: これ、何[なん]の{列[れつ]}ですか？
   translation: What is this line for?
-  voice: male
+  voice: mature-male
 
 - id: genkan
   word: 玄関[げんかん]
@@ -214,7 +214,7 @@
   meaning: living long
   sentence: "{長生[ながい]き}してね、おばあちゃん。"
   translation: Live a long life, Grandma.
-  voice: female
+  voice: male
 
 - id: ningyou
   word: 人形[にんぎょう]

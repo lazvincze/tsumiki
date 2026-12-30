@@ -225,7 +225,7 @@
   sentence: なんでこの{学校[がっこう]}にしたの？
   translation: Why did you choose this school?
   source: tatoeba:10987716
-  voice: female
+  voice: male
 
 - id: itsutsu
   word: 五[いつ]つ
@@ -321,7 +321,7 @@
   meaning: to attach, to put on; to turn on
   sentence: これ、どこに{つける}の？
   translation: Where do I attach this?
-  voice: mature-male
+  voice: mature-female
   note: Also written 付ける.
 
 - id: dotchi

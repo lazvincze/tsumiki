@@ -104,7 +104,7 @@
   meaning: well then, in that case
   sentence: "{じゃあ}、もう行[い]くね。"
   translation: Well then, I'm off.
-  voice: female
+  voice: male
   sentence_note: When you say what you are going to do, ね makes it sound softer.
 
 - id: nande
@@ -385,7 +385,7 @@
   meaning: to buy
   sentence: それ、どこで{買[か]った}の？
   translation: Where did you buy that?
-  voice: mature-male
+  voice: male
 
 - id: hachi
   word: 八[はち]

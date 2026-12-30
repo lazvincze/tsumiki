@@ -26,7 +26,7 @@
   meaning: to kill (time); to crush, to squash
   sentence: カフェで時間[じかん]を{潰[つぶ]してた}。
   translation: I was killing time at a café.
-  voice: female
+  voice: male
 
 - id: sasaeru
   word: 支[ささ]える
@@ -321,7 +321,7 @@
   meaning: late at night
   sentence: "{深夜[しんや]}のラーメンは最高[さいこう]だね。"
   translation: Late-night ramen is the best.
-  voice: mature-male
+  voice: mature-female
 
 - id: chichioya
   word: 父親[ちちおや]

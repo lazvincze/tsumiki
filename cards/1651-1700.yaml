@@ -69,7 +69,7 @@
   meaning: humidity, damp
   sentence: 日本[にほん]の夏[なつ]、{湿気[しっけ]}すごいね。
   translation: Japanese summers are so humid.
-  voice: mature-female
+  voice: female
 
 - id: kashikomarimashita
   word: かしこまりました
@@ -336,7 +336,7 @@
   meaning: vinegar
   sentence: お{酢[す]}を少[すこ]し入[い]れると美味[おい]しいよ。
   translation: It's good if you add a little vinegar.
-  voice: mature-female
+  voice: male
 
 - id: seichou
   word: 成長[せいちょう]

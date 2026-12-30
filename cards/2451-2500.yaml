@@ -142,7 +142,7 @@
   meaning: score, marks
   sentence: テストの{点数[てんすう]}、どうだった？
   translation: How was your test score?
-  voice: female
+  voice: male
 
 - id: pekopeko
   word: ペコペコ

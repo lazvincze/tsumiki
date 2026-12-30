@@ -5,7 +5,7 @@
   sentence: "{死[し]んだら}どうなるんだろう？"
   translation: What happens when we die?
   source: tatoeba:8584542
-  voice: female
+  voice: mature-male
   sentence_note: だろう with a question word means "I wonder …".
 
 - id: basu
@@ -248,7 +248,7 @@
   meaning: young
   sentence: いえいえ、もう{若[わか]くない}ですよ。
   translation: Oh no, I'm not that young anymore.
-  voice: mature-female
+  voice: mature-male
   sentence_accent: イ＼エ イ＼エ モ＼オ ワカ＼クナイデスヨ
   sentence_note: いえいえ is a modest answer to a compliment.
 
@@ -290,7 +290,7 @@
   meaning: strange, odd; funny
   sentence: なんか{おかしくない}？
   translation: Isn't something a bit off?
-  voice: male
+  voice: mature-male
   sentence_accent: ナ＼ンカ オカシ＼クナイ
 
 - id: yoru

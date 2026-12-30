@@ -25,7 +25,7 @@
   meaning: cheering on, rooting for, support
   sentence: "{応援[おうえん]}してるよ！"
   translation: I'm rooting for you!
-  voice: mature-male
+  voice: mature-female
 
 - id: kigaau
   word: 気[き]が合[あ]う
@@ -266,7 +266,7 @@
   meaning: no smoking; quitting smoking
   sentence: ここは{禁煙[きんえん]}ですよ。
   translation: It's no smoking here.
-  voice: male
+  voice: mature-female
 
 - id: honmono
   word: 本物[ほんもの]
@@ -296,7 +296,7 @@
   meaning: both hands
   sentence: "{両手[りょうて]}で持[も]ってね。"
   translation: Hold it with both hands.
-  voice: mature-male
+  voice: mature-female
 
 - id: yogoreru
   word: 汚[よご]れる

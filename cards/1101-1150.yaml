@@ -126,7 +126,7 @@
   meaning: a bit more than usual, on the generous side
   sentence: ちょっと{多[おお]め}に作[つく]ったよ。
   translation: I made a little extra.
-  voice: mature-female
+  voice: female
   note: "め after an adjective means \"on the ... side\": 少なめ, 大きめ, 早め."
 
 - id: shouchuu
@@ -367,7 +367,7 @@
   meaning: culture
   sentence: "{文化[ぶんか]}の違[ちが]いだね。"
   translation: That's a cultural difference.
-  voice: mature-male
+  voice: mature-female
 
 - id: kawa-skin
   word: 皮[かわ]

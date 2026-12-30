@@ -20,7 +20,7 @@
   meaning: to give birth to
   sentence: うちの猫[ねこ]が子供[こども]を{産[う]んだ}の。
   translation: Our cat had kittens.
-  voice: mature-female
+  voice: female
 
 - id: shuukan-habit
   word: 習慣[しゅうかん]
@@ -262,6 +262,7 @@
   sentence: この近[ちか]くにいい{バー}があるよ。
   translation: There's a good bar near here.
   voice: male
+  accent: 1
 
 - id: pasuta
   word: パスタ

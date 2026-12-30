@@ -272,7 +272,7 @@
   meaning: (my) older brother
   sentence: はい、{兄[あに]}が一人[ひとり]います。
   translation: Yes, I have one older brother.
-  voice: male
+  voice: mature-female
 
 - id: shiai
   word: 試合[しあい]
@@ -357,7 +357,7 @@
   meaning: to gain weight, to get fat
   sentence: お菓子[かし]ばかり食[た]べてると{太[ふと]る}よ。
   translation: You'll gain weight if you eat nothing but sweets.
-  voice: male
+  voice: mature-male
   sentence_note: ばかり after a word means "nothing but" or "all the time".
 
 - id: kiro

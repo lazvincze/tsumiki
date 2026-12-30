@@ -22,7 +22,7 @@
   sentence: リンゴ、{剥[む]いて}くれる？
   translation: Can you peel an apple for me?
   source: tatoeba:10557749
-  voice: mature-female
+  voice: mature-male
 
 - id: awa
   word: 泡[あわ]
@@ -298,7 +298,7 @@
   meaning: match, contest (to see who wins)
   sentence: じゃあ、{勝負[しょうぶ]}しよう！
   translation: All right, let's see who wins!
-  voice: female
+  voice: mature-female
 
 - id: pasupooto
   word: パスポート

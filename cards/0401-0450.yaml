@@ -30,7 +30,7 @@
   sentence: 下[した]の名前[なまえ]で{呼[よ]んで}いい？
   translation: Can I call you by your first name?
   source: tatoeba:11635293
-  voice: female
+  voice: mature-female
   sentence_accent: シタノ ナマエデ ヨンデイ＼イ
   sentence_note: 下の名前 means "first name".
 
@@ -292,7 +292,7 @@
   meaning: dinner (literally "night meal")
   sentence: "{晩[ばん]ご飯[はん]}、もうできたよ。"
   translation: Dinner's ready.
-  voice: mature-female
+  voice: mature-male
   note: 夕飯 (ゆうはん) means the same. 晩 is evening or night, but on its own 夜 is more common.
 
 - id: sumu

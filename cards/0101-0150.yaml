@@ -85,7 +85,7 @@
   meaning: feeling, mind, mood (used in many phrases)
   sentence: 今[いま]は食[た]べる{気[き]}がしないな。
   translation: I don't feel like eating now.
-  voice: male
+  voice: mature-female
   sentence_accent: イ＼マワ タベ＼ルキガシナイナ
   sentence_note: な or なあ at the end shows that you are thinking aloud.
 
@@ -94,7 +94,7 @@
   meaning: half past; half
   sentence: もう三時[さんじ]{半[はん]}だよ。
   translation: It's already half past three.
-  voice: mature-female
+  voice: mature-male
   note: "Also added to other amounts: 一時間半 (an hour and a half). On its own, half of something is 半分 (はんぶん)."
 
 - id: amari

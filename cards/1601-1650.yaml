@@ -37,7 +37,7 @@
   meaning: screen (phone, TV, computer)
   sentence: "{画面[がめん]}が暗[くら]くて見[み]えない。"
   translation: The screen's too dark to see.
-  voice: mature-male
+  voice: mature-female
 
 - id: kitai
   word: 期待[きたい]
@@ -107,7 +107,7 @@
   meaning: bus stop
   sentence: "{バス停[てい]}まで一緒[いっしょ]に行[い]くよ。"
   translation: I'll walk you to the bus stop.
-  voice: mature-female
+  voice: female
 
 - id: hamu
   word: ハム
@@ -147,7 +147,7 @@
   meaning: unnecessary, uncalled for; all the more
   sentence: "{余計[よけい]}なこと言[い]わないでよ。"
   translation: Don't go saying unnecessary things.
-  voice: mature-female
+  voice: female
 
 - id: uketsuke
   word: 受付[うけつけ]
@@ -219,7 +219,7 @@
   meaning: incident, (criminal) case
   sentence: 昨日[きのう]の{事件[じけん]}、ニュースで見[み]た？
   translation: Did you see yesterday's incident on the news?
-  voice: female
+  voice: mature-male
 
 - id: suupu
   word: スープ

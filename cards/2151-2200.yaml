@@ -67,7 +67,7 @@
   meaning: clothes (Western-style)
   sentence: "{洋服[ようふく]}を買[か]いに行[い]きたいな。"
   translation: I want to go clothes shopping.
-  voice: female
+  voice: mature-female
 
 - id: touchaku
   word: 到着[とうちゃく]
@@ -325,7 +325,7 @@
   sentence: プレゼント用[よう]に{包[つつ]んで}ください。
   translation: Could you gift wrap it?
   source: tatoeba:196916
-  voice: male
+  voice: mature-male
   sentence_note: "用 (よう) after a noun means \"for\": プレゼント用に, \"as a present\"."
 
 - id: akubi

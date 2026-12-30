@@ -198,7 +198,7 @@
   meaning: venue
   sentence: "{会場[かいじょう]}まで歩[ある]いて行[い]けますか？"
   translation: Can I walk to the venue?
-  voice: female
+  voice: mature-male
   accent: 0
 
 - id: kayou

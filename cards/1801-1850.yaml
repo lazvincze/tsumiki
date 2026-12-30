@@ -195,7 +195,7 @@
   meaning: evacuation, taking shelter
   sentence: 早[はや]く{避難[ひなん]}してください！
   translation: Please evacuate immediately!
-  voice: mature-male
+  voice: mature-female
 
 - id: hatake
   word: 畑[はたけ]
@@ -217,7 +217,7 @@
   meaning: party (celebration)
   sentence: "{パーティー}に誘[さそ]われたんだけど、行[い]く？"
   translation: I got invited to a party. Want to go?
-  voice: female
+  voice: mature-female
 
 - id: kagu
   word: 家具[かぐ]

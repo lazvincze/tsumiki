@@ -173,7 +173,7 @@
   meaning: schedule, dates
   sentence: はい、{日程[にってい]}は大丈夫[だいじょうぶ]です。
   translation: Yes, those dates work for me.
-  voice: female
+  voice: mature-male
 
 - id: nenrei
   word: 年齢[ねんれい]

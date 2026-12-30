@@ -220,7 +220,7 @@
   meaning: afternoon, p.m.
   sentence: "{午後[ごご]}から雨[あめ]だって。"
   translation: They say it's going to rain starting in the afternoon.
-  voice: mature-female
+  voice: male
   sentence_note: "だって at the end passes on what you heard: \"they say …\"."
 
 - id: sotsugyou
@@ -346,7 +346,7 @@
   meaning: super, really (slang, like めっちゃ)
   sentence: "{超[ちょう]}楽[たの]しかった！"
   translation: It was super fun!
-  voice: female
+  voice: male
 
 - id: makeru
   word: 負[ま]ける

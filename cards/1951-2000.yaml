@@ -142,7 +142,7 @@
   meaning: stick, pole
   sentence: その{棒[ぼう]}、何[なに]に使[つか]うの？
   translation: What do you use that stick for?
-  voice: mature-male
+  voice: male
 
 - id: tango
   word: 単語[たんご]
@@ -264,7 +264,7 @@
   meaning: bed
   sentence: "{ベッド}で寝[ね]てもいいよ。"
   translation: You can sleep in the bed.
-  voice: female
+  voice: mature-female
   sentence_accent: ベ＼ッドデ ネテ＼モ イ＼イヨ
 
 - id: shouchi
@@ -349,7 +349,7 @@
   meaning: anime
   sentence: はい、{アニメ}で覚[おぼ]えました。
   translation: Yes, I learned it from anime.
-  voice: female
+  voice: male
 
 - id: unagi
   word: うなぎ

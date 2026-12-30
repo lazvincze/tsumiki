@@ -12,7 +12,7 @@
   meaning: to skip (class, work), to slack off
   sentence: 昨日[きのう]、授業[じゅぎょう]{サボった}でしょ？
   translation: You skipped class yesterday, didn't you?
-  voice: female
+  voice: mature-female
 
 - id: hade
   word: 派手[はで]
@@ -167,7 +167,7 @@
   meaning: width
   sentence: ドアの{幅[はば]}、測[はか]っといて。
   translation: Measure the width of the door.
-  voice: female
+  voice: male
   sentence_accent: ド＼アノ ハバ ハカ＼ットイテ
 
 - id: shuuden
@@ -189,7 +189,7 @@
   meaning: sumo
   sentence: おじいちゃん、また{相撲[すもう]}見[み]てる。
   translation: Grandpa's watching sumo again.
-  voice: female
+  voice: mature-male
 
 - id: doku
   word: どく
@@ -384,4 +384,4 @@
   meaning: dishes, tableware
   sentence: "{食器[しょっき]}、足[た]りるかな。"
   translation: I wonder if we have enough dishes.
-  voice: mature-female
+  voice: mature-male

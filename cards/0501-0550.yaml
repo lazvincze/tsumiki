@@ -48,7 +48,7 @@
   meaning: appearance, outfit; pose
   sentence: その{格好[かっこう]}で行[い]くの？
   translation: Are you going dressed like that?
-  voice: male
+  voice: mature-male
   accent: 0
   note: かっこいい comes from 格好いい.
 
@@ -101,7 +101,7 @@
   meaning: book
   sentence: この{本[ほん]}、面白[おもしろ]かったよ。
   translation: This book was interesting.
-  voice: mature-male
+  voice: male
   note: "Books are counted with 冊 (さつ): 一冊 (いっさつ), 二冊 (にさつ)."
 
 - id: daibu

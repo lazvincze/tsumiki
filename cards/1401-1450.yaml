@@ -42,14 +42,14 @@
   meaning: apple
   sentence: この{リンゴ}、甘[あま]いね。
   translation: This apple is sweet.
-  voice: female
+  voice: mature-male
 
 - id: shi
   word: 市[し]
   meaning: city (as an administration)
   sentence: これ、{市[し]}のイベントなんだよ。
   translation: This is an event run by the city.
-  voice: female
+  voice: male
 
 - id: kachi
   word: 価値[かち]
@@ -280,7 +280,7 @@
   meaning: writing, text, sentences
   sentence: この{文章[ぶんしょう]}、誰[だれ]が書[か]いたの？
   translation: Who wrote this text?
-  voice: female
+  voice: mature-male
 
 - id: tenkiyohou
   word: 天気予報[てんきよほう]

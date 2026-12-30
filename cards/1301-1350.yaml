@@ -270,7 +270,7 @@
   meaning: squid
   sentence: "{イカ}は焼[や]いても美味[おい]しいよ。"
   translation: Squid is good grilled, too.
-  voice: female
+  voice: mature-male
 
 - id: tsumaranai
   word: つまらない
@@ -292,7 +292,7 @@
   meaning: use, making use of (a service or facility)
   sentence: ご{利用[りよう]}ありがとうございます。
   translation: Thank you for using our service.
-  voice: mature-male
+  voice: mature-female
 
 - id: kurou
   word: 苦労[くろう]
@@ -341,7 +341,7 @@
   meaning: soccer
   sentence: "{サッカー}って何人[なんにん]でやるの？"
   translation: How many players does it take to play soccer?
-  voice: female
+  voice: mature-female
   sentence_accent: サ＼ッカアッテ ナ＼ンニンデ ヤル＼ノ
 
 - id: shatsu

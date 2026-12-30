@@ -170,7 +170,7 @@
   meaning: time limit, deadline (how long something is valid or allowed)
   sentence: "{期限[きげん]}はいつまで？"
   translation: When's the deadline?
-  voice: female
+  voice: male
 
 - id: panda
   word: パンダ
@@ -237,7 +237,7 @@
   meaning: Japanese-style inn
   sentence: 温泉[おんせん]がある{旅館[りょかん]}に泊[と]まりたい。
   translation: I want to stay at an inn with hot springs.
-  voice: male
+  voice: female
 
 - id: dezaato
   word: デザート

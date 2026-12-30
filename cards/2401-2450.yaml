@@ -27,7 +27,7 @@
   sentence: 自分[じぶん]の{ペース}でやればいいよ。
   translation: Just do it at your own pace.
   source: tatoeba:10032547
-  voice: mature-male
+  voice: mature-female
 
 - id: iwakan
   word: 違和感[いわかん]
@@ -50,7 +50,7 @@
   meaning: imitating, copying
   sentence: 私[わたし]の{真似[まね]}しないでよ。
   translation: Stop copying me.
-  voice: female
+  voice: mature-female
 
 - id: kasanaru
   word: 重[かさ]なる

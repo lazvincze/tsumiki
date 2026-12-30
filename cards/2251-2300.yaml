@@ -134,7 +134,7 @@
   meaning: website
   sentence: この{サイト}、使[つか]いやすいよ。
   translation: This site is easy to use.
-  voice: mature-male
+  voice: female
   sentence_note: やすい after a verb stem means "easy to ...". The opposite is にくい.
 
 - id: shikumi
@@ -225,7 +225,7 @@
   meaning: discovery
   sentence: いいカフェ{発見[はっけん]}！
   translation: Found a great café!
-  voice: female
+  voice: male
   sentence_accent: イ＼イ カ＼フェ ハッケン
 
 - id: toshiue
@@ -313,7 +313,7 @@
   meaning: power outage, blackout
   sentence: え、{停電[ていでん]}？真[ま]っ暗[くら]じゃん。
   translation: A power outage? It's pitch dark.
-  voice: male
+  voice: mature-male
 
 - id: raion
   word: ライオン

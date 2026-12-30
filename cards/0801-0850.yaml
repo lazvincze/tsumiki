@@ -317,7 +317,7 @@
   meaning: husband (casual)
   sentence: "{旦那[だんな]}さんは元気[げんき]？"
   translation: How's your husband?
-  voice: mature-female
+  voice: mature-male
 
 - id: soredemo
   word: それでも
@@ -348,6 +348,7 @@
   sentence: "{一生[いっしょう]}忘[わす]れないよ。"
   translation: I'll never forget it as long as I live.
   voice: mature-male
+  accent: 0
 
 - id: kioku
   word: 記憶[きおく]

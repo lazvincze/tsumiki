@@ -19,7 +19,7 @@
   meaning: to mind, to care about
   sentence: 私[わたし]は{構[かま]わない}よ。
   translation: I don't mind.
-  voice: mature-female
+  voice: female
 
 - id: tera
   word: 寺[てら]
@@ -222,7 +222,7 @@
   meaning: Obon (mid-August holiday honoring one's ancestors)
   sentence: "{お盆[ぼん]}には実家[じっか]に帰[かえ]ります。"
   translation: I'm going back to my parents' home for Obon.
-  voice: female
+  voice: male
 
 - id: shiawase
   word: 幸[しあわ]せ
