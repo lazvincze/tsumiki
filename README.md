@@ -175,8 +175,9 @@ The tool checks that:
 
 - the engine reads each text exactly as the card's readings say,
 - each word has the pitch accent given in the UniDic dictionary,
-- speech recognition understands each clip twice. If not, the clip is recorded again,
-  up to 12 times, also from the kana spelling and a little slower.
+- speech recognition understands each clip every time, also when it is played a little
+  slower and faster. If not, the clip is recorded again, up to 12 times, also from the
+  kana spelling and a little slower.
 
 The accent of sentences is not checked, and the engine sometimes gets it wrong (お母さん,
 食べたい, もう一つ). Correct it with `sentence_accent`: the whole sentence as it sounds, in

@@ -48,6 +48,10 @@ LONGER = {"ううん": "うううん", "うーん": "うーーん", "いいえ(?
           "^封筒$": "ふうとおう", "^会場$": "かいじょおう", "^両替$": "りょおうがえ", "^姪$": "めえい", "^吸う$": "すうう",
           "^スキー$": "スキーー", "^サッカー$": "サッカーー", "^ラッキー$": "ラッキーー", "あけまして": "明けまして"}
 LOUDNESS = 0.1  # same average level for every clip
+# How speech recognition listens: speed, and samples of silence before and after the clip. A flaw that it guesses
+# correctly at one speed, such as わ-r-いなか for は田舎, often shows at another one.
+CONDITIONS = ((1, 8000, 8000), (1, 4000, 2400), (1, 2400, 8000), (0.88, 4000, 2400), (0.88, 2400, 8000),
+              (1.14, 4000, 2400), (1.14, 2400, 8000))
 VOWELS = {kana: vowel for vowel, row in {
     "ア": "アカサタナハマヤラワガザダバパャァ", "イ": "イキシチニヒミリギジヂビピィ",
     "ウ": "ウクスツヌフムユルグズヅブプュゥヴ", "エ": "エケセテネヘメレゲゼデベペェ",
@@ -205,17 +209,16 @@ def simplify(sounds):
     return sounds
 
 
-def is_clear(samples, rate, card, kind):
+def is_clear(samples, rate, card, kind, conditions=CONDITIONS):
     """Return whether speech recognition hears exactly what is on the card, and what it heard."""
     reading = READING.sub(r"\2", card[kind])
     expected = {simplify(pronunciation(reading))}
     if kind == "sentence":  # a small っ before a pause cannot be heard, so 痛っ！ is written いた
         expected.add(simplify(pronunciation(re.sub(r"[っッ](?=[！？、。])", "", reading))))
         expected = {sounds.replace("ナア", "ナ") for sounds in expected}  # 〜なあ is often written 〜な
-    samples = soxr.resample(samples, rate, 16000)
-    # Listen twice, with different silences around the clip, because a mumbled word can be understood by luck.
-    for before, after in ((8000, 8000), (4000, 2400)):
-        audio = np.pad(samples, (before, after)).astype("float32")
+    # Listen several times, because a mumbled word can be understood by luck.
+    for speed, before, after in conditions:
+        audio = np.pad(soxr.resample(samples, rate * speed, 16000), (before, after)).astype("float32")
         segments, _ = recogniser.transcribe(audio, language="ja", condition_on_previous_text=False)
         heard = respell("".join(segment.text for segment in segments).strip())
         sounds = spoken_form(heard)
@@ -305,7 +308,7 @@ def main():
     if "--check" in sys.argv:
         for name, (card, kind) in clips.items():
             if (MEDIA / name).exists():
-                clear, heard = is_clear(*soundfile.read(MEDIA / name), card, kind)
+                clear, heard = is_clear(*soundfile.read(MEDIA / name), card, kind, CONDITIONS[:2])
                 if not clear:
                     print(f"{card['id']} {kind} ({voice_for(card, kind)['name']}): unclear, heard {heard}")
                     todo.append((card, kind))
