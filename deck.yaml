@@ -1,6 +1,6 @@
 name: Tsumiki
 # Shown in the deck description. Never put it in the name: Anki would import that as a new deck.
-version: "1.0"
+version: "1.1"
 date: 2026-12-30
 description: >-
   The most common words in real Japanese conversation, each with a sentence that only uses words
