@@ -173,6 +173,6 @@ at their natural speed.
   `deck.yaml`, build, commit and add a Git tag (`v1.1`). Use 1.1, 1.2 and so on for
   corrections and new words, 2.0 only for something big such as a new subdeck.
   Then create a GitHub release for the tag with `build/tsumiki.apkg`, because the download link in
-  README.md points to the latest release. Until the deck is published it stays 1.0: move the `v1.0`
-  tag and replace the file in its release instead.
+  README.md points to the latest release. The repository and the deck are public: never move a tag,
+  replace the file in a release or rewrite pushed commits.
 - Keep README.md up to date, including the word count under "Status".
