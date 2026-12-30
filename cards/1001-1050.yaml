@@ -1,0 +1,382 @@
+- id: choudai
+  word: ちょうだい
+  meaning: please give me; please (do) (casual)
+  sentence: 紙[かみ]一枚[いちまい]{ちょうだい}。
+  translation: Give me a piece of paper.
+  voice: female
+
+- id: fukuro
+  word: 袋[ふくろ]
+  meaning: bag (paper or plastic)
+  sentence: あ、{袋[ふくろ]}は大丈夫[だいじょうぶ]です。
+  translation: Oh, I don't need a bag, thanks.
+  voice: male
+  sentence_accent: ア フクロ＼ワ ダイジョ＼オブデス
+  sentence_note: 大丈夫です is also a soft way to say "no, thank you".
+
+- id: magaru
+  word: 曲[ま]がる
+  type: godan
+  meaning: to turn, to bend
+  sentence: 左[ひだり]に{曲[ま]がって}ください。
+  translation: Please turn to the left.
+  source: tatoeba:13152284
+  voice: mature-male
+  sentence_accent: ヒダリニ マガッテクダサ＼イ
+
+- id: sakuhin
+  word: 作品[さくひん]
+  meaning: work (of art), piece
+  sentence: この人[ひと]の{作品[さくひん]}、見[み]たことあるよ。
+  translation: I've seen this person's work.
+  voice: female
+
+- id: temae
+  word: 手前[てまえ]
+  meaning: just before, this side, front
+  sentence: 駅[えき]の{手前[てまえ]}で止[と]めてください。
+  translation: Please stop just before the station.
+  voice: male
+
+- id: sakura
+  word: 桜[さくら]
+  meaning: cherry blossoms, cherry tree
+  sentence: 公園[こうえん]の{桜[さくら]}、もう見[み]た？
+  translation: Have you seen the cherry blossoms in the park yet?
+  voice: female
+
+- id: mazeru
+  word: 混[ま]ぜる
+  type: ichidan
+  meaning: to mix
+  sentence: 全部[ぜんぶ]入[い]れて、よく{混[ま]ぜて}ください。
+  translation: Put everything in and mix it well.
+  voice: mature-male
+
+- id: taimingu
+  word: タイミング
+  meaning: timing
+  sentence: いい{タイミング}だね！
+  translation: Good timing!
+  voice: female
+
+- id: juken
+  word: 受験[じゅけん]
+  type: suru
+  meaning: taking an entrance exam
+  sentence: 弟[おとうと]が来年[らいねん]、{受験[じゅけん]}なんです。
+  translation: My younger brother has his entrance exams next year.
+  voice: male
+
+- id: douse
+  word: どうせ
+  meaning: anyway, in any case (nothing will change it)
+  sentence: "{どうせ}誰[だれ]も見[み]てないよ。"
+  translation: No one's looking anyway.
+  voice: mature-female
+
+- id: yaseru
+  word: 痩[や]せる
+  type: ichidan
+  meaning: to lose weight, to get thin
+  sentence: 最近[さいきん]、ちょっと{痩[や]せた}？
+  translation: Have you lost a little weight lately?
+  voice: mature-male
+  sentence_accent: サイキン チョ＼ット ヤセタ
+
+- id: sorosoro
+  word: そろそろ
+  meaning: soon, about time
+  sentence: "{そろそろ}帰[かえ]ろうか。"
+  translation: Shall we head home soon?
+  voice: mature-female
+  sentence_accent: ソ＼ロソロ カエロ＼オカ
+
+- id: tanjoubi
+  word: 誕生日[たんじょうび]
+  meaning: birthday
+  sentence: "{誕生日[たんじょうび]}おめでとう！"
+  translation: Happy birthday!
+  voice: male
+
+- id: totemo
+  word: とても
+  meaning: very (a little formal)
+  sentence: "{とても}楽[たの]しかったです。"
+  translation: I had a very good time.
+  voice: female
+  note: Friends usually say すごく or めっちゃ instead.
+
+- id: kanri
+  word: 管理[かんり]
+  type: suru
+  meaning: management, taking care of
+  sentence: お金[かね]の{管理[かんり]}は誰[だれ]がしてるの？
+  translation: Who takes care of the money?
+  voice: mature-male
+
+- id: nimotsu
+  word: 荷物[にもつ]
+  meaning: luggage, baggage; package
+  sentence: "{荷物[にもつ]}はここに置[お]いてください。"
+  translation: Please leave your luggage here.
+  voice: female
+
+- id: kaban
+  word: カバン
+  meaning: bag (for school, for work)
+  sentence: "{カバン}、重[おも]くない？"
+  translation: Isn't your bag heavy?
+  voice: male
+
+- id: matomeru
+  word: まとめる
+  type: ichidan
+  meaning: to put together, to sum up, to pack up
+  sentence: 荷物[にもつ]はもう{まとめた}？
+  translation: Have you packed your things yet?
+  voice: mature-male
+
+- id: kuyashii
+  word: 悔[くや]しい
+  meaning: frustrating (after losing or failing)
+  sentence: あと少[すこ]しだったのに、{悔[くや]しい}！
+  translation: I was so close! It's so frustrating!
+  voice: male
+
+- id: maikai
+  word: 毎回[まいかい]
+  meaning: every time
+  sentence: "{毎回[まいかい]}同[おな]じこと言[い]われる。"
+  translation: I get told the same thing every time.
+  voice: mature-male
+
+- id: ishi
+  word: 石[いし]
+  meaning: stone, rock
+  sentence: この{石[いし]}、きれいじゃない？
+  translation: Isn't this stone pretty?
+  voice: mature-female
+
+- id: kuroi
+  word: 黒[くろ]い
+  meaning: black
+  sentence: "{黒[くろ]い}猫[ねこ]、見[み]なかった？"
+  translation: Did you see a black cat?
+  voice: male
+
+- id: haha
+  word: 母[はは]
+  meaning: (my) mother
+  sentence: "{母[はは]}がよろしくって言[い]ってました。"
+  translation: My mother says hello.
+  voice: male
+  note: Used to talk about your own mother to others. To address her, or for someone else's mother, say お母さん. 父 (ちち), 兄 (あに) and 姉 (あね) work the same way.
+
+- id: wareware
+  word: 我々[われわれ]
+  meaning: we (formal)
+  sentence: それは{我々[われわれ]}の仕事[しごと]じゃないですよ。
+  translation: That's not our job.
+  voice: mature-male
+
+- id: happyou
+  word: 発表[はっぴょう]
+  type: suru
+  meaning: announcement, presentation
+  sentence: "{発表[はっぴょう]}、うまくいった？"
+  translation: Did your presentation go well?
+  voice: mature-female
+
+- id: misoshiru
+  word: 味噌汁[みそしる]
+  meaning: miso soup
+  sentence: 朝[あさ]はご飯[はん]と{味噌汁[みそしる]}がいいな。
+  translation: I like rice and miso soup in the morning.
+  voice: mature-male
+
+- id: sumaho
+  word: スマホ
+  meaning: smartphone
+  sentence: また{スマホ}落[お]としちゃった。
+  translation: I dropped my phone again.
+  source: tatoeba:11574557
+  voice: female
+
+- id: apuri
+  word: アプリ
+  meaning: app
+  sentence: いい{アプリ}見[み]つけたよ。
+  translation: I found a good app.
+  voice: mature-female
+
+- id: chichi
+  word: 父[ちち]
+  meaning: (my) father
+  sentence: "{父[ちち]}は料理[りょうり]が上手[じょうず]なんです。"
+  translation: My father is a good cook.
+  voice: female
+
+- id: natsukashii
+  word: 懐[なつ]かしい
+  meaning: nostalgic, bringing back memories
+  sentence: この歌[うた]、{懐[なつ]かしい}ね。
+  translation: This song brings back memories.
+  source: tatoeba:10087569
+  voice: mature-male
+
+- id: nobasu
+  word: 伸[の]ばす
+  type: godan
+  meaning: to stretch, to extend; to grow (hair)
+  sentence: 足[あし]を{伸[の]ばして}もいいですよ。
+  translation: You can stretch out your legs.
+  voice: mature-female
+
+- id: yoyaku
+  word: 予約[よやく]
+  type: suru
+  meaning: reservation, appointment
+  sentence: 席[せき]を{予約[よやく]}したいんですが。
+  translation: I'd like to reserve a seat.
+  source: tatoeba:142462
+  voice: male
+  sentence_note: が at the end softens a request, like けど, but is more polite.
+
+- id: amaru
+  word: 余[あま]る
+  type: godan
+  meaning: to be left over
+  sentence: これ、{余[あま]った}からあげる。
+  translation: This was left over, so you can have it.
+  source: tatoeba:10489121
+  voice: female
+
+- id: chiiki
+  word: 地域[ちいき]
+  meaning: region, area
+  sentence: この{地域[ちいき]}って、雪[ゆき]は降[ふ]るの？
+  translation: Does it snow in this area?
+  voice: male
+
+- id: kenkou
+  word: 健康[けんこう]
+  type: na
+  meaning: health; healthy
+  sentence: 最近[さいきん]、{健康[けんこう]}に気[き]をつけてるんだ。
+  translation: I've been watching my health lately.
+  voice: mature-male
+
+- id: ani
+  word: 兄[あに]
+  meaning: (my) older brother
+  sentence: はい、{兄[あに]}が一人[ひとり]います。
+  translation: Yes, I have one older brother.
+  voice: male
+
+- id: shiai
+  word: 試合[しあい]
+  type: suru
+  meaning: match, game (sports)
+  sentence: 明日[あした]の{試合[しあい]}、見[み]に行[い]かない？
+  translation: Want to go see the game tomorrow?
+  voice: mature-female
+
+- id: chigai
+  word: 違[ちが]い
+  meaning: difference
+  sentence: この二[ふた]つの{違[ちが]い}、わかる？
+  translation: Can you tell the difference between these two?
+  voice: mature-male
+
+- id: bimyou
+  word: 微妙[びみょう]
+  type: na
+  meaning: iffy, so-so; subtle
+  sentence: 味[あじ]はちょっと{微妙[びみょう]}だったな。
+  translation: The taste was kind of so-so.
+  voice: female
+  note: In conversation it is usually a soft way to say that something is not good.
+
+- id: mezurashii
+  word: 珍[めずら]しい
+  meaning: rare, unusual
+  sentence: "{珍[めずら]しい}ね、こんな時間[じかん]に。"
+  translation: It's unusual to see you at this hour.
+  voice: mature-male
+
+- id: yosan
+  word: 予算[よさん]
+  meaning: budget
+  sentence: "{予算[よさん]}を超[こ]えちゃった。"
+  translation: We've gone over budget.
+  voice: mature-female
+
+- id: ane
+  word: 姉[あね]
+  meaning: (my) older sister
+  sentence: "{姉[あね]}に子供[こども]が生[う]まれたんだ。"
+  translation: My older sister had a baby.
+  voice: female
+
+- id: arigatai
+  word: ありがたい
+  meaning: much appreciated, something to be thankful for
+  sentence: 親[おや]って{ありがたい}ですね。
+  translation: Parents are something to be thankful for, aren't they?
+  source: tatoeba:11047882
+  voice: male
+
+- id: tsuzuku
+  word: 続[つづ]く
+  type: godan
+  meaning: to continue, to go on
+  sentence: 雨[あめ]はいつまで{続[つづ]く}の？
+  translation: How long will the rain go on?
+  voice: mature-female
+
+- id: nagareru
+  word: 流[なが]れる
+  type: ichidan
+  meaning: to flow; to be played (music)
+  sentence: この店[みせ]、いい音楽[おんがく]が{流[なが]れてる}ね。
+  translation: They play nice music in this place.
+  voice: male
+
+- id: hazusu
+  word: 外[はず]す
+  type: godan
+  meaning: to take off, to remove; to miss (a target)
+  sentence: これ、どうやって{外[はず]す}の？
+  translation: How do I take this off?
+  voice: mature-female
+
+- id: futoru
+  word: 太[ふと]る
+  type: godan
+  meaning: to gain weight, to get fat
+  sentence: お菓子[かし]ばかり食[た]べてると{太[ふと]る}よ。
+  translation: You'll gain weight if you eat nothing but sweets.
+  voice: male
+  sentence_note: ばかり after a word means "nothing but" or "all the time".
+
+- id: kiro
+  word: キロ
+  meaning: kilogram; kilometer
+  sentence: もう{三[さん]キロ}も太[ふと]ったよ。
+  translation: I've already gained three kilos.
+  voice: male
+
+- id: midori
+  word: 緑[みどり]
+  meaning: green
+  sentence: "{緑[みどり]}のバスに乗[の]ってください。"
+  translation: Please take the green bus.
+  voice: female
+
+- id: jimoto
+  word: 地元[じもと]
+  meaning: one's hometown, local
+  sentence: "{地元[じもと]}はどこですか？"
+  translation: Where's your hometown?
+  voice: mature-male

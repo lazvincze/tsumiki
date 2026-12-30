@@ -1,0 +1,377 @@
+- id: kanpai
+  word: 乾杯[かんぱい]
+  type: suru
+  meaning: cheers! (a toast)
+  sentence: じゃあ、{乾杯[かんぱい]}！
+  translation: All right, cheers!
+  voice: mature-male
+
+- id: shiriau
+  word: 知[し]り合[あ]う
+  type: godan
+  meaning: to get to know each other, to meet (for the first time)
+  sentence: "{知[し]り合[あ]って}もう十年[じゅうねん]だね。"
+  translation: We've known each other for ten years now.
+  voice: mature-male
+
+- id: yuujin
+  word: 友人[ゆうじん]
+  meaning: friend (more formal than 友達)
+  sentence: "{友人[ゆうじん]}の紹介[しょうかい]で知[し]り合[あ]ったんです。"
+  translation: We met through a friend.
+  voice: male
+
+- id: kibuntenkan
+  word: 気分転換[きぶんてんかん]
+  type: suru
+  meaning: change of pace, clearing one's head
+  sentence: "{気分[きぶん]転換[てんかん]}に散歩[さんぽ]しない？"
+  translation: How about a walk to clear our heads?
+  voice: mature-male
+
+- id: mizuumi
+  word: 湖[みずうみ]
+  meaning: lake
+  sentence: "{湖[みずうみ]}の周[まわ]り、歩[ある]こうよ。"
+  translation: Let's walk around the lake.
+  voice: male
+  sentence_accent: ミズウ＼ミノ マワリ アルコ＼オヨ
+
+- id: intabyuu
+  word: インタビュー
+  type: suru
+  meaning: interview (by the media)
+  sentence: テレビの{インタビュー}受[う]けちゃった！
+  translation: I got interviewed for TV!
+  voice: female
+
+- id: sainou
+  word: 才能[さいのう]
+  meaning: talent
+  sentence: 歌[うた]の{才能[さいのう]}あるよ。
+  translation: You have a talent for singing.
+  voice: male
+
+- id: kankoku
+  word: 韓国[かんこく]
+  meaning: South Korea
+  sentence: 最近[さいきん]、{韓国[かんこく]}ドラマにはまってて。
+  translation: I've been hooked on Korean dramas lately.
+  voice: mature-male
+
+- id: koori
+  word: 氷[こおり]
+  meaning: ice
+  sentence: "{氷[こおり]}は入[い]れますか？"
+  translation: Would you like ice in it?
+  voice: female
+
+- id: son-loss
+  word: 損[そん]
+  type: suru
+  meaning: loss, missing out
+  sentence: 買[か]わないと{損[そん]}だよ！
+  translation: You'd be missing out if you didn't buy it!
+  voice: mature-male
+
+- id: sankou
+  word: 参考[さんこう]
+  meaning: reference, something helpful to know
+  sentence: とても{参考[さんこう]}になります。
+  translation: That's very helpful.
+  source: tatoeba:8663463
+  voice: female
+  sentence_note: 参考になる means "to be helpful".
+
+- id: suitchi
+  word: スイッチ
+  meaning: switch
+  sentence: マイクの{スイッチ}入[い]れて。
+  translation: Turn on the microphone.
+  source: tatoeba:11795624
+  voice: mature-male
+  sentence_note: スイッチを入れる means "to switch on". The opposite is スイッチを切る.
+
+- id: yubiwa
+  word: 指輪[ゆびわ]
+  meaning: ring
+  sentence: その{指輪[ゆびわ]}、もしかして結婚[けっこん]したの？
+  translation: That ring... did you get married by any chance?
+  voice: female
+
+- id: senshu
+  word: 選手[せんしゅ]
+  meaning: player, athlete
+  sentence: 好[す]きなサッカー{選手[せんしゅ]}は誰[だれ]？
+  translation: Who's your favorite soccer player?
+  voice: female
+
+- id: rirakkusu
+  word: リラックス
+  type: suru
+  meaning: relaxing
+  sentence: もっと{リラックス}して。
+  translation: Relax a bit more.
+  voice: female
+
+- id: teinei
+  word: 丁寧[ていねい]
+  type: na
+  meaning: careful, thorough; polite
+  sentence: すごく{丁寧[ていねい]}に教[おし]えてくれたよ。
+  translation: They explained it to me really carefully.
+  voice: mature-male
+  accent: 1
+
+- id: kaiin
+  word: 会員[かいいん]
+  meaning: member
+  sentence: "{会員[かいいん]}カードはお持[も]ちですか？"
+  translation: Do you have a membership card?
+  voice: male
+  sentence_note: お持ちですか is a respectful way to say 持っていますか.
+
+- id: damasu
+  word: 騙[だま]す
+  type: godan
+  meaning: to trick, to deceive
+  sentence: "{騙[だま]された}！"
+  translation: I've been tricked!
+  voice: mature-female
+
+- id: tenisu
+  word: テニス
+  meaning: tennis
+  sentence: ええ、たまに{テニス}してます。
+  translation: Yes, I play tennis now and then.
+  voice: mature-female
+
+- id: memai
+  word: めまい
+  meaning: dizziness
+  sentence: 急[きゅう]に立[た]つと{めまい}がする。
+  translation: I get dizzy when I stand up suddenly.
+  voice: female
+
+- id: nerau
+  word: 狙[ねら]う
+  type: godan
+  meaning: to aim at, to be after, to have one's eye on
+  sentence: それ、{狙[ねら]ってた}のに！
+  translation: I had my eye on that!
+  voice: mature-female
+
+- id: seeno
+  word: せーの
+  meaning: ready, go! (to do something together)
+  sentence: 行[い]くよ。{せーの}！
+  translation: Here we go. One, two, three!
+  voice: mature-male
+
+- id: buchou
+  word: 部長[ぶちょう]
+  meaning: department head, manager
+  sentence: "{部長[ぶちょう]}に聞[き]いてみます。"
+  translation: I'll ask the department head.
+  voice: male
+
+- id: mittomonai
+  word: みっともない
+  meaning: embarrassing (to be seen), unseemly
+  sentence: "{みっともない}からやめなさい。"
+  translation: Stop it, you're embarrassing yourself.
+  voice: mature-female
+
+- id: burando
+  word: ブランド
+  meaning: brand
+  sentence: これ、どこの{ブランド}？
+  translation: What brand is this?
+  voice: female
+
+- id: hinan
+  word: 避難[ひなん]
+  type: suru
+  meaning: evacuation, taking shelter
+  sentence: 早[はや]く{避難[ひなん]}してください！
+  translation: Please evacuate immediately!
+  voice: mature-male
+
+- id: hatake
+  word: 畑[はたけ]
+  meaning: field (for growing crops)
+  sentence: ここ、昔[むかし]は{畑[はたけ]}だったんだよ。
+  translation: This used to be a field.
+  voice: mature-male
+
+- id: tonkatsu
+  word: とんかつ
+  meaning: breaded pork cutlet
+  sentence: "{とんかつ}にはやっぱりソースだよね。"
+  translation: You can't have tonkatsu without sauce, can you?
+  voice: female
+  accent: 0
+
+- id: paatii
+  word: パーティー
+  meaning: party (celebration)
+  sentence: "{パーティー}に誘[さそ]われたんだけど、行[い]く？"
+  translation: I got invited to a party. Want to go?
+  voice: female
+
+- id: kagu
+  word: 家具[かぐ]
+  meaning: furniture
+  sentence: 新[あたら]しい{家具[かぐ]}が欲[ほ]しいね。
+  translation: We could use some new furniture.
+  voice: male
+
+- id: fukai
+  word: 深[ふか]い
+  meaning: deep
+  sentence: このプール、かなり{深[ふか]い}よ。
+  translation: This pool is pretty deep.
+  voice: mature-male
+
+- id: renkyuu
+  word: 連休[れんきゅう]
+  meaning: consecutive holidays, long weekend
+  sentence: "{連休[れんきゅう]}はどうするの？"
+  translation: What are you doing for the long weekend?
+  voice: mature-female
+
+- id: shuuten
+  word: 終点[しゅうてん]
+  meaning: last stop, terminus
+  sentence: 寝[ね]てたら{終点[しゅうてん]}だった。
+  translation: I fell asleep and ended up at the last stop.
+  voice: female
+  sentence_accent: ネテタ＼ラ シュウテンダ＼ッタ
+
+- id: ude
+  word: 腕[うで]
+  meaning: arm
+  sentence: "{腕[うで]}、上[あ]がる？"
+  translation: Can you lift your arm?
+  voice: male
+
+- id: supiido
+  word: スピード
+  meaning: speed
+  sentence: もう少[すこ]し{スピード}落[お]とせない？
+  translation: Can't you slow down a little?
+  source: tatoeba:11351894
+  voice: mature-female
+
+- id: gokiburi
+  word: ゴキブリ
+  meaning: cockroach
+  sentence: "{ゴキブリ}！早[はや]く何[なん]とかして！"
+  translation: A cockroach! Do something, quick!
+  voice: mature-male
+
+- id: tatami
+  word: 畳[たたみ]
+  meaning: tatami, straw floor mat
+  sentence: やっぱり{畳[たたみ]}の部屋[へや]は落[お]ち着[つ]くね。
+  translation: I always feel at ease in a tatami room.
+  voice: mature-male
+
+- id: se
+  word: 背[せ]
+  meaning: height (of a person); back
+  sentence: "{背[せ]}が高[たか]いね。"
+  translation: You're tall.
+  voice: male
+
+- id: moyashi
+  word: もやし
+  meaning: bean sprouts
+  sentence: "{もやし}が一番[いちばん]安[やす]いよ。"
+  translation: Bean sprouts are the cheapest.
+  voice: female
+
+- id: nakusu
+  word: なくす
+  type: godan
+  meaning: to lose (a thing)
+  sentence: 大事[だいじ]な書類[しょるい]を{なくしちゃった}。
+  translation: I lost some important documents.
+  voice: mature-female
+
+- id: fune
+  word: 船[ふね]
+  meaning: ship, boat
+  sentence: あの{船[ふね]}、どこに行[い]くのかな。
+  translation: I wonder where that ship's going.
+  voice: male
+
+- id: yogosu
+  word: 汚[よご]す
+  type: godan
+  meaning: to get (something) dirty
+  sentence: 新[あたら]しい服[ふく]、{汚[よご]さない}でよ。
+  translation: Don't get your new clothes dirty.
+  voice: male
+
+- id: hakike
+  word: 吐[は]き気[け]
+  meaning: nausea, feeling like throwing up
+  sentence: まだちょっと{吐[は]き気[け]}がするの。
+  translation: I still feel a bit nauseous.
+  voice: female
+
+- id: yatara
+  word: やたら
+  meaning: awfully, excessively
+  sentence: 今日[きょう]は{やたら}と人[ひと]が多[おお]いね。
+  translation: There are an awful lot of people today.
+  voice: mature-female
+
+- id: yurusu
+  word: 許[ゆる]す
+  type: godan
+  meaning: to forgive; to allow
+  sentence: 絶対[ぜったい]に{許[ゆる]さない}！
+  translation: I'll never forgive you!
+  voice: male
+
+- id: masumasu
+  word: ますます
+  meaning: more and more, even more
+  sentence: "{ますます}わからなくなった。"
+  translation: Now I'm even more confused.
+  voice: mature-male
+
+- id: sarariiman
+  word: サラリーマン
+  meaning: salaried company employee (usually a man)
+  sentence: もう{サラリーマン}辞[や]めたい。
+  translation: I just want to quit my office job.
+  voice: male
+
+- id: oreru
+  word: 折[お]れる
+  type: ichidan
+  meaning: to break, to snap (a bone, a stick)
+  sentence: 指[ゆび]が{折[お]れてる}かも。
+  translation: My finger might be broken.
+  source: tatoeba:8748338
+  voice: female
+
+- id: iyasareru
+  word: 癒[いや]される
+  type: ichidan
+  meaning: to feel soothed, to feel comforted
+  sentence: 猫[ねこ]見[み]てると{癒[いや]される}。
+  translation: Watching cats is so soothing.
+  voice: mature-female
+
+- id: hiyake
+  word: 日焼[ひや]け
+  type: suru
+  meaning: sunburn, tan
+  sentence: "{日焼[ひや]け}したくないから帽子[ぼうし]かぶる。"
+  translation: I don't want to get sunburned, so I'll wear a hat.
+  voice: mature-female
+  sentence_accent: ヒヤケシタクナ＼イカラ ボオシ カブ＼ル

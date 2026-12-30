@@ -1,0 +1,378 @@
+- id: deguchi
+  word: 出口[でぐち]
+  meaning: exit
+  sentence: "{出口[でぐち]}、どっちだっけ？"
+  translation: Which way was the exit again?
+  voice: mature-female
+
+- id: naru-ring
+  word: 鳴[な]る
+  type: godan
+  meaning: to ring, to make a sound
+  sentence: 電話[でんわ]、{鳴[な]ってる}よ。
+  translation: The phone's ringing.
+  voice: mature-female
+
+- id: kata
+  word: 肩[かた]
+  meaning: shoulder
+  sentence: "{肩[かた]}に力[ちから]が入[はい]ってるよ。"
+  translation: Your shoulders are tense.
+  voice: male
+
+- id: shippai
+  word: 失敗[しっぱい]
+  type: suru
+  meaning: failure, mistake
+  sentence: "{失敗[しっぱい]}しても大丈夫[だいじょうぶ]だよ。"
+  translation: It's OK if you fail.
+  voice: mature-female
+
+- id: tanoshimi
+  word: 楽[たの]しみ
+  meaning: something to look forward to
+  sentence: 旅行[りょこう]、{楽[たの]しみ}だね。
+  translation: I can't wait for the trip.
+  voice: mature-male
+
+- id: minami
+  word: 南[みなみ]
+  meaning: south
+  sentence: もっと{南[みなみ]}に行[い]けば暖[あたた]かいよ。
+  translation: It's warm if you go further south.
+  voice: male
+
+- id: chinamini
+  word: ちなみに
+  meaning: incidentally, just for reference
+  sentence: "{ちなみに}、これはいくらだったの？"
+  translation: Just out of curiosity, how much was this?
+  voice: female
+
+- id: hashi-bridge
+  word: 橋[はし]
+  meaning: bridge
+  sentence: "{橋[はし]}の上[うえ]、風[かぜ]が強[つよ]いね。"
+  translation: It's windy on the bridge, isn't it?
+  voice: male
+
+- id: mokuteki
+  word: 目的[もくてき]
+  meaning: purpose, aim
+  sentence: 今回[こんかい]の{目的[もくてき]}は食[た]べることだから。
+  translation: The whole point this time is to eat, after all.
+  voice: female
+
+- id: karaage
+  word: 唐揚[からあ]げ
+  meaning: karaage (Japanese fried chicken)
+  sentence: "{唐揚[からあ]げ}、美味[おい]しそう！"
+  translation: The fried chicken looks delicious!
+  voice: mature-male
+
+- id: nishi
+  word: 西[にし]
+  meaning: west
+  sentence: "{西[にし]}の方[ほう]は雨[あめ]らしいよ。"
+  translation: Apparently it's raining out west.
+  voice: mature-male
+
+- id: yuugata
+  word: 夕方[ゆうがた]
+  meaning: early evening, late afternoon
+  sentence: "{夕方[ゆうがた]}には帰[かえ]るよ。"
+  translation: I'll be home by early evening.
+  voice: mature-female
+
+- id: akachan
+  word: 赤[あか]ちゃん
+  meaning: baby
+  sentence: "{赤[あか]ちゃん}寝[ね]てるから、静[しず]かにね。"
+  translation: The baby's asleep, so keep it down.
+  voice: mature-male
+  sentence_accent: ア＼カチャン ネテルカラ シ＼ズカニネ
+
+- id: hirune
+  word: 昼寝[ひるね]
+  type: suru
+  meaning: nap
+  sentence: ちょっと{昼寝[ひるね]}しようかな。
+  translation: Maybe I'll take a little nap.
+  voice: mature-female
+
+- id: isshun
+  word: 一瞬[いっしゅん]
+  meaning: a moment, an instant
+  sentence: "{一瞬[いっしゅん]}、死[し]ぬかと思[おも]った。"
+  translation: For a moment I thought I was going to die.
+  source: tatoeba:10292461
+  voice: female
+
+- id: kako
+  word: 過去[かこ]
+  meaning: the past
+  sentence: もう{過去[かこ]}のことだよ。
+  translation: It's all in the past now.
+  source: tatoeba:10792738
+  voice: mature-male
+
+- id: shourai
+  word: 将来[しょうらい]
+  meaning: the future, one's future
+  sentence: "{将来[しょうらい]}のことはまだ考[かんが]えてない。"
+  translation: I haven't thought about my future yet.
+  voice: male
+
+- id: tashou
+  word: 多少[たしょう]
+  meaning: a little, to some extent
+  sentence: "{多少[たしょう]}高[たか]くても買[か]うよ。"
+  translation: I'll buy it even if it's a little expensive.
+  voice: female
+
+- id: tsukiau
+  word: 付[つ]き合[あ]う
+  type: godan
+  meaning: to date, to go out with; to keep (someone) company
+  sentence: あの二人[ふたり]、{付[つ]き合[あ]ってる}の？
+  translation: Are those two dating?
+  voice: male
+
+- id: nigeru
+  word: 逃[に]げる
+  type: ichidan
+  meaning: to run away, to escape
+  sentence: 早[はや]く{逃[に]げて}！
+  translation: Run, quick!
+  voice: mature-female
+
+- id: taiiku
+  word: 体育[たいいく]
+  meaning: P.E., physical education
+  sentence: "{体育[たいいく]}は好[す]きだった？"
+  translation: Did you like P.E.?
+  voice: male
+
+- id: yuuhan
+  word: 夕飯[ゆうはん]
+  meaning: dinner, supper
+  sentence: 今日[きょう]の{夕飯[ゆうはん]}、何[なに]？
+  translation: What's for dinner today?
+  voice: male
+
+- id: heta
+  word: 下手[へた]
+  type: na
+  meaning: bad at, unskilled
+  sentence: 俺[おれ]、歌[うた]{下手[へた]}だよ？
+  translation: I'm bad at singing, just so you know.
+  voice: male
+
+- id: tabehoudai
+  word: 食[た]べ放題[ほうだい]
+  meaning: all-you-can-eat
+  sentence: ここ、{食[た]べ放題[ほうだい]}だよ。
+  translation: It's all-you-can-eat here.
+  voice: mature-male
+
+- id: okureru
+  word: 遅[おく]れる
+  type: ichidan
+  meaning: to be late, to be delayed
+  sentence: そろそろ出[で]ないと{遅[おく]れる}よ。
+  translation: If we don't leave soon, we'll be late.
+  source: tatoeba:12291786
+  voice: mature-female
+  sentence_note: "Here 〜ないと means \"if … not\": \"if we don't leave, we'll be late\"."
+
+- id: negi
+  word: ネギ
+  meaning: green onion, scallion
+  sentence: "{ネギ}、もっと入[い]れていい？"
+  translation: Can I put in more green onions?
+  voice: mature-male
+  sentence_accent: ネ＼ギ モ＼ット イレテイ＼イ
+
+- id: kaijou
+  word: 会場[かいじょう]
+  meaning: venue
+  sentence: "{会場[かいじょう]}まで歩[ある]いて行[い]けますか？"
+  translation: Can I walk to the venue?
+  voice: female
+  accent: 0
+
+- id: kayou
+  word: 通[かよ]う
+  type: godan
+  meaning: to go regularly (to school, a doctor …), to commute
+  sentence: 子供[こども]は近[ちか]くの学校[がっこう]に{通[かよ]ってます}。
+  translation: My kid goes to a school nearby.
+  voice: mature-male
+
+- id: kaminari
+  word: 雷[かみなり]
+  meaning: thunder, lightning
+  sentence: "{雷[かみなり]}、今[いま]近[ちか]くに落[お]ちたよね？"
+  translation: That lightning just struck nearby, didn't it?
+  voice: female
+
+- id: bukatsu
+  word: 部活[ぶかつ]
+  meaning: school club activities
+  sentence: "{部活[ぶかつ]}は何[なに]してるの？"
+  translation: What school club are you in?
+  voice: female
+
+- id: nigate
+  word: 苦手[にがて]
+  type: na
+  meaning: not good at, not fond of
+  sentence: 運動[うんどう]はちょっと{苦手[にがて]}なんだよね。
+  translation: I'm not much good at sports.
+  voice: male
+
+- id: hipparu
+  word: 引[ひ]っ張[ぱ]る
+  type: godan
+  meaning: to pull
+  sentence: そんなに{引[ひ]っ張[ぱ]らないで}！
+  translation: Don't pull so hard!
+  voice: mature-female
+
+- id: fuku
+  word: 拭[ふ]く
+  type: godan
+  meaning: to wipe, to dry (with a cloth)
+  sentence: お皿[さら]、{拭[ふ]いて}くれる？
+  translation: Could you dry the dishes?
+  voice: male
+
+- id: ryoukai
+  word: 了解[りょうかい]
+  type: suru
+  meaning: got it, roger
+  sentence: "{了解[りょうかい]}！すぐ行[い]くね。"
+  translation: Got it! I'll be right there.
+  voice: mature-female
+
+- id: ruuru
+  word: ルール
+  meaning: rule
+  sentence: このゲームの{ルール}、知[し]ってる？
+  translation: Do you know the rules of this game?
+  source: tatoeba:9696321
+  voice: male
+
+- id: kome
+  word: 米[こめ]
+  meaning: rice (uncooked)
+  sentence: お{米[こめ]}、もうないよ。
+  translation: We're out of rice.
+  voice: mature-female
+  accent: 2
+
+- id: yoisho
+  word: よいしょ
+  meaning: heave-ho, oof (when lifting or sitting down)
+  sentence: "{よいしょ}。これ、どこに置[お]く？"
+  translation: Hup! Where should I put this?
+  voice: mature-female
+
+- id: konbini
+  word: コンビニ
+  meaning: convenience store
+  sentence: ちょっと{コンビニ}行[い]ってくるね。
+  translation: I'm going to the convenience store.
+  source: tatoeba:3335510
+  voice: male
+
+- id: wasuremono
+  word: 忘[わす]れ物[もの]
+  type: suru
+  meaning: something left behind
+  sentence: "{忘[わす]れ物[もの]}ない？大丈夫[だいじょうぶ]？"
+  translation: Have you got everything? Are you sure?
+  voice: mature-female
+
+- id: shiriai
+  word: 知[し]り合[あ]い
+  meaning: acquaintance, someone you know
+  sentence: 二人[ふたり]は{知[し]り合[あ]い}なの？
+  translation: Do you two know each other?
+  source: tatoeba:12590779
+  voice: female
+
+- id: sukejuuru
+  word: スケジュール
+  meaning: schedule
+  sentence: 来週[らいしゅう]の{スケジュール}を教[おし]えて。
+  translation: Tell me your schedule for next week.
+  voice: male
+
+- id: susumeru
+  word: 勧[すす]める
+  type: ichidan
+  meaning: to recommend
+  sentence: 友達[ともだち]に{勧[すす]められて}買[か]ってみた。
+  translation: A friend recommended it, so I bought it to try.
+  voice: female
+
+- id: zenkai
+  word: 前回[ぜんかい]
+  meaning: last time, the previous time
+  sentence: "{前回[ぜんかい]}はどこまで話[はな]したっけ？"
+  translation: How far did we get last time?
+  voice: mature-male
+
+- id: banana
+  word: バナナ
+  meaning: banana
+  sentence: "{バナナ}、もう黒[くろ]くなってるよ。"
+  translation: The bananas have already gone black.
+  voice: mature-female
+
+- id: mimi
+  word: 耳[みみ]
+  meaning: ear
+  sentence: おばあちゃん、最近[さいきん]{耳[みみ]}が遠[とお]くて。
+  translation: My grandma's gotten hard of hearing lately.
+  voice: male
+  sentence_note: 耳が遠い means "hard of hearing".
+
+- id: yowai
+  word: 弱[よわ]い
+  meaning: weak
+  sentence: お酒[さけ]に{弱[よわ]い}んです。
+  translation: I can't hold my liquor.
+  voice: female
+
+- id: karaoke
+  word: カラオケ
+  meaning: karaoke
+  sentence: "{カラオケ}に行[い]こうよ！"
+  translation: Let's go to karaoke!
+  source: tatoeba:9582259
+  voice: male
+
+- id: kyoukasho
+  word: 教科書[きょうかしょ]
+  meaning: textbook
+  sentence: どの{教科書[きょうかしょ]}使[つか]ってるの？
+  translation: Which textbook are you using?
+  voice: mature-female
+
+- id: saikou
+  word: 最高[さいこう]
+  type: na
+  meaning: the best, great
+  sentence: 昨日[きのう]の試合[しあい]、{最高[さいこう]}だったね。
+  translation: Yesterday's game was amazing, wasn't it?
+  voice: female
+  note: Before a noun it is usually 最高の.
+
+- id: sukii
+  word: スキー
+  meaning: skiing
+  sentence: "{スキー}は怖[こわ]くてできない。"
+  translation: I'm too scared to ski.
+  voice: mature-female

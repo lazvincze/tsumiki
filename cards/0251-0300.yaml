@@ -1,0 +1,398 @@
+- id: douzo
+  word: どうぞ
+  meaning: please, go ahead
+  sentence: "{どうぞ}、入[はい]ってください。"
+  translation: Please, come in.
+  voice: male
+
+- id: kochira
+  word: こちら
+  meaning: this way, here; this (polite)
+  sentence: "{こちら}へどうぞ。"
+  translation: This way, please.
+  voice: female
+  note: Also the polite form of ここ and これ.
+
+- id: kochirakoso
+  word: こちらこそ
+  meaning: same here, me too (returning a greeting, thanks or an apology)
+  sentence: "{こちらこそ}、よろしくお願[ねが]いします。"
+  translation: Nice to meet you, too.
+  voice: mature-female
+  note: "こそ stresses the word before it: \"it is me who …\"."
+
+- id: doumo
+  word: どうも
+  meaning: thanks; hi (short and light)
+  sentence: あ、{どうも}。
+  translation: Oh, thanks.
+  voice: mature-male
+  note: As thanks, short for どうもありがとうございます. Also a light greeting when you run into someone you know.
+
+- id: maji
+  word: マジ
+  meaning: serious, really (slang)
+  sentence: え、それ{マジ}で？
+  translation: Wait, seriously?
+  voice: female
+
+- id: anou
+  word: あのう
+  meaning: um, excuse me (to politely start talking)
+  sentence: "{あのう}、先生[せんせい]はどこですか？"
+  translation: Um, excuse me, where is the teacher?
+  voice: female
+  accent: 0
+  note: Also written あの. えっと is used more when you are thinking.
+
+- id: kinou
+  word: 昨日[きのう]
+  meaning: yesterday
+  sentence: 僕[ぼく]、{昨日[きのう]}そこにいたよ。
+  translation: I was there yesterday.
+  voice: male
+
+- id: kai
+  word: 会[かい]
+  meaning: meeting, gathering, party
+  sentence: 今度[こんど]の{会[かい]}、来[く]る？
+  translation: Are you coming to the next get-together?
+  voice: female
+
+- id: obaachan
+  word: おばあちゃん
+  meaning: grandma
+  sentence: "{おばあちゃん}の家[いえ]に行[い]ってくる。"
+  translation: I'm going to Grandma's house.
+  voice: male
+  note: The more polite word is おばあさん, also used for any old woman. 祖母 (そぼ) is the formal word for your own grandmother.
+
+- id: dochira
+  word: どちら
+  meaning: which one (of two), where, who (polite)
+  sentence: "{どちら}でもいいですよ。"
+  translation: Either one is fine.
+  voice: mature-female
+  sentence_accent: ド＼チラデモ イ＼イデスヨ
+  note: Also the polite form of どこ. どちら様 (どちらさま) is a polite "who".
+
+- id: mousugu
+  word: もうすぐ
+  meaning: soon, very shortly
+  sentence: "{もうすぐ}帰[かえ]るよ。"
+  translation: I'll be home soon.
+  voice: female
+
+- id: mama-as-is
+  word: まま
+  meaning: as it is, unchanged; still the same
+  sentence: 全部[ぜんぶ]、昔[むかし]の{まま}だね。
+  translation: Everything's just the way it used to be.
+  voice: mature-male
+  note: そのままでいい means "It's fine as it is".
+
+- id: kirei
+  word: きれい
+  type: na
+  meaning: beautiful, pretty; clean
+  sentence: "{きれい}な家[いえ]ですね。"
+  translation: What a beautiful house.
+  voice: mature-female
+  sentence_accent: キ＼レエナ イエ＼デスネ
+
+- id: tada
+  word: ただ
+  meaning: just, only; free of charge
+  sentence: "{ただ}聞[き]いてみただけだよ。"
+  translation: I was just asking.
+  voice: mature-male
+  sentence_note: だけ after a word means "only" or "just". It often goes together with ただ.
+
+- id: au
+  word: 会[あ]う
+  type: godan
+  meaning: to meet, to see (someone)
+  sentence: 今度[こんど]、いつ{会[あ]える}？
+  translation: When can I see you next?
+  voice: female
+  sentence_note: 会える is the "can" form of 会う.
+
+- id: sayounara
+  word: さようなら
+  meaning: goodbye
+  sentence: 先生[せんせい]、{さようなら}！
+  translation: Goodbye, teacher!
+  voice: female
+  speaker: child
+  note: Mostly used with teachers or for a long goodbye. Friends say じゃあね.
+
+- id: saigo
+  word: 最後[さいご]
+  meaning: last, the end
+  sentence: "{最後[さいご]}に会[あ]ったのはいつ？"
+  translation: When did you last meet?
+  source: tatoeba:11013809
+  voice: male
+
+- id: nankai
+  word: 何回[なんかい]
+  meaning: how many times
+  sentence: これ、{何回[なんかい]}見[み]たの？
+  translation: How many times have you watched this?
+  voice: mature-female
+  accent: 1
+  sentence_accent: コレ ナ＼ンカイ ミ＼タノ
+  note: Counted 一回 (いっかい), 二回 (にかい), 三回 (さんかい). 何回も means "many times".
+
+- id: gohan
+  word: ご飯[はん]
+  meaning: meal; cooked rice
+  sentence: まだ{ご飯[はん]}食[た]べてないの？
+  translation: Haven't you eaten yet?
+  source: tatoeba:3594836
+  voice: female
+
+- id: itadakimasu
+  word: いただきます
+  meaning: thank you for the food (before eating)
+  sentence: わあ、美味[おい]しそう。{いただきます}！
+  translation: Wow, it looks delicious. Thank you for the food!
+  voice: male
+
+- id: mazu
+  word: まず
+  meaning: first of all, to begin with
+  sentence: "{まず}は食[た]べよう。"
+  translation: Let's eat first.
+  source: tatoeba:9106843
+  voice: mature-male
+  sentence_accent: マ＼ズワ タベヨ＼オ
+
+- id: yasui
+  word: 安[やす]い
+  meaning: cheap, inexpensive
+  sentence: なんでこんなに{安[やす]い}の？
+  translation: Why's it so cheap?
+  source: tatoeba:11741527
+  voice: female
+
+- id: ojamashimasu
+  word: お邪魔[じゃま]します
+  meaning: excuse me for coming in (said when entering someone's home)
+  sentence: こんにちは。{お邪魔[じゃま]します}。
+  translation: Hello. Thanks for having me.
+  voice: female
+  note: Literally "I will disturb you". When leaving, say お邪魔しました.
+
+- id: muzukashii
+  word: 難[むずか]しい
+  meaning: difficult
+  sentence: 私[わたし]には{難[むずか]し}すぎます。
+  translation: It's too hard for me.
+  source: tatoeba:10625867
+  voice: male
+
+- id: ippai-glass
+  word: 一杯[いっぱい]
+  meaning: one glass, one cup
+  sentence: もう{一杯[いっぱい]}飲[の]まない？
+  translation: Want to have another drink?
+  voice: male
+  accent: 1
+  sentence_accent: モオイ＼ッパイ ノマ＼ナイ
+  note: "Counts drinks and bowls: 二杯 (にはい), 三杯 (さんばい). The word いっぱい (a lot) has a flat pitch instead."
+  sentence_note: "もう before an amount can also mean \"more\": もう一杯 is \"one more glass\"."
+
+- id: asa
+  word: 朝[あさ]
+  meaning: morning
+  sentence: "{朝[あさ]}はいつも何[なに]食[た]べてるの？"
+  translation: What do you usually eat in the morning?
+  source: tatoeba:3023126
+  voice: mature-female
+
+- id: nanko
+  word: 何個[なんこ]
+  meaning: how many (small things)
+  sentence: "{何個[なんこ]}要[い]る？"
+  translation: How many do you need?
+  voice: female
+  note: "個 is an alternative to 一つ, 二つ for small things: 一個 (いっこ), 二個 (にこ)."
+
+- id: tatoeba
+  word: 例[たと]えば
+  meaning: for example
+  sentence: "{例[たと]えば}、これはどう？"
+  translation: How about this, for example?
+  voice: mature-male
+
+- id: kuruma
+  word: 車[くるま]
+  meaning: car
+  sentence: 僕[ぼく]の{車[くるま]}、使[つか]っていいよ。
+  translation: You can use my car.
+  voice: mature-male
+  sentence_accent: ボ＼クノ クルマ ツカッテイ＼イヨ
+
+- id: nandai
+  word: 何台[なんだい]
+  meaning: how many (cars, machines)
+  sentence: 車[くるま]、{何台[なんだい]}あるの？
+  translation: How many cars do you have?
+  voice: mature-female
+  note: "台 counts vehicles and machines: 一台 (いちだい), 二台 (にだい)."
+
+- id: moshi
+  word: もし
+  meaning: if
+  sentence: "{もし}そうなったら、どうする？"
+  translation: If that happened, what would you do?
+  source: tatoeba:10824373
+  voice: female
+
+- id: dore
+  word: どれ
+  meaning: which one (of several)
+  sentence: "{どれ}が一番[いちばん]好[す]き？"
+  translation: Which one do you like best?
+  voice: mature-female
+  sentence_accent: ド＼レガ イチバンスキ
+
+- id: onegai
+  word: お願[ねが]い
+  meaning: request, favor; please
+  sentence: 一[ひと]つ{お願[ねが]い}があるんだけど。
+  translation: I have a favor to ask.
+  voice: male
+
+- id: te
+  word: 手[て]
+  meaning: hand
+  sentence: ちょっと{手[て]}を出[だ]して。
+  translation: Hold out your hand for a second.
+  voice: female
+
+- id: yomu
+  word: 読[よ]む
+  type: godan
+  meaning: to read
+  sentence: これ、何[なん]て{読[よ]む}の？
+  translation: How do you read this?
+  voice: male
+  sentence_accent: コレ ナ＼ンテ ヨ＼ムノ
+
+- id: mukou
+  word: 向[む]こう
+  meaning: over there, the other side
+  sentence: "{向[む]こう}から誰[だれ]か来[く]るよ。"
+  translation: Someone's coming from over there.
+  voice: female
+
+- id: itai
+  word: 痛[いた]い
+  meaning: painful, sore; to hurt
+  sentence: どこが{痛[いた]い}の？
+  translation: Where does it hurt?
+  voice: mature-male
+
+- id: kaisha
+  word: 会社[かいしゃ]
+  meaning: company, office
+  sentence: "{会社[かいしゃ]}まで車[くるま]で行[い]ってます。"
+  translation: I go to the office by car.
+  voice: mature-female
+
+- id: aruku
+  word: 歩[ある]く
+  type: godan
+  meaning: to walk
+  sentence: ちょっと{歩[ある]こう}か。
+  translation: Shall we walk a bit?
+  voice: mature-male
+  sentence_accent: チョ＼ット アルコ＼オカ
+
+- id: meetoru
+  word: メートル
+  meaning: meter
+  sentence: あと{百[ひゃく]メートル}ぐらいだよ。
+  translation: It's only about another hundred meters.
+  voice: mature-male
+  sentence_accent: ア＼ト ヒャクメ＼エトルグライダヨ
+  sentence_note: ぐらい (or くらい) after an amount means "about".
+
+- id: nangai
+  word: 何階[なんがい]
+  meaning: what floor
+  sentence: 会社[かいしゃ]は{何階[なんがい]}？
+  translation: What floor is your office on?
+  voice: male
+  note: Also read なんかい. 一階 (いっかい) is the ground floor, 二階 (にかい) the one above it. 三階 is さんがい or さんかい.
+
+- id: shashin
+  word: 写真[しゃしん]
+  meaning: photo, picture
+  sentence: この{写真[しゃしん]}、いつの？
+  translation: When is this photo from?
+  voice: male
+
+- id: gochisousama
+  word: ごちそうさま
+  meaning: thank you for the meal
+  sentence: "{ごちそうさま}でした！美味[おい]しかったです。"
+  translation: Thank you for the meal! It was delicious.
+  voice: mature-female
+  note: Said after eating, also to the person who paid or cooked.
+
+- id: sotchi
+  word: そっち
+  meaning: that way, there (near you); that one
+  sentence: すぐに{そっち}に行[い]くよ。
+  translation: I'll be right there.
+  source: tatoeba:9149307
+  voice: male
+
+- id: kuu
+  word: 食[く]う
+  type: godan
+  meaning: to eat (rough, male)
+  sentence: 昨日[きのう]から何[なに]も{食[く]ってない}。
+  translation: I haven't eaten anything since yesterday.
+  source: tatoeba:9808932
+  voice: male
+
+- id: papa
+  word: パパ
+  meaning: daddy, dad
+  sentence: "{パパ}、もう帰[かえ]ってきた？"
+  translation: Is Daddy home yet?
+  voice: female
+
+- id: toriaezu
+  word: とりあえず
+  meaning: for now, first of all
+  sentence: "{とりあえず}、これ使[つか]って。"
+  translation: Just use this for now.
+  voice: female
+
+- id: tomodachi
+  word: 友達[ともだち]
+  meaning: friend
+  sentence: これ、{友達[ともだち]}にもらったんだ。
+  translation: A friend gave me this.
+  voice: mature-male
+
+- id: toru-photo
+  word: 撮[と]る
+  type: godan
+  meaning: to take (a photo or video)
+  sentence: 写真[しゃしん]、いっぱい{撮[と]った}よ。
+  translation: I took lots of photos.
+  voice: female
+
+- id: uru
+  word: 売[う]る
+  type: godan
+  meaning: to sell
+  sentence: 車[くるま]、{売[う]っちゃった}の？
+  translation: Did you sell your car?
+  voice: mature-female

@@ -1,0 +1,382 @@
+- id: tamani
+  word: たまに
+  meaning: occasionally, once in a while
+  sentence: "{たまに}一人[ひとり]で飲[の]みに行[い]くよ。"
+  translation: I occasionally go out for a drink by myself.
+  voice: mature-male
+
+- id: hiku
+  word: 引[ひ]く
+  type: godan
+  meaning: to pull; to subtract
+  sentence: 押[お]すんじゃなくて、{引[ひ]く}んだよ。
+  translation: You don't push it, you pull it.
+  voice: mature-female
+
+- id: otoko
+  word: 男[おとこ]
+  meaning: man, male
+  sentence: 知[し]らない{男[おとこ]}の人[ひと]が外[そと]にいるよ。
+  translation: There's some man I don't know outside.
+  voice: mature-male
+
+- id: erai
+  word: 偉[えら]い
+  meaning: admirable, good job!; important (person)
+  sentence: ちゃんと野菜[やさい]も食[た]べて、{偉[えら]い}ね。
+  translation: Good job eating your vegetables too.
+  voice: mature-female
+
+- id: utsu
+  word: 打[う]つ
+  type: godan
+  meaning: to hit, to strike; to type
+  sentence: 頭[あたま]{打[う]った}の？大丈夫[だいじょうぶ]？
+  translation: Did you hit your head? Are you okay?
+  voice: mature-male
+
+- id: ikiru
+  word: 生[い]きる
+  type: ichidan
+  meaning: to live, to be alive
+  sentence: "{生[い]きてて}よかった！"
+  translation: It's good to be alive!
+  voice: female
+
+- id: kakkou
+  word: 格好[かっこう]
+  meaning: appearance, outfit; pose
+  sentence: その{格好[かっこう]}で行[い]くの？
+  translation: Are you going dressed like that?
+  voice: male
+  accent: 0
+  note: かっこいい comes from 格好いい.
+
+- id: tobu
+  word: 飛[と]ぶ
+  type: godan
+  meaning: to fly; to jump
+  sentence: あ、何[なに]か{飛[と]んでる}。
+  translation: Oh, something's flying.
+  voice: female
+
+- id: oniisan
+  word: お兄[にい]さん
+  meaning: older brother; young man
+  sentence: "{お兄[にい]さん}いるんだ。知[し]らなかった。"
+  translation: You have an older brother? I didn't know.
+  voice: male
+
+- id: renraku
+  word: 連絡[れんらく]
+  type: suru
+  meaning: contact, getting in touch
+  sentence: 何[なに]かあったら{連絡[れんらく]}してね。
+  translation: Get in touch if anything comes up.
+  voice: female
+
+- id: koitsu
+  word: こいつ
+  meaning: this guy, this one (rough)
+  sentence: "{こいつ}、俺[おれ]の友達[ともだち]。"
+  translation: This guy's my friend.
+  voice: male
+
+- id: warito
+  word: 割[わり]と
+  meaning: fairly, relatively
+  sentence: "{割[わり]と}近[ちか]いよ。"
+  translation: It's fairly close.
+  voice: female
+
+- id: oto
+  word: 音[おと]
+  meaning: sound, noise
+  sentence: 何[なん]の{音[おと]}？
+  translation: What's that sound?
+  voice: mature-male
+
+- id: hon
+  word: 本[ほん]
+  meaning: book
+  sentence: この{本[ほん]}、面白[おもしろ]かったよ。
+  translation: This book was interesting.
+  voice: mature-male
+  note: "Books are counted with 冊 (さつ): 一冊 (いっさつ), 二冊 (にさつ)."
+
+- id: daibu
+  word: だいぶ
+  meaning: quite a lot, considerably
+  sentence: "{だいぶ}よくなったよ。"
+  translation: I'm a lot better now.
+  voice: mature-female
+
+- id: tonari
+  word: 隣[となり]
+  meaning: next to, next door
+  sentence: "{隣[となり]}の家[いえ]に誰[だれ]か住[す]んでる？"
+  translation: Is anyone living in the house next door?
+  voice: male
+
+- id: yasumi
+  word: 休[やす]み
+  meaning: day off, holiday, break
+  sentence: 明日[あした]、仕事[しごと]{休[やす]み}？
+  translation: Are you off work tomorrow?
+  voice: female
+
+- id: gogatsu
+  word: 五月[ごがつ]
+  meaning: May
+  sentence: "{五月[ごがつ]}は休[やす]みが多[おお]いね。"
+  translation: There are a lot of days off in May, aren't there?
+  voice: mature-female
+  sentence_accent: ゴ＼ガツワ ヤスミ＼ガ オ＼オイネ
+  sentence_note: The holidays from the end of April to the start of May are called ゴールデンウィーク (Golden Week).
+
+- id: oneesan
+  word: お姉[ねえ]さん
+  meaning: older sister; young woman
+  sentence: "{お姉[ねえ]さん}も来[く]るの？"
+  translation: Is your older sister coming too?
+  voice: male
+  accent: 2
+  sentence_accent: オネ＼エサンモ ク＼ルノ
+
+- id: nanyoubi
+  word: 何曜日[なんようび]
+  meaning: what day of the week
+  sentence: "{何曜日[なんようび]}が休[やす]みなの？"
+  translation: What day do you have off?
+  voice: female
+  accent: 3
+  sentence_accent: ナンヨ＼オビガ ヤスミ＼ナノ
+  note: Also read なにようび.
+
+- id: ureshii
+  word: 嬉[うれ]しい
+  meaning: happy, glad
+  sentence: そう言[い]ってもらえて{嬉[うれ]しい}です。
+  translation: I'm happy to hear you say that.
+  voice: female
+  sentence_note: "〜てもらう means that someone does something for you. Literally: \"I'm happy that I could have you say so.\""
+
+- id: hoteru
+  word: ホテル
+  meaning: hotel
+  sentence: "{ホテル}はもう決[き]めた？"
+  translation: Have you decided on a hotel yet?
+  voice: mature-male
+
+- id: dandan
+  word: だんだん
+  meaning: gradually, little by little
+  sentence: "{だんだん}暑[あつ]くなってきた。"
+  translation: It's getting hotter and hotter.
+  source: tatoeba:11065590
+  voice: female
+
+- id: donna
+  word: どんな
+  meaning: what kind of
+  sentence: "{どんな}人[ひと]が好[す]き？"
+  translation: What kind of person do you like?
+  voice: male
+
+- id: tomaru
+  word: 泊[と]まる
+  type: godan
+  meaning: to stay overnight
+  sentence: 今日[きょう]はうちに{泊[と]まって}いけば？
+  translation: Why don't you stay at my place tonight?
+  voice: mature-male
+  sentence_note: 〜ば？ is a casual suggestion, like 〜たら？
+
+- id: nanpaku
+  word: 何泊[なんぱく]
+  meaning: how many nights (of a stay)
+  sentence: "{何泊[なんぱく]}するの？"
+  translation: How many nights are you staying?
+  voice: mature-male
+  note: 一泊 (いっぱく), 二泊 (にはく), 三泊 (さんぱく).
+
+- id: fuku-clothes
+  word: 服[ふく]
+  meaning: clothes
+  sentence: どんな{服[ふく]}着[き]て行[い]くの？
+  translation: What are you going to wear?
+  voice: mature-female
+  sentence_accent: ド＼ンナ フク キテイク＼ノ
+
+- id: natsu
+  word: 夏[なつ]
+  meaning: summer
+  sentence: "{夏[なつ]}はどこか行[い]くの？"
+  translation: Are you going anywhere this summer?
+  voice: mature-male
+
+- id: rokugatsu
+  word: 六月[ろくがつ]
+  meaning: June
+  sentence: "{六月[ろくがつ]}って、もう夏[なつ]だよね。"
+  translation: It's pretty much summer in June, isn't it?
+  voice: male
+
+- id: igai-except
+  word: 以外[いがい]
+  meaning: except, other than
+  sentence: これ{以外[いがい]}は全部[ぜんぶ]食[た]べられるよ。
+  translation: I can eat everything except this.
+  voice: mature-female
+
+- id: eigo
+  word: 英語[えいご]
+  meaning: English (language)
+  sentence: "{英語[えいご]}で何[なん]て言[い]うの？"
+  translation: How do you say that in English?
+  voice: mature-male
+
+- id: fuyu
+  word: 冬[ふゆ]
+  meaning: winter
+  sentence: 今年[ことし]の{冬[ふゆ]}は寒[さむ]いね。
+  translation: It's cold this winter, isn't it?
+  source: tatoeba:171370
+  voice: female
+
+- id: shichigatsu
+  word: 七月[しちがつ]
+  meaning: July
+  sentence: "{七月[しちがつ]}に日本[にほん]に来[き]ました。"
+  translation: I came to Japan in July.
+  voice: mature-female
+
+- id: sekai
+  word: 世界[せかい]
+  meaning: world
+  sentence: "{世界[せかい]}で一番[いちばん]好[す]きだよ。"
+  translation: I love you more than anyone in the world.
+  voice: female
+  sentence_accent: セ＼カイデ イチバンスキ＼ダヨ
+
+- id: tatsu
+  word: 立[た]つ
+  type: godan
+  meaning: to stand
+  sentence: ちょっとそこに{立[た]ってて}。
+  translation: Stand there for a moment.
+  voice: male
+
+- id: terebi
+  word: テレビ
+  meaning: television
+  sentence: "{テレビ}の音[おと]小[ちい]さくして。"
+  translation: Turn down the TV.
+  source: tatoeba:202006
+  voice: female
+
+- id: omoi
+  word: 重[おも]い
+  meaning: heavy
+  sentence: これ、{重[おも]}すぎない？
+  translation: Isn't this too heavy?
+  voice: mature-male
+  note: 重たい means the same.
+
+- id: jissai
+  word: 実際[じっさい]
+  meaning: actual; actually, in practice
+  sentence: "{実際[じっさい]}に見[み]たことはないよ。"
+  translation: I've never actually seen it.
+  voice: mature-female
+
+- id: hachigatsu
+  word: 八月[はちがつ]
+  meaning: August
+  sentence: "{八月[はちがつ]}は本当[ほんとう]に暑[あつ]かったね。"
+  translation: August was really hot, wasn't it?
+  voice: male
+
+- id: aki
+  word: 秋[あき]
+  meaning: fall, autumn
+  sentence: "{秋[あき]}が一番[いちばん]好[す]きだな。"
+  translation: I like autumn best.
+  voice: mature-female
+  sentence_accent: ア＼キガ イチバンスキ＼ダナ
+
+- id: harau
+  word: 払[はら]う
+  type: godan
+  meaning: to pay
+  sentence: もう{払[はら]いました}か？
+  translation: Have you already paid?
+  voice: male
+
+- id: hidoi
+  word: ひどい
+  meaning: terrible, awful, mean
+  sentence: そんなの、{ひどい}よ。
+  translation: That's awful.
+  voice: female
+
+- id: shougakkou
+  word: 小学校[しょうがっこう]
+  meaning: elementary school
+  sentence: "{小学校[しょうがっこう]}の先生[せんせい]なんです。"
+  translation: I'm an elementary school teacher.
+  voice: mature-female
+
+- id: tsukareru
+  word: 疲[つか]れる
+  type: ichidan
+  meaning: to get tired
+  sentence: 今日[きょう]は本当[ほんとう]に{疲[つか]れた}。
+  translation: I'm really tired today.
+  voice: mature-male
+
+- id: kugatsu
+  word: 九月[くがつ]
+  meaning: September
+  sentence: もう{九月[くがつ]}？早[はや]いね。
+  translation: It's September already? Time flies.
+  voice: mature-female
+
+- id: nama
+  word: 生[なま]
+  meaning: raw, fresh; live
+  sentence: これ、{生[なま]}で食[た]べても大丈夫[だいじょうぶ]？
+  translation: Is it OK to eat this raw?
+  source: tatoeba:8743355
+  voice: female
+
+- id: haru-spring
+  word: 春[はる]
+  meaning: spring (season)
+  sentence: "{春[はる]}と秋[あき]、どっちが好[す]き？"
+  translation: Which do you like better, spring or autumn?
+  source: tatoeba:10763927
+  voice: female
+
+- id: kisetsu
+  word: 季節[きせつ]
+  meaning: season (of the year)
+  sentence: 今[いま]が一番[いちばん]いい{季節[きせつ]}だね。
+  translation: This is the best season, isn't it?
+  voice: mature-female
+
+- id: okoru
+  word: 怒[おこ]る
+  type: godan
+  meaning: to get angry
+  sentence: まだ{怒[おこ]ってる}？
+  translation: Are you still angry?
+  voice: mature-male
+
+- id: fueru
+  word: 増[ふ]える
+  type: ichidan
+  meaning: to increase
+  sentence: 最近[さいきん]、仕事[しごと]が{増[ふ]えて}きた。
+  translation: I've been getting more and more work lately.
+  voice: mature-female

@@ -1,0 +1,388 @@
+- id: zangyou
+  word: 残業[ざんぎょう]
+  type: suru
+  meaning: overtime (work)
+  sentence: 今日[きょう]も{残業[ざんぎょう]}だ。
+  translation: I have to work overtime again today.
+  source: tatoeba:225684
+  voice: male
+
+- id: sutaffu
+  word: スタッフ
+  meaning: staff, crew
+  sentence: "{スタッフ}に聞[き]いてみよう。"
+  translation: Let's ask the staff.
+  voice: female
+  sentence_accent: スタ＼ッフニ キイテミヨ＼オ
+
+- id: tsunagu
+  word: つなぐ
+  type: godan
+  meaning: to connect, to link; to hold (hands)
+  sentence: 手[て]を{つなごう}よ。
+  translation: Let's hold hands.
+  voice: male
+
+- id: neta
+  word: ネタ
+  meaning: joke, material (for a story or an act); sushi topping
+  sentence: その{ネタ}、もう飽[あ]きたよ。
+  translation: I'm tired of that joke.
+  source: tatoeba:11005083
+  voice: female
+
+- id: hiku-play
+  word: 弾[ひ]く
+  type: godan
+  meaning: to play (piano, guitar …)
+  sentence: どんな曲[きょく]{弾[ひ]く}の？
+  translation: What kind of music do you play?
+  voice: mature-male
+
+- id: nebusoku
+  word: 寝不足[ねぶそく]
+  meaning: lack of sleep
+  sentence: ゲームしすぎて{寝不足[ねぶそく]}。
+  translation: I'm short on sleep from too much gaming.
+  voice: male
+  accent: 2
+
+- id: bijutsukan
+  word: 美術館[びじゅつかん]
+  meaning: art museum
+  sentence: 昨日[きのう]、{美術館[びじゅつかん]}に行[い]ってきたよ。
+  translation: I went to an art museum yesterday.
+  source: tatoeba:10238723
+  voice: female
+  accent: 3
+
+- id: yuderu
+  word: 茹[ゆ]でる
+  type: ichidan
+  meaning: to boil (food in water)
+  sentence: 卵[たまご]、何分[なんぷん]{茹[ゆ]でる}？
+  translation: How many minutes should I boil the eggs?
+  voice: mature-male
+
+- id: okage
+  word: おかげ
+  meaning: thanks to
+  sentence: 全部[ぜんぶ]、先生[せんせい]の{おかげ}です。
+  translation: It's all thanks to my teacher.
+  voice: male
+
+- id: kau-pet
+  word: 飼[か]う
+  type: godan
+  meaning: to have, to keep (a pet)
+  sentence: 何[なに]か{飼[か]ってる}？
+  translation: Do you have any pets?
+  voice: mature-female
+
+- id: kabe
+  word: 壁[かべ]
+  meaning: wall
+  sentence: "{壁[かべ]}に何[なに]か書[か]いてあるよ。"
+  translation: There's something written on the wall.
+  voice: mature-male
+  sentence_note: "〜てある means that someone has done something and it is still that way: 書いてある, \"is written\"."
+
+- id: jishin
+  word: 地震[じしん]
+  meaning: earthquake
+  sentence: 今[いま]、{地震[じしん]}あった？
+  translation: Was there an earthquake just now?
+  voice: female
+
+- id: jouken
+  word: 条件[じょうけん]
+  meaning: condition (that must be met); terms
+  sentence: "{条件[じょうけん]}は悪[わる]くないよね。"
+  translation: The terms aren't bad, are they?
+  voice: male
+  sentence_accent: ジョオケ＼ンワ ワル＼クナイヨネ
+
+- id: sudeni
+  word: すでに
+  meaning: already (a bit formal)
+  sentence: 会議[かいぎ]は{すでに}始[はじ]まっています。
+  translation: The meeting has already started.
+  voice: mature-male
+
+- id: souzou
+  word: 想像[そうぞう]
+  type: suru
+  meaning: imagination, imagining
+  sentence: ちょっと{想像[そうぞう]}してみて。
+  translation: Just try to imagine it.
+  voice: male
+
+- id: tasukaru
+  word: 助[たす]かる
+  type: godan
+  meaning: to be a big help; to be saved, to survive
+  sentence: 手伝[てつだ]ってくれて{助[たす]かった}よ。
+  translation: Thanks for helping me out. You saved me.
+  voice: mature-female
+
+- id: tataku
+  word: 叩[たた]く
+  type: godan
+  meaning: to hit, to knock, to clap
+  sentence: 誰[だれ]か壁[かべ]{叩[たた]いてない}？
+  translation: Isn't someone knocking on the wall?
+  voice: mature-male
+  sentence_accent: ダ＼レカ カベ タタ＼イテナイ
+
+- id: tokei
+  word: 時計[とけい]
+  meaning: clock, watch
+  sentence: その{時計[とけい]}、二分[にふん]進[すす]んでるよ。
+  translation: That clock is two minutes fast.
+  source: tatoeba:13885234
+  voice: female
+
+- id: kawaru-swap
+  word: 代[か]わる
+  type: godan
+  meaning: to take over, to put (someone) on the phone
+  sentence: 今[いま]、お母[かあ]さんに{代[か]わる}ね。
+  translation: I'll put Mom on.
+  voice: female
+  sentence_accent: イ＼マ オカ＼アサンニ カワルネ
+
+- id: toshokan
+  word: 図書館[としょかん]
+  meaning: library
+  sentence: "{図書館[としょかん]}で勉強[べんきょう]してるよ。"
+  translation: I'm studying at the library.
+  voice: male
+
+- id: baransu
+  word: バランス
+  meaning: balance
+  sentence: "{バランス}よく食[た]べないとダメだよ。"
+  translation: You have to eat a balanced diet.
+  voice: mature-female
+
+- id: tondemonai
+  word: とんでもない
+  meaning: not at all, don't mention it; outrageous
+  sentence: "{とんでもない}！私[わたし]は何[なに]もしてません。"
+  translation: Not at all! I didn't do anything.
+  voice: mature-male
+  accent: 5
+  sentence_accent: トンデモナ＼イ ワタシワナ＼ニモ シテマセ＼ン
+
+- id: futon
+  word: 布団[ふとん]
+  meaning: futon, bedding
+  sentence: 寒[さむ]くて{布団[ふとん]}から出[で]たくない。
+  translation: It's so cold I don't want to get out of bed.
+  source: tatoeba:10215690
+  voice: mature-female
+  sentence_accent: サム＼クテ フトンカラデタ＼クナイ
+
+- id: manabu
+  word: 学[まな]ぶ
+  type: godan
+  meaning: to learn, to study (a subject, in depth)
+  sentence: 失敗[しっぱい]から{学[まな]ぶ}ことも多[おお]いよ。
+  translation: You learn a lot from your mistakes, too.
+  voice: male
+
+- id: muryou
+  word: 無料[むりょう]
+  meaning: free (of charge)
+  sentence: 子供[こども]は{無料[むりょう]}です。
+  translation: It's free for children.
+  source: tatoeba:14093242
+  voice: female
+
+- id: you
+  word: 酔[よ]う
+  type: godan
+  meaning: to get drunk; to get carsick or seasick
+  sentence: もう{酔[よ]っちゃった}。
+  translation: I'm already drunk.
+  voice: male
+
+- id: remon
+  word: レモン
+  meaning: lemon
+  sentence: 唐揚[からあ]げに{レモン}かけていい？
+  translation: Can I put lemon on the fried chicken?
+  voice: female
+
+- id: wataru
+  word: 渡[わた]る
+  type: godan
+  meaning: to cross, to go across
+  sentence: ここ、{渡[わた]って}も大丈夫[だいじょうぶ]かな？
+  translation: I wonder if it's OK to cross here.
+  voice: male
+
+- id: iriguchi
+  word: 入[い]り口[ぐち]
+  meaning: entrance
+  sentence: "{入[い]り口[ぐち]}はこっちだよ。"
+  translation: The entrance is this way.
+  voice: female
+
+- id: kurisumasu
+  word: クリスマス
+  meaning: Christmas
+  sentence: "{クリスマス}は何[なに]が欲[ほ]しい？"
+  translation: What do you want for Christmas?
+  voice: male
+
+- id: kongetsu
+  word: 今月[こんげつ]
+  meaning: this month
+  sentence: "{今月[こんげつ]}、お金[かね]ないんだよね。"
+  translation: I've got no money this month.
+  voice: female
+
+- id: raigetsu
+  word: 来月[らいげつ]
+  meaning: next month
+  sentence: "{来月[らいげつ]}は忙[いそが]しくなりそう。"
+  translation: It looks like next month will be busy.
+  voice: mature-female
+
+- id: sengetsu
+  word: 先月[せんげつ]
+  meaning: last month
+  sentence: え、{先月[せんげつ]}誕生日[たんじょうび]だったの？
+  translation: Wait, your birthday was last month?
+  voice: mature-female
+
+- id: ogoru
+  word: おごる
+  type: godan
+  meaning: to treat (someone to food or drinks)
+  sentence: 今日[きょう]は俺[おれ]が{おごる}よ。
+  translation: It's on me today.
+  voice: male
+
+- id: sekinin
+  word: 責任[せきにん]
+  meaning: responsibility
+  sentence: 全部[ぜんぶ]私[わたし]の{責任[せきにん]}です。
+  translation: It's all my responsibility.
+  source: tatoeba:4864773
+  voice: female
+
+- id: totsuzen
+  word: 突然[とつぜん]
+  meaning: suddenly, without warning
+  sentence: "{突然[とつぜん]}すみません。"
+  translation: I'm sorry to bother you out of the blue.
+  voice: mature-male
+
+- id: hikari
+  word: 光[ひかり]
+  meaning: light (that shines)
+  sentence: この部屋[へや]、{光[ひかり]}がよく入[はい]るね。
+  translation: This room gets a lot of light.
+  voice: male
+
+- id: massugu
+  word: まっすぐ
+  meaning: straight
+  sentence: このまま{まっすぐ}行[い]ってください。
+  translation: Keep going straight ahead, please.
+  source: tatoeba:11682779
+  voice: female
+
+- id: menkyo
+  word: 免許[めんきょ]
+  meaning: license
+  sentence: うん、{免許[めんきょ]}は持[も]ってるよ。
+  translation: Yeah, I have a license.
+  voice: male
+
+- id: kagaku
+  word: 科学[かがく]
+  meaning: science
+  sentence: "{科学[かがく]}じゃ説明[せつめい]できないよ。"
+  translation: Science can't explain it.
+  voice: mature-male
+  sentence_accent: カ＼ガクジャ セツメエ デキ＼ナイヨ
+
+- id: kaikei
+  word: 会計[かいけい]
+  meaning: the bill; paying, accounting
+  sentence: お{会計[かいけい]}は一緒[いっしょ]でいいですか？
+  translation: Is it okay to put it all on one bill?
+  voice: mature-female
+
+- id: betsubetsu
+  word: 別々[べつべつ]
+  meaning: separate, separately
+  sentence: 会計[かいけい]は{別々[べつべつ]}でお願[ねが]いします。
+  translation: Separate bills, please.
+  voice: male
+  note: Mostly used as 別々に and, before a noun, 別々の.
+
+- id: kamisama
+  word: 神様[かみさま]
+  meaning: god
+  sentence: "{神[かみ]様[さま]}って本当[ほんとう]にいるのかな？"
+  translation: I wonder if God really exists.
+  voice: mature-male
+
+- id: koumuin
+  word: 公務員[こうむいん]
+  meaning: civil servant, government employee
+  sentence: "{公務員[こうむいん]}になりたいんです。"
+  translation: I want to become a civil servant.
+  voice: female
+
+- id: kyuukei
+  word: 休憩[きゅうけい]
+  type: suru
+  meaning: break, rest
+  sentence: ちょっと{休憩[きゅうけい]}しない？
+  translation: Want to take a short break?
+  voice: mature-male
+
+- id: gurasu
+  word: グラス
+  meaning: glass (for wine, beer …)
+  sentence: ワイン{グラス}をもう一[ひと]つください。
+  translation: One more wine glass, please.
+  voice: male
+  sentence_accent: ワイング＼ラスオ モオヒト＼ツ クダサ＼イ
+
+- id: yakedo
+  word: やけど
+  type: suru
+  meaning: burn (injury)
+  sentence: 熱[あつ]いから{やけど}しないでね。
+  translation: It's hot, so don't burn yourself.
+  voice: mature-male
+
+- id: shita-tongue
+  word: 舌[した]
+  meaning: tongue
+  sentence: さっきのお茶[ちゃ]で、{舌[した]}やけどした。
+  translation: I burned my tongue on that tea.
+  voice: mature-male
+  sentence_accent: サ＼ッキノ オチャデ シタ ヤケドシタ
+  note: 猫舌 (ねこじた) is someone who cannot eat or drink hot things.
+
+- id: genba
+  word: 現場[げんば]
+  meaning: the site, the scene (where work or an event happens)
+  sentence: 今[いま]から{現場[げんば]}に行[い]きます。
+  translation: I'm heading to the site now.
+  voice: male
+
+- id: kotowaru
+  word: 断[ことわ]る
+  type: godan
+  meaning: to refuse, to turn down
+  sentence: もう{断[ことわ]った}よ。
+  translation: I already said no.
+  voice: mature-female

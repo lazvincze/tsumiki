@@ -1,0 +1,375 @@
+- id: hatsumoude
+  word: 初詣[はつもうで]
+  meaning: first shrine visit of the year
+  sentence: "{初詣[はつもうで]}はどこに行[い]くの？"
+  translation: Where are you going for your first shrine visit of the year?
+  voice: mature-female
+
+- id: kongo
+  word: 今後[こんご]
+  meaning: from now on, in the future
+  sentence: "{今後[こんご]}はどうするつもり？"
+  translation: What are you planning to do from now on?
+  voice: male
+
+- id: tappuri
+  word: たっぷり
+  meaning: plenty, more than enough
+  sentence: 時間[じかん]は{たっぷり}あるよ。
+  translation: We have plenty of time.
+  voice: female
+
+- id: zakkuri
+  word: ざっくり
+  meaning: roughly, broadly (explaining, estimating)
+  sentence: "{ざっくり}説明[せつめい]するね。"
+  translation: I'll explain it roughly.
+  voice: mature-male
+
+- id: guchi
+  word: 愚痴[ぐち]
+  meaning: complaining, venting
+  sentence: "{愚痴[ぐち]}ならいくらでも聞[き]くよ。"
+  translation: You can vent to me as much as you like.
+  voice: mature-female
+
+- id: oni
+  word: 鬼[おに]
+  meaning: ogre, demon; "it" (in a game of tag)
+  sentence: じゃあ、次[つぎ]は私[わたし]が{鬼[おに]}ね。
+  translation: All right, I'm it next.
+  source: tatoeba:12689204
+  voice: female
+
+- id: kanemochi
+  word: 金持[かねも]ち
+  meaning: rich person
+  sentence: お{金持[かねも]ち}になりたい！
+  translation: I want to be rich!
+  voice: male
+
+- id: iwayuru
+  word: いわゆる
+  meaning: so-called, what you would call
+  sentence: これが{いわゆる}大人[おとな]の味[あじ]ってやつか。
+  translation: So this is what they call a grown-up taste.
+  voice: female
+  sentence_note: 〜ってやつ means "what people call …" and often comes with いわゆる. 大人の味 is a taste that most children do not like, such as black coffee.
+
+- id: retsu
+  word: 列[れつ]
+  meaning: line, row
+  sentence: これ、何[なん]の{列[れつ]}ですか？
+  translation: What is this line for?
+  voice: male
+
+- id: genkan
+  word: 玄関[げんかん]
+  meaning: front door, entrance hall (of a home)
+  sentence: "{玄関[げんかん]}に誰[だれ]か来[き]てるよ。"
+  translation: There's someone at the front door.
+  source: tatoeba:203196
+  voice: mature-female
+
+- id: koru
+  word: 凝[こ]る
+  type: godan
+  meaning: to get stiff (shoulders, neck); to be really into
+  sentence: 肩[かた]が{凝[こ]ってる}んです。
+  translation: My shoulders feel stiff.
+  source: tatoeba:175203
+  voice: male
+
+- id: oomisoka
+  word: 大晦日[おおみそか]
+  meaning: New Year's Eve
+  sentence: "{大晦日[おおみそか]}は家[いえ]でゆっくりします。"
+  translation: I'm taking it easy at home on New Year's Eve.
+  voice: mature-male
+
+- id: kotsu
+  word: コツ
+  meaning: knack, trick (to doing something)
+  sentence: 何[なに]か{コツ}があるの？
+  translation: Is there a trick to it?
+  voice: female
+
+- id: zou
+  word: ゾウ
+  meaning: elephant
+  sentence: "{ゾウ}って意外[いがい]と泳[およ]げるんだって。"
+  translation: Apparently elephants can swim, believe it or not.
+  voice: mature-male
+
+- id: suberu
+  word: 滑[すべ]る
+  type: godan
+  meaning: to slip, to slide
+  sentence: 道[みち]が{滑[すべ]る}から気[き]をつけてね。
+  translation: The road's slippery, so be careful.
+  voice: female
+
+- id: rimokon
+  word: リモコン
+  meaning: remote control
+  sentence: テレビの{リモコン}、どこ？
+  translation: Where's the TV remote?
+  voice: female
+
+- id: shusseki
+  word: 出席[しゅっせき]
+  type: suru
+  meaning: attendance, being present (at a meeting, class, ceremony)
+  sentence: 会議[かいぎ]には{出席[しゅっせき]}できません。
+  translation: I can't attend the meeting.
+  voice: mature-female
+
+- id: taijuu
+  word: 体重[たいじゅう]
+  meaning: (body) weight
+  sentence: "{体重[たいじゅう]}、また増[ふ]えちゃった。"
+  translation: I've put on weight again.
+  voice: male
+
+- id: taichou
+  word: 体調[たいちょう]
+  meaning: physical condition, how one's body feels
+  sentence: "{体調[たいちょう]}管理[かんり]も仕事[しごと]のうちだよ。"
+  translation: Looking after your health is part of the job, too.
+  voice: mature-male
+  note: Your general physical condition. 調子 is how well something or someone is working.
+  sentence_note: 仕事のうち means "part of the job". This うち is not the word for "home".
+
+- id: esukareetaa
+  word: エスカレーター
+  meaning: escalator
+  sentence: "{エスカレーター}、止[と]まってるね。"
+  translation: The escalator isn't running.
+  voice: female
+
+- id: tensai
+  word: 天才[てんさい]
+  meaning: genius
+  sentence: もしかして{天才[てんさい]}？
+  translation: Are you some kind of genius?
+  voice: male
+
+- id: denchi
+  word: 電池[でんち]
+  meaning: battery
+  sentence: "{電池[でんち]}が切[き]れちゃった。"
+  translation: My battery's dead.
+  source: tatoeba:10778320
+  voice: female
+
+- id: sutanpu
+  word: スタンプ
+  meaning: sticker (in a chat app); rubber stamp
+  sentence: "{スタンプ}だけ送[おく]ってきた。"
+  translation: They only sent me a sticker.
+  voice: mature-male
+
+- id: torikaeru
+  word: 取[と]り替[か]える
+  type: ichidan
+  meaning: to replace (old with new)
+  sentence: 電池[でんち]、もう{取[と]り替[か]えた}？
+  translation: Have you replaced the batteries yet?
+  voice: mature-female
+
+- id: danbou
+  word: 暖房[だんぼう]
+  meaning: heating
+  sentence: "{暖房[だんぼう]}、つけようか？"
+  translation: Should I turn on the heat?
+  voice: mature-male
+  sentence_accent: ダンボオ ツケヨ＼オカ
+
+- id: kouza
+  word: 口座[こうざ]
+  meaning: bank account
+  sentence: "{口座[こうざ]}を作[つく]りたいんですが。"
+  translation: I'd like to open an account.
+  voice: mature-male
+  sentence_accent: コオザオ ツクリタ＼インデスガ
+
+- id: dougu
+  word: 道具[どうぐ]
+  meaning: tool, equipment, gear
+  sentence: キャンプの{道具[どうぐ]}は持[も]ってるの？
+  translation: Do you have any camping gear?
+  source: tatoeba:8655742
+  voice: male
+
+- id: toumorokoshi
+  word: とうもろこし
+  meaning: corn
+  sentence: この{とうもろこし}、すごく甘[あま]い！
+  translation: This corn is really sweet!
+  voice: mature-male
+
+- id: nagaiki
+  word: 長生[ながい]き
+  type: suru
+  meaning: living long
+  sentence: "{長生[ながい]き}してね、おばあちゃん。"
+  translation: Live a long life, Grandma.
+  voice: female
+
+- id: ningyou
+  word: 人形[にんぎょう]
+  meaning: doll
+  sentence: この{人形[にんぎょう]}、ちょっと怖[こわ]い。
+  translation: This doll is a little scary.
+  voice: male
+
+- id: reibou
+  word: 冷房[れいぼう]
+  meaning: air conditioning (for cooling)
+  sentence: "{冷房[れいぼう]}、強[つよ]すぎない？"
+  translation: Isn't the air conditioning too strong?
+  voice: mature-female
+
+- id: keigo
+  word: 敬語[けいご]
+  meaning: polite language
+  sentence: "{敬語[けいご]}は使[つか]わなくていいよ。"
+  translation: You don't have to use polite language with me.
+  voice: female
+
+- id: tani
+  word: 単位[たんい]
+  meaning: (university) credit; unit (of measurement)
+  sentence: "{単位[たんい]}が足[た]りなくて卒業[そつぎょう]できない！"
+  translation: I don't have enough credits to graduate!
+  voice: male
+  sentence_accent: タ＼ンイガ タリナ＼クテ ソツギョオデキ＼ナイ
+
+- id: tezukuri
+  word: 手作[てづく]り
+  meaning: homemade, handmade
+  sentence: これ、{手作[てづく]り}なの？すごい！
+  translation: This is homemade? Wow!
+  voice: mature-female
+
+- id: hourensou
+  word: ほうれん草[そう]
+  meaning: spinach
+  sentence: "{ほうれん草[そう]}、スープに入[い]れようか。"
+  translation: Shall I put some spinach in the soup?
+  voice: mature-male
+
+- id: baiku
+  word: バイク
+  meaning: motorcycle
+  sentence: "{バイク}で来[き]たの？"
+  translation: Did you come by motorcycle?
+  voice: female
+
+- id: sassato
+  word: さっさと
+  meaning: quickly (impatient)
+  sentence: "{さっさと}終[お]わらせて帰[かえ]ろう。"
+  translation: Let's get this done quickly and go home.
+  voice: mature-male
+  sentence_accent: サ＼ッサト オワラセテカエロ＼オ
+  sentence_note: 終わらせる means "to get something finished".
+
+- id: hirogaru
+  word: 広[ひろ]がる
+  type: godan
+  meaning: to spread, to widen (by itself)
+  sentence: 雲[くも]が{広[ひろ]がって}きたね。
+  translation: It's clouding over.
+  voice: male
+
+- id: shinchou
+  word: 身長[しんちょう]
+  meaning: (body) height
+  sentence: "{身長[しんちょう]}、いくつあるの？"
+  translation: How tall are you?
+  voice: mature-female
+
+- id: ninchishou
+  word: 認知症[にんちしょう]
+  meaning: dementia
+  sentence: おばあちゃんは{認知症[にんちしょう]}なんです。
+  translation: My grandmother has dementia.
+  voice: female
+
+- id: gomibako
+  word: ゴミ箱[ばこ]
+  meaning: trash can
+  sentence: "{ゴミ箱[ばこ]}、いっぱいだよ。"
+  translation: The trash can is full.
+  voice: mature-male
+
+- id: purezento
+  word: プレゼント
+  type: suru
+  meaning: present, gift
+  sentence: はい、誕生日[たんじょうび]{プレゼント}！
+  translation: Here, your birthday present!
+  voice: male
+
+- id: moriagaru
+  word: 盛[も]り上[あ]がる
+  type: godan
+  meaning: to get lively, to have a great time (a group)
+  sentence: 昨日[きのう]の飲[の]み会[かい]、{盛[も]り上[あ]がった}ね。
+  translation: We had a great time out drinking last night.
+  voice: male
+
+- id: jimu
+  word: ジム
+  meaning: gym
+  sentence: 今日[きょう]は{ジム}に行[い]く気[き]がしない。
+  translation: I don't feel like going to the gym today.
+  voice: mature-male
+
+- id: maku
+  word: 巻[ま]く
+  type: godan
+  meaning: to wrap (around), to roll up
+  sentence: タオルを頭[あたま]に{巻[ま]いて}。
+  translation: Wrap the towel around your head.
+  voice: mature-female
+
+- id: gohoubi
+  word: ご褒美[ほうび]
+  meaning: reward, treat
+  sentence: 頑張[がんば]ったから{ご褒美[ほうび]}！
+  translation: A treat for all that hard work!
+  voice: female
+
+- id: jikkuri
+  word: じっくり
+  meaning: carefully, taking one's time
+  sentence: "{じっくり}考[かんが]えてから決[き]めよう。"
+  translation: Let's think it over carefully before deciding.
+  voice: mature-male
+
+- id: yurui
+  word: 緩[ゆる]い
+  meaning: loose (clothes); lenient, relaxed
+  sentence: この靴[くつ]、ちょっと{緩[ゆる]い}。
+  translation: These shoes are a little loose.
+  source: tatoeba:222254
+  voice: male
+
+- id: waku
+  word: 沸[わ]く
+  type: godan
+  meaning: to come to a boil, to get hot (bath)
+  sentence: お風呂[ふろ]、{沸[わ]いた}よ。
+  translation: The bath is ready.
+  source: tatoeba:226695
+  voice: female
+
+- id: kyuukou
+  word: 急行[きゅうこう]
+  meaning: express train
+  sentence: この駅[えき]、{急行[きゅうこう]}は止[と]まらないよ。
+  translation: Express trains don't stop at this station.
+  voice: mature-female
+  note: 特急 (とっきゅう) is even faster. 各駅停車 (かくえきていしゃ) stops at every station.

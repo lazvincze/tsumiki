@@ -1,0 +1,375 @@
+- id: tairyoku
+  word: 体力[たいりょく]
+  meaning: stamina, physical strength
+  sentence: 最近[さいきん]、{体力[たいりょく]}が落[お]ちてきた。
+  translation: I've been losing my stamina lately.
+  voice: mature-female
+
+- id: damaru
+  word: 黙[だま]る
+  type: godan
+  meaning: to be silent, to stop talking
+  sentence: ちょっと{黙[だま]ってて}。
+  translation: Be quiet for a second.
+  voice: mature-male
+
+- id: omimai
+  word: お見舞[みま]い
+  meaning: visit to someone who is ill
+  sentence: 明日[あした]、{お見舞[みま]い}に行[い]くね。
+  translation: I'll come and visit you in the hospital tomorrow.
+  voice: male
+
+- id: tsubusu
+  word: 潰[つぶ]す
+  type: godan
+  meaning: to kill (time); to crush, to squash
+  sentence: カフェで時間[じかん]を{潰[つぶ]してた}。
+  translation: I was killing time at a café.
+  voice: female
+
+- id: sasaeru
+  word: 支[ささ]える
+  type: ichidan
+  meaning: to support, to hold up
+  sentence: 家族[かぞく]がいつも{支[ささ]えて}くれた。
+  translation: My family was always there for me.
+  voice: mature-male
+
+- id: teishutsu
+  word: 提出[ていしゅつ]
+  type: suru
+  meaning: handing in, submitting (formal)
+  sentence: 書類[しょるい]は明日[あした]までに{提出[ていしゅつ]}してください。
+  translation: Please hand in the documents by tomorrow.
+  voice: male
+
+- id: nureru
+  word: 濡[ぬ]れる
+  type: ichidan
+  meaning: to get wet
+  sentence: そこ、{濡[ぬ]れてる}から座[すわ]らないで。
+  translation: That spot is wet, so don't sit there.
+  voice: female
+
+- id: shitagi
+  word: 下着[したぎ]
+  meaning: underwear
+  sentence: 雨[あめ]で{下着[したぎ]}まで濡[ぬ]れちゃった。
+  translation: Even my underwear got wet in the rain.
+  voice: male
+
+- id: tsuukin
+  word: 通勤[つうきん]
+  type: suru
+  meaning: commuting (to work)
+  sentence: "{通勤[つうきん]}に一時間[いちじかん]かかるんです。"
+  translation: My commute takes an hour.
+  voice: mature-female
+
+- id: hieru
+  word: 冷[ひ]える
+  type: ichidan
+  meaning: to get cold, to be chilled
+  sentence: ビール、{冷[ひ]えてる}よ。
+  translation: The beer's cold.
+  source: tatoeba:9281407
+  voice: male
+
+- id: maguro
+  word: マグロ
+  meaning: tuna
+  sentence: "{マグロ}のお寿司[すし]が一番[いちばん]好[す]き。"
+  translation: I like tuna sushi best.
+  voice: mature-female
+
+- id: douryou
+  word: 同僚[どうりょう]
+  meaning: colleague
+  sentence: "{同僚[どうりょう]}が一人[ひとり]辞[や]めるんだって。"
+  translation: Apparently one of my colleagues is quitting.
+  voice: female
+
+- id: fooku
+  word: フォーク
+  meaning: fork
+  sentence: "{フォーク}、もう一[ひと]つもらえる？"
+  translation: Can I get another fork?
+  voice: male
+  sentence_accent: フォ＼オク モオヒト＼ツ モラエル
+
+- id: honjitsu
+  word: 本日[ほんじつ]
+  meaning: today (formal)
+  sentence: "{本日[ほんじつ]}はお休[やす]みです。"
+  translation: We are closed today.
+  voice: mature-male
+
+- id: herasu
+  word: 減[へ]らす
+  type: godan
+  meaning: to reduce, to cut down on
+  sentence: 荷物[にもつ]、もう少[すこ]し{減[へ]らしたら}？
+  translation: Why don't you take a bit less luggage?
+  voice: mature-female
+
+- id: washoku
+  word: 和食[わしょく]
+  meaning: Japanese food
+  sentence: 今日[きょう]は{和食[わしょく]}がいいな。
+  translation: I feel like Japanese food today.
+  voice: mature-male
+
+- id: geinin
+  word: 芸人[げいにん]
+  meaning: comedian
+  sentence: あの{芸人[げいにん]}、テレビでよく見[み]るね。
+  translation: You see that comedian on TV a lot.
+  voice: male
+
+- id: riaru
+  word: リアル
+  type: na
+  meaning: realistic, real
+  sentence: このゲーム、すごく{リアル}だね。
+  translation: This game is really realistic.
+  voice: female
+
+- id: ryoushin
+  word: 両親[りょうしん]
+  meaning: (both) parents
+  sentence: ご{両親[りょうしん]}はお元気[げんき]ですか？
+  translation: How are your parents?
+  voice: mature-female
+
+- id: teepu
+  word: テープ
+  meaning: tape
+  sentence: "{テープ}貼[は]っとけば大丈夫[だいじょうぶ]。"
+  translation: Just put some tape on it and it'll be fine.
+  voice: female
+
+- id: mirai
+  word: 未来[みらい]
+  meaning: the (distant) future
+  sentence: "{未来[みらい]}に行[い]けたら何[なに]がしたい？"
+  translation: If you could go to the future, what would you want to do?
+  voice: female
+
+- id: tsuyu
+  word: 梅雨[つゆ]
+  meaning: rainy season (June to July)
+  sentence: もうすぐ{梅雨[つゆ]}だね。
+  translation: The rainy season is almost here.
+  voice: male
+
+- id: yuushuu
+  word: 優秀[ゆうしゅう]
+  type: na
+  meaning: excellent, brilliant (person, grades)
+  sentence: "{優秀[ゆうしゅう]}な学生[がくせい]だったらしいよ。"
+  translation: Apparently they were an excellent student.
+  voice: male
+
+- id: rentaru
+  word: レンタル
+  type: suru
+  meaning: renting (things for a short time)
+  sentence: スキーは{レンタル}できます。
+  translation: You can rent skis.
+  source: tatoeba:8954185
+  voice: female
+
+- id: kusuguttai
+  word: くすぐったい
+  meaning: ticklish
+  sentence: やめて！{くすぐったい}！
+  translation: Stop it! That tickles!
+  voice: male
+  accent: 5
+  sentence_accent: ヤメテ クスグッタ＼イ
+
+- id: kaku-scratch
+  word: 掻[か]く
+  type: godan
+  meaning: to scratch (an itch)
+  sentence: "{掻[か]かないで}、余計[よけい]痒[かゆ]くなるよ。"
+  translation: Don't scratch, it'll only get itchier.
+  voice: mature-male
+
+- id: kakujitsu
+  word: 確実[かくじつ]
+  type: na
+  meaning: certain, reliable, sure
+  sentence: この方法[ほうほう]が一番[いちばん]{確実[かくじつ]}だよ。
+  translation: This way is the most reliable.
+  source: tatoeba:1690218
+  voice: mature-female
+
+- id: uranai
+  word: 占[うらな]い
+  meaning: fortune-telling
+  sentence: "{占[うらな]い}とか信[しん]じる？"
+  translation: Do you believe in fortune-telling and things like that?
+  voice: mature-female
+
+- id: kakusu
+  word: 隠[かく]す
+  type: godan
+  meaning: to hide (something)
+  sentence: 何[なに]{隠[かく]してる}の？
+  translation: What are you hiding?
+  voice: mature-male
+
+- id: niji
+  word: 虹[にじ]
+  meaning: rainbow
+  sentence: 見[み]て！{虹[にじ]}が出[で]てる！
+  translation: Look! There's a rainbow!
+  voice: female
+
+- id: gimon
+  word: 疑問[ぎもん]
+  meaning: doubt, question (in one's mind)
+  sentence: ずっと{疑問[ぎもん]}に思[おも]ってたんだけど。
+  translation: There's something I've always wondered about.
+  voice: mature-female
+
+- id: kengaku
+  word: 見学[けんがく]
+  type: suru
+  meaning: visit (to a factory, a class …) to see how it works
+  sentence: はい、{見学[けんがく]}だけでも大丈夫[だいじょうぶ]です。
+  translation: Yes, you're welcome to just have a look.
+  voice: female
+
+- id: rouka
+  word: 廊下[ろうか]
+  meaning: corridor, hallway
+  sentence: "{廊下[ろうか]}は走[はし]らないで！"
+  translation: No running in the corridor!
+  voice: mature-female
+
+- id: genin
+  word: 原因[げんいん]
+  meaning: cause (of a problem)
+  sentence: "{原因[げんいん]}は何[なん]だったの？"
+  translation: What was the cause?
+  voice: female
+
+- id: sansuu
+  word: 算数[さんすう]
+  meaning: arithmetic, math (in elementary school)
+  sentence: "{算数[さんすう]}、苦手[にがて]だったな。"
+  translation: I was bad at math as a kid.
+  voice: female
+
+- id: houritsu
+  word: 法律[ほうりつ]
+  meaning: law
+  sentence: 日本[にほん]の{法律[ほうりつ]}ではダメなんだよ。
+  translation: It's not allowed under Japanese law.
+  voice: mature-female
+
+- id: jamu
+  word: ジャム
+  meaning: jam
+  sentence: この{ジャム}、自分[じぶん]で作[つく]ったの？
+  translation: Did you make this jam yourself?
+  voice: mature-female
+
+- id: sugosu
+  word: 過[す]ごす
+  type: godan
+  meaning: to spend (time)
+  sentence: お正月[しょうがつ]は実家[じっか]で{過[す]ごす}の？
+  translation: Are you spending New Year at your parents' place?
+  voice: mature-male
+
+- id: seifuku
+  word: 制服[せいふく]
+  meaning: uniform
+  sentence: あの学校[がっこう]、{制服[せいふく]}可愛[かわい]いよね。
+  translation: That school has cute uniforms.
+  voice: female
+
+- id: kaji-housework
+  word: 家事[かじ]
+  meaning: housework
+  sentence: "{家事[かじ]}は二人[ふたり]でやってます。"
+  translation: We share the housework.
+  voice: mature-female
+
+- id: tane
+  word: 種[たね]
+  meaning: seed, pit
+  sentence: スイカの{種[たね]}、飲[の]んじゃった！
+  translation: I swallowed a watermelon seed!
+  voice: male
+  sentence_accent: スイカノタ＼ネ ノ＼ンジャッタ
+
+- id: tannin
+  word: 担任[たんにん]
+  meaning: homeroom teacher, being in charge of a class
+  sentence: "{担任[たんにん]}の先生[せんせい]は誰[だれ]？"
+  translation: Who's your homeroom teacher?
+  source: tatoeba:98445
+  voice: mature-female
+
+- id: shinya
+  word: 深夜[しんや]
+  meaning: late at night
+  sentence: "{深夜[しんや]}のラーメンは最高[さいこう]だね。"
+  translation: Late-night ramen is the best.
+  voice: mature-male
+
+- id: chichioya
+  word: 父親[ちちおや]
+  meaning: father (as a role, more objective)
+  sentence: "{父親[ちちおや]}になるって、どんな気持[きも]ち？"
+  translation: What does it feel like to become a father?
+  voice: male
+
+- id: shikaku
+  word: 資格[しかく]
+  meaning: certification, license; qualification
+  sentence: 何[なに]か{資格[しかく]}持[も]ってる？
+  translation: Do you have any certifications?
+  voice: mature-female
+
+- id: honrai
+  word: 本来[ほんらい]
+  meaning: originally, as it should have been
+  sentence: "{本来[ほんらい]}は明日[あした]の予定[よてい]でした。"
+  translation: It was originally planned for tomorrow.
+  voice: female
+
+- id: hada
+  word: 肌[はだ]
+  meaning: skin (of a person)
+  sentence: 冬[ふゆ]は{肌[はだ]}が乾燥[かんそう]するね。
+  translation: Your skin gets dry in winter, doesn't it?
+  source: tatoeba:121344
+  voice: male
+
+- id: kion
+  word: 気温[きおん]
+  meaning: air temperature
+  sentence: 明日[あした]の{気温[きおん]}、三十五度[さんじゅうごど]だって。
+  translation: They say it'll be 35 degrees tomorrow.
+  voice: mature-male
+
+- id: fuzakeru
+  word: ふざける
+  type: ichidan
+  meaning: to joke around, to mess around
+  sentence: "{ふざけないで}よ！"
+  translation: Stop messing around!
+  voice: mature-female
+
+- id: heikin
+  word: 平均[へいきん]
+  meaning: average
+  sentence: "{平均[へいきん]}より少[すこ]し高[たか]いよ。"
+  translation: It's a little above average.
+  voice: female

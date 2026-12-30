@@ -1,0 +1,386 @@
+- id: kesa
+  word: 今朝[けさ]
+  meaning: this morning
+  sentence: "{今朝[けさ]}は寒[さむ]かったね。"
+  translation: It was cold this morning.
+  voice: mature-female
+
+- id: koudou
+  word: 行動[こうどう]
+  type: suru
+  meaning: action, behavior
+  sentence: 一人[ひとり]で{行動[こうどう]}しないでね。
+  translation: Don't go off on your own, okay?
+  voice: mature-female
+
+- id: gomi
+  word: ゴミ
+  meaning: trash, garbage
+  sentence: "{ゴミ}、出[だ]しといて。"
+  translation: Take out the trash.
+  source: tatoeba:9457852
+  voice: male
+  sentence_accent: ゴミ ダ＼シトイテ
+
+- id: utsukushii
+  word: 美[うつく]しい
+  meaning: beautiful (more formal than きれい)
+  sentence: 本当[ほんとう]に{美[うつく]しい}声[こえ]ですね。
+  translation: What a truly beautiful voice.
+  voice: mature-female
+
+- id: appu
+  word: アップ
+  type: suru
+  meaning: upload; going up, increase
+  sentence: 写真[しゃしん]、あとで{アップ}するね。
+  translation: I'll upload the photos later.
+  voice: male
+
+- id: saiaku
+  word: 最悪[さいあく]
+  type: na
+  meaning: the worst, awful
+  sentence: "{最悪[さいあく]}、スマホ忘[わす]れた。"
+  translation: Oh no, I forgot my phone.
+  voice: male
+
+- id: jitensha
+  word: 自転車[じてんしゃ]
+  meaning: bicycle
+  sentence: 学校[がっこう]まで{自転車[じてんしゃ]}で行[い]ってるの？
+  translation: Do you go to school by bike?
+  voice: female
+
+- id: todoku
+  word: 届[とど]く
+  type: godan
+  meaning: to reach, to arrive (package)
+  sentence: 荷物[にもつ]、まだ{届[とど]いてない}よ。
+  translation: The package hasn't arrived yet.
+  voice: mature-male
+
+- id: nagasu
+  word: 流[なが]す
+  type: godan
+  meaning: to play (music); to flush, to wash away
+  sentence: 音楽[おんがく]でも{流[なが]そう}か。
+  translation: Shall I put on some music?
+  voice: male
+  sentence_accent: オ＼ンガクデモ ナガソ＼オカ
+
+- id: hashi
+  word: 箸[はし]
+  meaning: chopsticks
+  sentence: お{箸[はし]}、どこにある？
+  translation: Where are the chopsticks?
+  voice: mature-male
+  note: Usually heard as お箸.
+
+- id: tegami
+  word: 手紙[てがみ]
+  meaning: letter (that one sends)
+  sentence: "{手紙[てがみ]}、届[とど]いた？"
+  translation: Did you get my letter?
+  voice: male
+
+- id: akai
+  word: 赤[あか]い
+  meaning: red
+  sentence: 顔[かお]が{赤[あか]い}けど、大丈夫[だいじょうぶ]？
+  translation: Your face is red. Are you okay?
+  voice: mature-female
+
+- id: imouto
+  word: 妹[いもうと]
+  meaning: younger sister
+  sentence: "{妹[いもうと]}とよく間違[まちが]えられる。"
+  translation: People often mistake me for my younger sister.
+  voice: female
+
+- id: gasu
+  word: ガス
+  meaning: gas
+  sentence: "{ガス}、ちゃんと消[け]した？"
+  translation: Did you turn off the gas properly?
+  voice: male
+
+- id: jikoshoukai
+  word: 自己紹介[じこしょうかい]
+  type: suru
+  meaning: introducing oneself
+  sentence: じゃあ、{自己紹介[じこしょうかい]}してください。
+  translation: Well then, please introduce yourself.
+  voice: mature-male
+
+- id: soutou
+  word: 相当[そうとう]
+  meaning: considerably, seriously (stronger and a bit stiffer than かなり)
+  sentence: お母[かあ]さん、{相当[そうとう]}怒[おこ]ってるよ。
+  translation: Mom's seriously angry.
+  voice: female
+  sentence_accent: オカ＼アサン ソオトオ オコ＼ッテルヨ
+
+- id: oome
+  word: 多[おお]め
+  meaning: a bit more than usual, on the generous side
+  sentence: ちょっと{多[おお]め}に作[つく]ったよ。
+  translation: I made a little extra.
+  voice: mature-female
+  note: "め after an adjective means \"on the ... side\": 少なめ, 大きめ, 早め."
+
+- id: shouchuu
+  word: 焼酎[しょうちゅう]
+  meaning: shochu (Japanese distilled spirit)
+  sentence: "{焼酎[しょうちゅう]}はあまり飲[の]めないんだよね。"
+  translation: I can't really drink shochu.
+  voice: male
+
+- id: tsutaeru
+  word: 伝[つた]える
+  type: ichidan
+  meaning: to tell, to pass on (a message)
+  sentence: みんなに{伝[つた]えて}おいて。
+  translation: Let everyone know.
+  voice: male
+
+- id: zureru
+  word: ずれる
+  type: ichidan
+  meaning: to be slightly off, to shift out of place
+  sentence: 時間[じかん]がちょっと{ずれてる}よ。
+  translation: The time's slightly off.
+  voice: mature-male
+
+- id: donichi
+  word: 土日[どにち]
+  meaning: weekend, Saturday and Sunday
+  sentence: "{土日[どにち]}は人[ひと]が多[おお]いよ。"
+  translation: It's crowded on weekends.
+  voice: mature-female
+
+- id: nyuuin
+  word: 入院[にゅういん]
+  type: suru
+  meaning: being in the hospital, hospitalization
+  sentence: 一週間[いっしゅうかん]{入院[にゅういん]}してたんだ。
+  translation: I was in the hospital for a week.
+  source: tatoeba:10907087
+  voice: male
+
+- id: hoomu
+  word: ホーム
+  meaning: (train) platform
+  sentence: 何番[なんばん]{ホーム}ですか？
+  translation: Which platform is it?
+  source: tatoeba:11992656
+  voice: female
+
+- id: omiyage
+  word: お土産[みやげ]
+  meaning: souvenir
+  sentence: 家族[かぞく]に{お土産[みやげ]}買[か]わないと。
+  translation: I have to buy souvenirs for my family.
+  voice: mature-male
+
+- id: kanashii
+  word: 悲[かな]しい
+  meaning: sad
+  sentence: "{悲[かな]しい}時[とき]は泣[な]いていいんだよ。"
+  translation: When you're sad, it's okay to cry.
+  source: tatoeba:8579812
+  voice: mature-female
+  sentence_accent: カナシ＼イトキワ ナイテイ＼インダヨ
+
+- id: gyouza
+  word: 餃子[ぎょうざ]
+  meaning: gyoza (dumplings)
+  sentence: "{餃子[ぎょうざ]}、もう一[ひと]つ食[た]べる？"
+  translation: Want another gyoza?
+  voice: mature-male
+  sentence_accent: ギョオザ モオヒト＼ツ タベ＼ル
+
+- id: kona
+  word: 粉[こな]
+  meaning: powder; flour
+  sentence: この{粉[こな]}、何[なに]に使[つか]うの？
+  translation: What's this powder for?
+  voice: mature-female
+
+- id: kikai
+  word: 機械[きかい]
+  meaning: machine
+  sentence: この{機械[きかい]}、調子[ちょうし]が悪[わる]いな。
+  translation: This machine isn't working right.
+  source: tatoeba:222459
+  voice: male
+  accent: 2
+  sentence_accent: コノ キカ＼イ チョオシガ ワル＼イナ
+
+- id: kuse
+  word: 癖[くせ]
+  meaning: habit (often a bad or unconscious one)
+  sentence: ごめん、昔[むかし]からの{癖[くせ]}で。
+  translation: Sorry, it's an old habit.
+  voice: mature-female
+
+- id: rusu
+  word: 留守[るす]
+  meaning: not at home, being out
+  sentence: 電話[でんわ]したけど{留守[るす]}だったよ。
+  translation: I called, but nobody was home.
+  voice: male
+
+- id: kumo
+  word: 雲[くも]
+  meaning: cloud
+  sentence: 今日[きょう]は{雲[くも]}が多[おお]いね。
+  translation: It's pretty cloudy today.
+  voice: mature-male
+
+- id: kopii
+  word: コピー
+  type: suru
+  meaning: copy, photocopy
+  sentence: これ、{コピー}しておいて。
+  translation: Make a copy of this, please.
+  source: tatoeba:12093669
+  voice: mature-female
+
+- id: saa
+  word: さあ
+  meaning: come on, well then; (as a reply) hmm, who knows
+  sentence: "{さあ}、始[はじ]めましょう。"
+  translation: Well then, let's begin.
+  source: tatoeba:216873
+  voice: mature-male
+
+- id: tabemono
+  word: 食[た]べ物[もの]
+  meaning: food
+  sentence: 嫌[きら]いな{食[た]べ物[もの]}はありますか？
+  translation: Is there any food you don't like?
+  voice: female
+
+- id: nomimono
+  word: 飲[の]み物[もの]
+  meaning: drink, beverage
+  sentence: お{飲[の]み物[もの]}は何[なに]にしますか？
+  translation: What would you like to drink?
+  source: tatoeba:3371912
+  voice: mature-female
+
+- id: aisatsu
+  word: 挨拶[あいさつ]
+  type: suru
+  meaning: greeting, saying hello
+  sentence: ちゃんと{挨拶[あいさつ]}した？
+  translation: Did you say hello properly?
+  voice: mature-male
+
+- id: inaka
+  word: 田舎[いなか]
+  meaning: the countryside; one's hometown
+  sentence: 実家[じっか]は{田舎[いなか]}なんです。
+  translation: My parents' home is in the countryside.
+  voice: female
+
+- id: ugokasu
+  word: 動[うご]かす
+  type: godan
+  meaning: to move (something)
+  sentence: 車[くるま]、{動[うご]かして}もらえますか？
+  translation: Could you move your car?
+  source: tatoeba:148938
+  voice: mature-male
+
+- id: senchi
+  word: センチ
+  meaning: centimeter
+  sentence: あと{五[ご]センチ}右[みぎ]に動[うご]かして。
+  translation: Move it another five centimeters to the right.
+  voice: male
+
+- id: kudamono
+  word: 果物[くだもの]
+  meaning: fruit (the everyday word)
+  sentence: "{果物[くだもの]}は何[なに]が好[す]き？"
+  translation: What fruit do you like?
+  voice: female
+
+- id: eigakan
+  word: 映画館[えいがかん]
+  meaning: movie theater
+  sentence: 新[あたら]しい{映画館[えいがかん]}、もう行[い]った？
+  translation: Have you been to the new movie theater yet?
+  voice: male
+
+- id: tasu
+  word: 足[た]す
+  type: godan
+  meaning: to add
+  sentence: 砂糖[さとう]をもう少[すこ]し{足[た]して}。
+  translation: Add a little more sugar.
+  source: tatoeba:170873
+  voice: mature-female
+
+- id: danshi
+  word: 男子[だんし]
+  meaning: boys (as a group, at school)
+  sentence: うちのクラスは{男子[だんし]}が多[おお]いよ。
+  translation: There are a lot of boys in our class.
+  voice: male
+
+- id: nuru
+  word: 塗[ぬ]る
+  type: godan
+  meaning: to spread on, to paint, to apply
+  sentence: パンにバターを{塗[ぬ]って}。
+  translation: Put some butter on the bread.
+  source: tatoeba:11625305
+  voice: female
+
+- id: bangou
+  word: 番号[ばんごう]
+  meaning: number (for identifying something)
+  sentence: 電話[でんわ]{番号[ばんごう]}、教[おし]えて。
+  translation: Tell me your phone number.
+  voice: mature-male
+
+- id: hanashikakeru
+  word: 話[はな]しかける
+  type: ichidan
+  meaning: to talk to, to start a conversation with
+  sentence: 今[いま]は{話[はな]しかけない}で。
+  translation: Don't talk to me right now.
+  voice: male
+
+- id: byouki
+  word: 病気[びょうき]
+  meaning: illness, sick
+  sentence: "{病気[びょうき]}で会社[かいしゃ]を休[やす]んでるんです。"
+  translation: I'm off work because I'm sick.
+  voice: mature-female
+
+- id: bunka
+  word: 文化[ぶんか]
+  meaning: culture
+  sentence: "{文化[ぶんか]}の違[ちが]いだね。"
+  translation: That's a cultural difference.
+  voice: mature-male
+
+- id: kawa-skin
+  word: 皮[かわ]
+  meaning: skin, peel
+  sentence: "{皮[かわ]}も食[た]べられるよ。"
+  translation: You can eat the skin too.
+  voice: female
+
+- id: rei
+  word: 例[れい]
+  meaning: example
+  sentence: 何[なに]かいい{例[れい]}ないかな。
+  translation: I wonder if there's a good example.
+  voice: mature-female
+  accent: 1
+  sentence_accent: ナ＼ニカ イ＼イ レ＼イ ナ＼イカナ

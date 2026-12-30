@@ -1,0 +1,390 @@
+- id: kasu
+  word: 貸[か]す
+  type: godan
+  meaning: to lend
+  sentence: その本[ほん]、{貸[か]して}くれない？
+  translation: Can you lend me that book?
+  source: tatoeba:12412214
+  voice: mature-male
+
+- id: kanzen
+  word: 完全[かんぜん]
+  type: na
+  meaning: complete, total
+  sentence: 道[みち]、{完全[かんぜん]に}間違[まちが]えたね。
+  translation: We've gone completely the wrong way.
+  voice: female
+
+- id: koi
+  word: 濃[こ]い
+  meaning: dark (color), strong (taste), thick
+  sentence: 色[いろ]がちょっと{濃[こ]}すぎるね。
+  translation: The color's a bit too dark.
+  source: tatoeba:11702865
+  voice: male
+
+- id: kokugo
+  word: 国語[こくご]
+  meaning: Japanese (as a school subject)
+  sentence: "{国語[こくご]}の先生[せんせい]、怖[こわ]かったなあ。"
+  translation: Our Japanese teacher was scary.
+  voice: mature-female
+  note: The language as learned by foreigners is 日本語.
+
+- id: nedan
+  word: 値段[ねだん]
+  meaning: price
+  sentence: "{値段[ねだん]}はあまり変[か]わらないよ。"
+  translation: There isn't much difference in price.
+  voice: male
+
+- id: kaeri
+  word: 帰[かえ]り
+  meaning: return, way home
+  sentence: 今日[きょう]は{帰[かえ]り}が遅[おそ]くなるよ。
+  translation: I'll be home late today.
+  voice: mature-female
+
+- id: geemu
+  word: ゲーム
+  type: suru
+  meaning: game (usually a video game)
+  sentence: また{ゲーム}してるの？
+  translation: Are you playing games again?
+  voice: mature-male
+
+- id: musuko
+  word: 息子[むすこ]
+  meaning: son
+  sentence: "{息子[むすこ]}さん、何歳[なんさい]ですか？"
+  translation: How old is your son?
+  voice: female
+  sentence_note: さん makes it someone else's son. Your own is just 息子. 娘 (むすめ, daughter) and 旦那 (だんな, husband) work the same way.
+
+- id: oru-humble
+  word: おる
+  type: godan
+  meaning: to be, there is (people; humble form of いる)
+  sentence: はい、息子[むすこ]が二人[ふたり]{おります}。
+  translation: Yes, I have two sons.
+  voice: mature-male
+  note: Most often heard as 〜ております, the humble form of 〜ています. In western Japan, おる is also the casual word for いる.
+
+- id: teido
+  word: 程度[ていど]
+  meaning: degree, extent, level
+  sentence: この{程度[ていど]}なら大丈夫[だいじょうぶ]。
+  translation: If it's only this much, it's fine.
+  voice: mature-male
+
+- id: sanka
+  word: 参加[さんか]
+  type: suru
+  meaning: participation; to take part
+  sentence: はい、私[わたし]も{参加[さんか]}します。
+  translation: Yes, I'll be joining too.
+  voice: mature-female
+
+- id: kaiwa
+  word: 会話[かいわ]
+  type: suru
+  meaning: conversation
+  sentence: あの二人[ふたり]、全然[ぜんぜん]{会話[かいわ]}ないよね。
+  translation: Those two never talk to each other, do they?
+  voice: mature-male
+
+- id: chiizu
+  word: チーズ
+  meaning: cheese
+  sentence: "{チーズ}も入[い]れる？"
+  translation: Shall I put some cheese in too?
+  voice: female
+
+- id: kouen
+  word: 公園[こうえん]
+  meaning: park
+  sentence: "{公園[こうえん]}で少[すこ]し休[やす]もうか。"
+  translation: Shall we rest in the park for a bit?
+  voice: male
+  sentence_accent: コオエンデ スコ＼シ ヤスモ＼オカ
+
+- id: maiban
+  word: 毎晩[まいばん]
+  meaning: every evening, every night
+  sentence: "{毎晩[まいばん]}電話[でんわ]してくるんだよ。"
+  translation: They call me every single night.
+  voice: mature-female
+
+- id: atsumaru
+  word: 集[あつ]まる
+  type: godan
+  meaning: to gather, to get together
+  sentence: みんな、もう{集[あつ]まってる}よ。
+  translation: Everyone has already gathered.
+  voice: female
+
+- id: onna
+  word: 女[おんな]
+  meaning: woman
+  sentence: 隣[となり]、{女[おんな]}の人[ひと]が住[す]んでるみたい。
+  translation: It looks like a woman lives next door.
+  voice: mature-male
+  note: 女の人 is more polite. 女 on its own can sound rude.
+  sentence_note: みたい after a word means "it looks like" or "it seems".
+
+- id: karee
+  word: カレー
+  meaning: curry
+  sentence: 今日[きょう]の夜[よる]は{カレー}にしよう。
+  translation: Let's have curry tonight.
+  voice: mature-female
+  sentence_accent: キョ＼オノ ヨ＼ルワ カレエニシヨ＼オ
+
+- id: joshi
+  word: 女子[じょし]
+  meaning: girl (often at school); women's (in sports)
+  sentence: "{女子[じょし]}は何人[なんにん]いるの？"
+  translation: How many girls are there?
+  voice: female
+  sentence_accent: ジョ＼シワ ナ＼ンニン イル＼ノ
+
+- id: aisu
+  word: アイス
+  meaning: ice cream
+  sentence: "{アイス}、買[か]ってきたよ。"
+  translation: I got you some ice cream.
+  source: tatoeba:11858058
+  voice: mature-female
+
+- id: isu
+  word: 椅子[いす]
+  meaning: chair
+  sentence: "{椅子[いす]}が一[ひと]つ足[た]りない。"
+  translation: We're one chair short.
+  voice: male
+
+- id: kanari
+  word: かなり
+  meaning: considerably, pretty (stronger than 結構)
+  sentence: これ、{かなり}難[むずか]しいね。
+  translation: This is pretty difficult.
+  voice: female
+
+- id: kyoumi
+  word: 興味[きょうみ]
+  meaning: interest
+  sentence: そういうのは{興味[きょうみ]}ないなあ。
+  translation: I'm not really into that kind of thing.
+  voice: mature-male
+
+- id: tsukue
+  word: 机[つくえ]
+  meaning: desk
+  sentence: "{机[つくえ]}、ここでいい？"
+  translation: Is the desk okay here?
+  voice: female
+
+- id: sakana
+  word: 魚[さかな]
+  meaning: fish
+  sentence: 肉[にく]と{魚[さかな]}、どっちがいい？
+  translation: Which would you like, meat or fish?
+  voice: mature-female
+
+- id: ryouhou
+  word: 両方[りょうほう]
+  meaning: both
+  sentence: うーん、{両方[りょうほう]}欲[ほ]しいな。
+  translation: Hmm, I want both.
+  voice: male
+  sentence_note: うーん means "hmm". It is longer than うん (yes) and flatter than ううん (no).
+
+- id: shumi
+  word: 趣味[しゅみ]
+  meaning: hobby
+  sentence: 何[なに]か{趣味[しゅみ]}とかありますか？
+  translation: Do you have any hobbies or anything?
+  voice: mature-male
+  sentence_note: とか after a word means "or something like that". It makes a question less direct.
+
+- id: ureru
+  word: 売[う]れる
+  type: ichidan
+  meaning: to sell (well), to be in demand
+  sentence: この本[ほん]、すごく{売[う]れてる}らしいよ。
+  translation: Apparently this book is selling really well.
+  voice: female
+
+- id: komu
+  word: 混[こ]む
+  type: godan
+  meaning: to get crowded
+  sentence: 電車[でんしゃ]、{混[こ]んでた}？
+  translation: Was the train crowded?
+  voice: male
+
+- id: ji
+  word: 字[じ]
+  meaning: character, letter; handwriting
+  sentence: "{字[じ]}がきれいですね。"
+  translation: You have beautiful handwriting.
+  voice: mature-male
+
+- id: ofuro
+  word: お風呂[ふろ]
+  meaning: bath
+  sentence: "{お風呂[ふろ]}に入[はい]ってくる。"
+  translation: I'm going to take a bath.
+  voice: male
+  accent: 2
+  sentence_accent: オフ＼ロニ ハ＼イッテクル
+
+- id: kanojo
+  word: 彼女[かのじょ]
+  meaning: she, her; girlfriend
+  sentence: いや、{彼女[かのじょ]}はいないよ。
+  translation: No, I don't have a girlfriend.
+  voice: male
+
+- id: koosu
+  word: コース
+  meaning: course
+  sentence: どの{コース}にしますか？
+  translation: Which course would you like?
+  voice: male
+
+- id: netto
+  word: ネット
+  meaning: the internet
+  sentence: "{ネット}で買[か]った方[ほう]が安[やす]いよ。"
+  translation: It's cheaper to buy it online.
+  voice: female
+  sentence_accent: ネットデ カッタホ＼オガ ヤス＼イヨ
+  note: Short for インターネット.
+
+- id: inu
+  word: 犬[いぬ]
+  meaning: dog
+  sentence: あ、{犬[いぬ]}だ！可愛[かわい]い！
+  translation: Oh, a dog! So cute!
+  voice: male
+
+- id: nanbiki
+  word: 何匹[なんびき]
+  meaning: how many (small animals)
+  sentence: 犬[いぬ]は{何匹[なんびき]}いるの？
+  translation: How many dogs do you have?
+  voice: mature-male
+  note: "匹 counts small animals, fish and insects: 一匹 (いっぴき), 二匹 (にひき), 三匹 (さんびき)."
+
+- id: kaesu
+  word: 返[かえ]す
+  type: godan
+  meaning: to give back, to return
+  sentence: 借[か]りたお金[かね]、もう{返[かえ]した}？
+  translation: Did you pay back the money you borrowed?
+  voice: female
+
+- id: sarada
+  word: サラダ
+  meaning: salad
+  sentence: "{サラダ}も頼[たの]もうか。"
+  translation: Shall we order a salad too?
+  voice: male
+  sentence_accent: サ＼ラダモ タノモ＼オカ
+
+- id: tamatama
+  word: たまたま
+  meaning: by chance, just happened to
+  sentence: "{たまたま}、近[ちか]くにいたんです。"
+  translation: I just happened to be in the neighborhood.
+  source: tatoeba:10830370
+  voice: mature-female
+
+- id: heiki
+  word: 平気[へいき]
+  type: na
+  meaning: fine, not bothered
+  sentence: 一人[ひとり]でも{平気[へいき]}だよ。
+  translation: I'm fine on my own.
+  voice: mature-male
+
+- id: mousu
+  word: 申[もう]す
+  type: godan
+  meaning: to say, to be called (humble form of 言う)
+  sentence: はじめまして、田中[たなか]と{申[もう]します}。
+  translation: Nice to meet you, my name is Tanaka.
+  voice: mature-male
+  note: 〜と申します is the polite way to give your name.
+
+- id: ken
+  word: 県[けん]
+  meaning: prefecture
+  sentence: 隣[となり]の{県[けん]}から来[き]ました。
+  translation: I came from the next prefecture over.
+  voice: mature-female
+
+- id: bentou
+  word: 弁当[べんとう]
+  meaning: boxed lunch, bento
+  sentence: 毎日[まいにち]お{弁当[べんとう]}作[つく]ってるの？
+  translation: Do you make a boxed lunch every day?
+  voice: mature-male
+  note: Usually お弁当.
+
+- id: kiotsukeru
+  word: 気[き]をつける
+  type: ichidan
+  meaning: to be careful
+  sentence: 帰[かえ]りは{気[き]をつけて}ね。
+  translation: Be careful on your way home.
+  source: tatoeba:11935732
+  voice: mature-female
+  accent: 4
+
+- id: nantoka
+  word: なんとか
+  type: suru
+  meaning: somehow, one way or another
+  sentence: 自分[じぶん]で{なんとか}するよ。
+  translation: I'll manage somehow by myself.
+  source: tatoeba:3449178
+  voice: male
+
+- id: tsurai
+  word: 辛[つら]い
+  meaning: hard to bear, painful
+  sentence: 朝[あさ]早[はや]く起[お]きるの、{辛[つら]い}よね。
+  translation: Getting up early in the morning is hard, isn't it?
+  voice: female
+  note: Often written つらい, because 辛い can also be read からい, "spicy".
+
+- id: zentai
+  word: 全体[ぜんたい]
+  meaning: the whole
+  sentence: "{全体[ぜんたい]}を見[み]てから決[き]めよう。"
+  translation: Let's decide after looking at the whole thing.
+  voice: mature-male
+  sentence_accent: ゼンタイオミ＼テカラ キメヨ＼オ
+
+- id: furui
+  word: 古[ふる]い
+  meaning: old (not for people)
+  sentence: もう{古[ふる]い}し、新[あたら]しいの買[か]おうよ。
+  translation: It's old, so let's buy a new one.
+  voice: female
+
+- id: yuki
+  word: 雪[ゆき]
+  meaning: snow
+  sentence: 外[そと]、{雪[ゆき]}が降[ふ]ってるよ。
+  translation: It's snowing outside.
+  voice: male
+
+- id: kazoku
+  word: 家族[かぞく]
+  meaning: family
+  sentence: うちは四人[よにん]{家族[かぞく]}です。
+  translation: There are four of us in my family.
+  voice: female

@@ -1,0 +1,385 @@
+- id: soroeru
+  word: 揃[そろ]える
+  type: ichidan
+  meaning: to line up neatly; to get everything together
+  sentence: 靴[くつ]はちゃんと{揃[そろ]えて}ね。
+  translation: Line your shoes up neatly.
+  voice: mature-female
+
+- id: koukai
+  word: 後悔[こうかい]
+  type: suru
+  meaning: regret
+  sentence: 今[いま]{後悔[こうかい]}しても遅[おそ]いよ。
+  translation: It's too late for regrets now.
+  voice: mature-male
+
+- id: tsuuhan
+  word: 通販[つうはん]
+  meaning: online shopping, mail order
+  sentence: これ、{通販[つうはん]}で買[か]ったの？
+  translation: Did you buy this online?
+  voice: female
+  accent: 0
+  sentence_accent: コレ ツウハンデ カッタ＼ノ
+
+- id: chiru
+  word: 散[ち]る
+  type: godan
+  meaning: to fall, to scatter (blossoms, leaves)
+  sentence: 桜[さくら]、もう{散[ち]ってた}よ。
+  translation: The cherry blossoms had already fallen.
+  voice: male
+
+- id: bokeru
+  word: ボケる
+  type: ichidan
+  meaning: to be blurry (photo); to get senile; to play the fool
+  sentence: この写真[しゃしん]、{ボケてる}ね。
+  translation: This photo is blurry.
+  source: tatoeba:11254150
+  voice: mature-male
+
+- id: chishiki
+  word: 知識[ちしき]
+  meaning: knowledge
+  sentence: "{知識[ちしき]}がなくても大丈夫[だいじょうぶ]だよ。"
+  translation: It's fine even if you know nothing about it.
+  voice: mature-female
+
+- id: reshipi
+  word: レシピ
+  meaning: recipe
+  sentence: この{レシピ}、すごく簡単[かんたん]だよ。
+  translation: This recipe is really easy.
+  voice: mature-male
+
+- id: mi
+  word: 身[み]
+  meaning: one's body, oneself
+  sentence: やらないと{身[み]}に付[つ]かないよ。
+  translation: You won't pick it up unless you actually do it.
+  voice: mature-male
+  sentence_note: 身に付く means "to be acquired" (a skill or a habit).
+
+- id: youfuku
+  word: 洋服[ようふく]
+  meaning: clothes (Western-style)
+  sentence: "{洋服[ようふく]}を買[か]いに行[い]きたいな。"
+  translation: I want to go clothes shopping.
+  voice: female
+
+- id: touchaku
+  word: 到着[とうちゃく]
+  type: suru
+  meaning: arrival
+  sentence: "{到着[とうちゃく]}は何時[なんじ]の予定[よてい]ですか？"
+  translation: What time is it due to arrive?
+  voice: male
+
+- id: otsuri
+  word: お釣[つ]り
+  meaning: change (money you get back)
+  sentence: "{お釣[つ]り}はいいです。"
+  translation: Keep the change.
+  voice: mature-male
+  sentence_accent: オツリワ イ＼イデス
+  sentence_note: いいです here means "I don't need it", like 結構です.
+
+- id: ukagau
+  word: 伺[うかが]う
+  type: godan
+  meaning: to visit; to ask, to hear (humble)
+  sentence: 明日[あした]、二時[にじ]ごろ{伺[うかが]います}。
+  translation: I'll come by around two tomorrow.
+  source: tatoeba:11065705
+  voice: male
+
+- id: ikinuki
+  word: 息抜[いきぬ]き
+  type: suru
+  meaning: a breather (to take one's mind off work or study)
+  sentence: "{息抜[いきぬ]き}にカフェでも行[い]く？"
+  translation: Want to go to a café for a break?
+  voice: mature-female
+
+- id: nihonshu
+  word: 日本酒[にほんしゅ]
+  meaning: sake, Japanese rice wine
+  sentence: "{日本酒[にほんしゅ]}はあまり飲[の]まないんです。"
+  translation: I don't really drink sake.
+  voice: female
+
+- id: osoraku
+  word: おそらく
+  meaning: probably, most likely (formal)
+  sentence: "{おそらく}明日[あした]には届[とど]くと思[おも]います。"
+  translation: It will most likely arrive tomorrow.
+  voice: mature-female
+
+- id: oomori
+  word: 大盛[おおも]り
+  meaning: large portion
+  sentence: ラーメン、{大盛[おおも]り}で！
+  translation: A large ramen, please!
+  voice: male
+
+- id: mainasu
+  word: マイナス
+  meaning: minus, below zero; a minus, a disadvantage
+  sentence: それは{マイナス}にはならないよ。
+  translation: That won't count against you.
+  voice: male
+
+- id: atatamaru
+  word: 温[あたた]まる
+  type: godan
+  meaning: to warm up
+  sentence: お風呂[ふろ]で{温[あたた]まって}きたら？
+  translation: Why don't you go warm up in the bath?
+  voice: mature-male
+
+- id: otonashii
+  word: おとなしい
+  meaning: quiet, well-behaved
+  sentence: この犬[いぬ]は{おとなしい}から大丈夫[だいじょうぶ]。
+  translation: This dog's gentle, so don't worry.
+  source: tatoeba:11263436
+  voice: female
+
+- id: garasu
+  word: ガラス
+  meaning: glass (the material)
+  sentence: "{ガラス}割[わ]れてるから気[き]をつけて。"
+  translation: There's broken glass, so be careful.
+  voice: mature-male
+
+- id: araimono
+  word: 洗[あら]い物[もの]
+  meaning: dirty dishes, doing the dishes
+  sentence: "{洗[あら]い物[もの]}は私[わたし]がやるよ。"
+  translation: I'll do the dishes.
+  voice: mature-female
+
+- id: yaritori
+  word: やりとり
+  type: suru
+  meaning: exchange (of messages, words)
+  sentence: メールで{やりとり}してます。
+  translation: We've been in touch by email.
+  voice: female
+
+- id: bounenkai
+  word: 忘年会[ぼうねんかい]
+  meaning: year-end party
+  sentence: 今年[ことし]の{忘年会[ぼうねんかい]}、どうする？
+  translation: What should we do for the year-end party this year?
+  voice: male
+
+- id: ago
+  word: 顎[あご]
+  meaning: jaw, chin
+  sentence: この犬[いぬ]、{顎[あご]}の下[した]を触[さわ]ると喜[よろこ]ぶよ。
+  translation: This dog loves being touched under the chin.
+  voice: mature-male
+
+- id: ika-below
+  word: 以下[いか]
+  meaning: … or less, … and under; the following
+  sentence: 五歳[ごさい]{以下[いか]}は無料[むりょう]です。
+  translation: Children five and under get in free.
+  voice: female
+
+- id: gyouretsu
+  word: 行列[ぎょうれつ]
+  meaning: line (of waiting people)
+  sentence: すごい{行列[ぎょうれつ]}！何[なん]の店[みせ]？
+  translation: What a long line! What kind of shop is it?
+  voice: male
+  sentence_accent: スゴ＼イ ギョオレツ ナ＼ンノ ミセ
+
+- id: izakaya
+  word: 居酒屋[いざかや]
+  meaning: izakaya (Japanese-style pub)
+  sentence: いつもの{居酒屋[いざかや]}で飲[の]もうよ。
+  translation: Let's go drinking at our usual izakaya.
+  voice: mature-male
+  sentence_accent: イ＼ツモノ イザカヤデノモ＼オヨ
+
+- id: shikaru
+  word: 叱[しか]る
+  type: godan
+  meaning: to scold, to tell off (in order to teach)
+  sentence: 子供[こども]の頃[ころ]、よく{叱[しか]られた}な。
+  translation: I used to get scolded a lot as a kid.
+  voice: mature-male
+
+- id: chuuko
+  word: 中古[ちゅうこ]
+  meaning: second-hand
+  sentence: "{中古[ちゅうこ]}だけど、きれいだよ。"
+  translation: It's second-hand, but it's in good shape.
+  voice: male
+
+- id: koucha
+  word: 紅茶[こうちゃ]
+  meaning: (black) tea
+  sentence: コーヒーと{紅茶[こうちゃ]}、どっちがいい？
+  translation: Would you like coffee or tea?
+  voice: mature-male
+
+- id: seetaa
+  word: セーター
+  meaning: sweater
+  sentence: その{セーター}、暖[あたた]かそう。
+  translation: That sweater looks warm.
+  voice: male
+
+- id: zubon
+  word: ズボン
+  meaning: pants, trousers
+  sentence: この{ズボン}、もうきつい。
+  translation: These pants are too tight now.
+  voice: mature-female
+
+- id: butchake
+  word: ぶっちゃけ
+  meaning: honestly, to put it bluntly (casual)
+  sentence: "{ぶっちゃけ}、どう思[おも]う？"
+  translation: Honestly, what do you think?
+  voice: male
+  note: Very casual. With people you are not close to, use 正直.
+
+- id: yabureru
+  word: 破[やぶ]れる
+  type: ichidan
+  meaning: to tear, to get ripped
+  sentence: ズボン、{破[やぶ]れてる}よ。
+  translation: Your pants are ripped.
+  voice: female
+
+- id: yakkyoku
+  word: 薬局[やっきょく]
+  meaning: pharmacy
+  sentence: 近[ちか]くに{薬局[やっきょく]}ってありますか？
+  translation: Is there a pharmacy near here?
+  voice: mature-female
+
+- id: taitoru
+  word: タイトル
+  meaning: title (of a book, a movie)
+  sentence: あの映画[えいが]の{タイトル}、何[なん]だっけ？
+  translation: What was the title of that movie again?
+  source: tatoeba:12927705
+  voice: mature-male
+
+- id: tsukemono
+  word: 漬物[つけもの]
+  meaning: pickles, pickled vegetables
+  sentence: この{漬物[つけもの]}、ちょっとしょっぱいね。
+  translation: These pickles are a bit salty.
+  voice: mature-female
+
+- id: chie
+  word: 知恵[ちえ]
+  meaning: wisdom, a good idea
+  sentence: ちょっと{知恵[ちえ]}を貸[か]して。
+  translation: Help me think of something.
+  voice: mature-female
+  sentence_note: 知恵を貸す is literally "to lend wisdom".
+
+- id: tsuide
+  word: ついで
+  meaning: while one is at it, on the way
+  sentence: "{ついで}に牛乳[ぎゅうにゅう]も買[か]ってきて。"
+  translation: Get some milk too while you're at it.
+  voice: mature-male
+
+- id: hannin
+  word: 犯人[はんにん]
+  meaning: culprit, the one who did it
+  sentence: "{犯人[はんにん]}、絶対[ぜったい]あの人[ひと]だよ。"
+  translation: That's definitely the one who did it.
+  voice: mature-male
+
+- id: chansu
+  word: チャンス
+  meaning: chance
+  sentence: もう一度[いちど]{チャンス}をください。
+  translation: Please give me one more chance.
+  source: tatoeba:194317
+  voice: female
+
+- id: tsuuyaku
+  word: 通訳[つうやく]
+  type: suru
+  meaning: interpreting; interpreter
+  sentence: ちょっと{通訳[つうやく]}してくれない？
+  translation: Could you interpret for me for a second?
+  voice: male
+
+- id: tsutsumu
+  word: 包[つつ]む
+  type: godan
+  meaning: to wrap
+  sentence: プレゼント用[よう]に{包[つつ]んで}ください。
+  translation: Could you gift wrap it?
+  source: tatoeba:196916
+  voice: male
+  sentence_note: "用 (よう) after a noun means \"for\": プレゼント用に, \"as a present\"."
+
+- id: akubi
+  word: あくび
+  type: suru
+  meaning: yawn
+  sentence: 大[おお]きい{あくび}だね。眠[ねむ]い？
+  translation: That's a big yawn. Are you sleepy?
+  voice: female
+
+- id: torakku
+  word: トラック
+  meaning: truck
+  sentence: 前[まえ]の{トラック}、遅[おそ]いね。
+  translation: The truck in front of us is slow.
+  voice: mature-female
+
+- id: kaiketsu
+  word: 解決[かいけつ]
+  type: suru
+  meaning: solving, solution
+  sentence: やっと{解決[かいけつ]}したよ。
+  translation: It's finally sorted out.
+  voice: male
+
+- id: dokidoki
+  word: ドキドキ
+  type: suru
+  meaning: pounding (heart), being excited or nervous
+  sentence: まだ{ドキドキ}してる。
+  translation: My heart's still pounding.
+  source: tatoeba:10608988
+  voice: male
+
+- id: fuku-blow
+  word: 吹[ふ]く
+  type: godan
+  meaning: to blow
+  sentence: いい風[かぜ]が{吹[ふ]いてる}ね。
+  translation: There's a nice breeze.
+  voice: mature-female
+
+- id: sameru
+  word: 冷[さ]める
+  type: ichidan
+  meaning: to get cold (food, drinks)
+  sentence: "{冷[さ]めない}うちに食[た]べて。"
+  translation: Eat it before it gets cold.
+  voice: mature-female
+  sentence_note: 〜ないうちに means "before ... happens".
+
+- id: maishuu
+  word: 毎週[まいしゅう]
+  meaning: every week
+  sentence: "{毎週[まいしゅう]}見[み]てるよ、そのドラマ。"
+  translation: I watch that drama every week.
+  voice: mature-male

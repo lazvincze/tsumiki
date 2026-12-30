@@ -1,0 +1,382 @@
+- id: youi
+  word: 用意[ようい]
+  type: suru
+  meaning: getting (things) ready, preparation
+  sentence: お茶[ちゃ]を{用意[ようい]}しますね。
+  translation: I'll get some tea ready.
+  voice: mature-female
+
+- id: shurui
+  word: 種類[しゅるい]
+  meaning: kind, type
+  sentence: いろんな{種類[しゅるい]}があるよ。
+  translation: There are all kinds.
+  voice: male
+
+- id: shuumatsu
+  word: 週末[しゅうまつ]
+  meaning: weekend
+  sentence: "{週末[しゅうまつ]}はゆっくりしたいな。"
+  translation: I want to take it easy this weekend.
+  voice: mature-male
+
+- id: jikka
+  word: 実家[じっか]
+  meaning: one's parents' home
+  sentence: 夏[なつ]は{実家[じっか]}に帰[かえ]る予定[よてい]です。
+  translation: I'm planning to go back to my parents' home this summer.
+  voice: mature-female
+
+- id: jimusho
+  word: 事務所[じむしょ]
+  meaning: office
+  sentence: 今[いま]、{事務所[じむしょ]}には誰[だれ]もいないよ。
+  translation: There's no one in the office right now.
+  voice: male
+
+- id: mijikai
+  word: 短[みじか]い
+  meaning: short
+  sentence: 日[ひ]が{短[みじか]く}なってきた。
+  translation: The days are getting shorter.
+  source: tatoeba:122949
+  voice: mature-female
+
+- id: jitai
+  word: 自体[じたい]
+  meaning: itself, in itself
+  sentence: それ{自体[じたい]}は問題[もんだい]ないよ。
+  translation: That in itself isn't a problem.
+  voice: mature-male
+  sentence_accent: ソレジ＼タイワ モンダイナ＼イヨ
+
+- id: keisatsu
+  word: 警察[けいさつ]
+  meaning: the police
+  sentence: "{警察[けいさつ]}を呼[よ]んで！"
+  translation: Call the police!
+  voice: female
+
+- id: sara
+  word: 皿[さら]
+  meaning: plate, dish
+  sentence: お{皿[さら]}、洗[あら]っておいたよ。
+  translation: I washed the dishes.
+  voice: mature-female
+
+- id: shiken
+  word: 試験[しけん]
+  meaning: exam, test
+  sentence: 明日[あした]{試験[しけん]}だから、今日[きょう]は帰[かえ]るね。
+  translation: I've got an exam tomorrow, so I'm heading home.
+  voice: male
+
+- id: shiroi
+  word: 白[しろ]い
+  meaning: white
+  sentence: あの{白[しろ]い}車[くるま]、誰[だれ]の？
+  translation: Whose is that white car?
+  voice: female
+  sentence_accent: アノ シロ＼イ クルマ ダ＼レノ
+  note: The noun is 白 (しろ), "white". In the same way, 黒い (くろい), 赤い (あかい) and 青い (あおい) become 黒, 赤 and 青.
+
+- id: reberu
+  word: レベル
+  meaning: level
+  sentence: ちょっと{レベル}高[たか]すぎない？
+  translation: Isn't the level a bit too high?
+  voice: mature-male
+
+- id: toire
+  word: トイレ
+  meaning: toilet, restroom
+  sentence: ちょっと{トイレ}行[い]ってくる。
+  translation: I'm just going to the restroom.
+  voice: mature-female
+
+- id: booru
+  word: ボール
+  meaning: ball
+  sentence: あ、{ボール}取[と]って！
+  translation: Oh, grab the ball!
+  voice: male
+
+- id: kyoushitsu
+  word: 教室[きょうしつ]
+  meaning: classroom
+  sentence: "{教室[きょうしつ]}で食[た]べちゃダメよ。"
+  translation: You can't eat in the classroom.
+  source: tatoeba:11571124
+  voice: mature-female
+
+- id: semai
+  word: 狭[せま]い
+  meaning: small (of a space), narrow
+  sentence: 部屋[へや]は{狭[せま]い}けど、駅[えき]から近[ちか]いよ。
+  translation: The room's small, but it's close to the station.
+  voice: male
+
+- id: naosu
+  word: 直[なお]す
+  type: godan
+  meaning: to fix, to repair, to correct
+  sentence: パソコン、{直[なお]して}くれてありがとう。
+  translation: Thanks for fixing my computer.
+  voice: female
+
+- id: naze
+  word: なぜ
+  meaning: why (formal)
+  sentence: "{なぜ}日本語[にほんご]を勉強[べんきょう]してるんですか？"
+  translation: Why are you studying Japanese?
+  voice: mature-male
+
+- id: fushigi
+  word: 不思議[ふしぎ]
+  type: na
+  meaning: mysterious, strange
+  sentence: "{不思議[ふしぎ]}だよね、なんでだろう。"
+  translation: It's strange, isn't it? I wonder why.
+  voice: female
+  sentence_accent: フシギダ＼ヨネ ナ＼ンデダロオ
+
+- id: atatakai
+  word: 暖[あたた]かい
+  meaning: warm
+  sentence: 今日[きょう]は{暖[あたた]かくて}気持[きも]ちいいね。
+  translation: It's nice and warm today.
+  voice: mature-male
+  note: Often あったかい when speaking. For things and food it is written 温かい.
+
+- id: suzushii
+  word: 涼[すず]しい
+  meaning: cool (weather)
+  sentence: 夜[よる]は{涼[すず]しい}ね。
+  translation: It's nice and cool at night.
+  source: tatoeba:9966195
+  voice: female
+
+- id: gozen
+  word: 午前[ごぜん]
+  meaning: morning, a.m.
+  sentence: "{午前[ごぜん]}中[ちゅう]はずっと寝[ね]てた。"
+  translation: I slept all morning.
+  voice: female
+  sentence_accent: ゴゼンチュウワ ズットネテタ
+  sentence_note: In 午前中, 中 is read ちゅう and means "during".
+
+- id: sasuga
+  word: さすが
+  meaning: as expected (of someone good), impressive
+  sentence: "{さすが}だね！"
+  translation: Impressive, as always!
+  voice: male
+
+- id: tekitou
+  word: 適当[てきとう]
+  type: na
+  meaning: random, whatever; careless; suitable
+  sentence: "{適当[てきとう]}に座[すわ]ってください。"
+  translation: Please sit anywhere you like.
+  voice: mature-female
+
+- id: toufu
+  word: 豆腐[とうふ]
+  meaning: tofu
+  sentence: お{豆腐[とうふ]}、半分[はんぶん]残[のこ]ってるよ。
+  translation: There's half a block of tofu left.
+  voice: mature-female
+
+- id: ishiki
+  word: 意識[いしき]
+  type: suru
+  meaning: consciousness, awareness
+  sentence: 全然[ぜんぜん]{意識[いしき]}してなかった。
+  translation: I wasn't conscious of it at all.
+  voice: mature-male
+
+- id: keitai
+  word: 携帯[けいたい]
+  meaning: cell phone
+  sentence: "{携帯[けいたい]}、どこに置[お]いたっけ？"
+  translation: Where did I put my phone?
+  voice: male
+
+- id: kesu
+  word: 消[け]す
+  type: godan
+  meaning: to turn off; to erase
+  sentence: テレビ{消[け]して}いい？
+  translation: Can I turn off the TV?
+  voice: mature-female
+  sentence_accent: テ＼レビ ケシテイ＼イ
+
+- id: usui
+  word: 薄[うす]い
+  meaning: thin; weak (taste), light (color)
+  sentence: このコーヒー、ちょっと{薄[うす]くない}？
+  translation: Isn't this coffee a bit weak?
+  voice: male
+
+- id: nanode
+  word: なので
+  meaning: so, therefore (polite speech)
+  sentence: "{なので}、明日[あした]はお休[やす]みします。"
+  translation: So I'll be taking tomorrow off.
+  voice: female
+  accent: 1
+
+- id: shinpai
+  word: 心配[しんぱい]
+  type: suru
+  meaning: worry, concern
+  sentence: "{心配[しんぱい]}しないで、大丈夫[だいじょうぶ]だから。"
+  translation: Don't worry, it'll be fine.
+  voice: female
+
+- id: narabu
+  word: 並[なら]ぶ
+  type: godan
+  meaning: to line up, to stand in line
+  sentence: みんな{並[なら]んでる}よ。
+  translation: Everyone's lining up.
+  voice: male
+
+- id: ibento
+  word: イベント
+  meaning: event
+  sentence: 明日[あした]、何[なに]か{イベント}があるらしいよ。
+  translation: Apparently there's some event tomorrow.
+  voice: female
+
+- id: hosoi
+  word: 細[ほそ]い
+  meaning: thin, slender; narrow
+  sentence: もう少[すこ]し{細[ほそ]く}切[き]って。
+  translation: Cut it a little thinner.
+  voice: male
+
+- id: futoi
+  word: 太[ふと]い
+  meaning: thick (pen, neck, line)
+  sentence: もっと{太[ふと]い}のはある？
+  translation: Do you have a thicker one?
+  voice: female
+
+- id: maitoshi
+  word: 毎年[まいとし]
+  meaning: every year
+  sentence: "{毎年[まいとし]}家族[かぞく]で行[い]ってるよ。"
+  translation: I go with my family every year.
+  voice: mature-female
+
+- id: raamen
+  word: ラーメン
+  meaning: ramen
+  sentence: "{ラーメン}食[た]べに行[い]こう。"
+  translation: Let's go eat ramen.
+  source: tatoeba:9611480
+  voice: male
+
+- id: kaado
+  word: カード
+  meaning: card
+  sentence: "{カード}でもいいですか？"
+  translation: Can I pay by card?
+  voice: female
+  sentence_accent: カ＼アドデモ イ＼イデスカ
+
+- id: kiku-effective
+  word: 効[き]く
+  type: godan
+  meaning: to work, to be effective
+  sentence: コーヒー飲[の]んでも全然[ぜんぜん]{効[き]かない}。
+  translation: Even drinking coffee doesn't work on me at all.
+  voice: mature-male
+  sentence_note: "〜ても or 〜でも after a verb means \"even if\": 飲んでも, \"even if I drink\"."
+
+- id: nobiru
+  word: 伸[の]びる
+  type: ichidan
+  meaning: to stretch, to grow longer; to get soggy (noodles)
+  sentence: ラーメン、{伸[の]びちゃう}よ。
+  translation: Your ramen's going to get soggy.
+  voice: female
+  sentence_accent: ラ＼アメン ノ＼ビチャウヨ
+
+- id: nantonaku
+  word: なんとなく
+  meaning: somehow, for no particular reason
+  sentence: "{なんとなく}そう思[おも]っただけ。"
+  translation: I just thought so, for no particular reason.
+  voice: mature-male
+  accent: 4
+
+- id: danna
+  word: 旦那[だんな]
+  meaning: husband (casual)
+  sentence: "{旦那[だんな]}さんは元気[げんき]？"
+  translation: How's your husband?
+  voice: mature-female
+
+- id: soredemo
+  word: それでも
+  meaning: even so, still
+  sentence: 大変[たいへん]だけど、{それでも}やりたい。
+  translation: It's hard, but I still want to do it.
+  voice: female
+
+- id: naiyou
+  word: 内容[ないよう]
+  meaning: content, what something is about
+  sentence: 話[はなし]の{内容[ないよう]}は覚[おぼ]えてない。
+  translation: I don't remember what the talk was about.
+  voice: male
+
+- id: baito
+  word: バイト
+  type: suru
+  meaning: part-time job
+  sentence: ごめん、今日[きょう]{バイト}なんだ。
+  translation: Sorry, I've got my part-time job today.
+  voice: female
+  note: Short for アルバイト.
+
+- id: isshou
+  word: 一生[いっしょう]
+  meaning: one's whole life
+  sentence: "{一生[いっしょう]}忘[わす]れないよ。"
+  translation: I'll never forget it as long as I live.
+  voice: mature-male
+
+- id: kioku
+  word: 記憶[きおく]
+  meaning: memory
+  sentence: この本[ほん]、読[よ]んだ{記憶[きおく]}があるよ。
+  translation: I remember reading this book.
+  source: tatoeba:9262948
+  voice: mature-female
+
+- id: tsuzukeru
+  word: 続[つづ]ける
+  type: ichidan
+  meaning: to continue, to keep on
+  sentence: もう少[すこ]し{続[つづ]けて}みよう。
+  translation: Let's keep at it a little longer.
+  voice: male
+  sentence_accent: モオスコ＼シ ツズケテミヨ＼オ
+
+- id: hikouki
+  word: 飛行機[ひこうき]
+  meaning: airplane
+  sentence: "{飛行機[ひこうき]}は何時[なんじ]に着[つ]くの？"
+  translation: What time does the plane arrive?
+  voice: female
+
+- id: unten
+  word: 運転[うんてん]
+  type: suru
+  meaning: driving
+  sentence: 帰[かえ]りは俺[おれ]が{運転[うんてん]}するよ。
+  translation: I'll drive on the way back.
+  voice: mature-male

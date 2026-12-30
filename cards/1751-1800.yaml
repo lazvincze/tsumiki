@@ -1,0 +1,387 @@
+- id: koshitsu
+  word: 個室[こしつ]
+  meaning: private room
+  sentence: "{個室[こしつ]}がある店[みせ]がいいな。"
+  translation: I'd like a place with private rooms.
+  voice: mature-female
+
+- id: azukaru
+  word: 預[あず]かる
+  type: godan
+  meaning: to look after, to keep (something for someone)
+  sentence: これ、{預[あず]かって}もらえますか？
+  translation: Could you hold on to this for me?
+  source: tatoeba:217611
+  voice: female
+
+- id: umu
+  word: 産[う]む
+  type: godan
+  meaning: to give birth to
+  sentence: うちの猫[ねこ]が子供[こども]を{産[う]んだ}の。
+  translation: Our cat had kittens.
+  voice: mature-female
+
+- id: shuukan-habit
+  word: 習慣[しゅうかん]
+  meaning: habit, custom
+  sentence: 寝[ね]る前[まえ]に本[ほん]読[よ]むのが{習慣[しゅうかん]}になってる。
+  translation: Reading before bed has become a habit.
+  voice: female
+
+- id: okonau
+  word: 行[おこな]う
+  type: godan
+  meaning: to carry out, to hold (an event) (formal)
+  sentence: 試験[しけん]は来週[らいしゅう]{行[おこな]います}。
+  translation: The exam will be held next week.
+  voice: mature-male
+
+- id: orinpikku
+  word: オリンピック
+  meaning: the Olympics
+  sentence: "{オリンピック}、見[み]てる？"
+  translation: Are you watching the Olympics?
+  voice: male
+
+- id: oshikko
+  word: おしっこ
+  type: suru
+  meaning: pee
+  sentence: "{おしっこ}、我慢[がまん]できる？"
+  translation: Can you hold it?
+  voice: mature-female
+  note: Used by and with children.
+
+- id: bootto
+  word: ぼーっと
+  type: suru
+  meaning: spacing out
+  sentence: 何[なに]{ぼーっと}してるの？
+  translation: What are you spacing out for?
+  voice: mature-female
+
+- id: retasu
+  word: レタス
+  meaning: lettuce
+  sentence: "{レタス}、よく洗[あら]ってね。"
+  translation: Wash the lettuce well, OK?
+  voice: female
+
+- id: kiroku
+  word: 記録[きろく]
+  type: suru
+  meaning: record
+  sentence: 食[た]べた物[もの]、毎日[まいにち]{記録[きろく]}してるよ。
+  translation: I keep a record of what I eat every day.
+  voice: male
+  sentence_accent: タ＼ベタモノ マイニチ キロクシテル＼ヨ
+
+- id: kyabetsu
+  word: キャベツ
+  meaning: cabbage
+  sentence: "{キャベツ}、半分[はんぶん]でいいよ。"
+  translation: Half a cabbage is enough.
+  voice: female
+
+- id: takoyaki
+  word: たこ焼[や]き
+  meaning: octopus balls (fried batter with octopus inside)
+  sentence: お祭[まつ]りで{たこ焼[や]き}食[た]べようよ。
+  translation: Let's have takoyaki at the festival.
+  voice: male
+  sentence_accent: オマツリデ タコヤキ タベヨ＼オヨ
+
+- id: hozon
+  word: 保存[ほぞん]
+  type: suru
+  meaning: saving (a file); storing (food)
+  sentence: あ、{保存[ほぞん]}するの忘[わす]れた！
+  translation: Oh no, I forgot to save it!
+  voice: female
+
+- id: kyouryoku
+  word: 協力[きょうりょく]
+  type: suru
+  meaning: cooperation
+  sentence: みんなの{協力[きょうりょく]}が必要[ひつよう]です。
+  translation: We need everyone's cooperation.
+  voice: mature-male
+
+- id: kurasu-live
+  word: 暮[く]らす
+  type: godan
+  meaning: to live (one's daily life), to make a living
+  sentence: 親[おや]と{暮[く]らしてる}の？
+  translation: Do you live with your parents?
+  voice: mature-female
+
+- id: fuutou
+  word: 封筒[ふうとう]
+  meaning: envelope
+  sentence: 書類[しょるい]は{封筒[ふうとう]}に入[い]れてください。
+  translation: Please put the documents in an envelope.
+  voice: mature-male
+  accent: 0
+
+- id: shukudai
+  word: 宿題[しゅくだい]
+  meaning: homework
+  sentence: ううん、{宿題[しゅくだい]}はまだ。
+  translation: No, I haven't done my homework yet.
+  voice: male
+
+- id: shujinkou
+  word: 主人公[しゅじんこう]
+  meaning: main character, hero
+  sentence: この{主人公[しゅじんこう]}、かっこよすぎる。
+  translation: This main character is way too cool.
+  voice: female
+  sentence_accent: コノ シュジ＼ンコオ カッコヨスギ＼ル
+
+- id: kachou
+  word: 課長[かちょう]
+  meaning: section manager
+  sentence: "{課長[かちょう]}、今[いま]お時間[じかん]よろしいですか？"
+  translation: Manager, do you have a moment?
+  voice: female
+  sentence_accent: カチョオ イ＼マ オジカン ヨロシ＼イ デ＼スカ
+  note: At work, people often call their bosses by title instead of by name.
+
+- id: shoujiki
+  word: 正直[しょうじき]
+  type: na
+  meaning: honest; honestly, to be honest
+  sentence: "{正直[しょうじき]}、よくわからない。"
+  translation: Honestly, I don't really know.
+  voice: mature-female
+
+- id: jitaku
+  word: 自宅[じたく]
+  meaning: one's own home (a bit formal)
+  sentence: "{自宅[じたく]}で仕事[しごと]をしてます。"
+  translation: I work from home.
+  voice: male
+
+- id: ochikomu
+  word: 落[お]ち込[こ]む
+  type: godan
+  meaning: to feel down
+  sentence: そんなに{落[お]ち込[こ]まない}で。
+  translation: Don't be so down.
+  voice: mature-male
+
+- id: nurui
+  word: ぬるい
+  meaning: lukewarm
+  sentence: このビール、{ぬるい}よ。
+  translation: This beer is warm.
+  voice: male
+
+- id: semete
+  word: せめて
+  meaning: at least (that much)
+  sentence: "{せめて}電話[でんわ]ぐらいしてよ。"
+  translation: You could at least call me.
+  voice: mature-female
+  sentence_note: "ぐらい after a noun can also mean \"at least something as small as\": 電話ぐらい, \"at least a phone call\"."
+
+- id: dorama
+  word: ドラマ
+  meaning: TV drama, series
+  sentence: 今[いま]、何[なに]か{ドラマ}見[み]てる？
+  translation: Are you watching any series at the moment?
+  voice: mature-male
+
+- id: gyuudon
+  word: 牛丼[ぎゅうどん]
+  meaning: bowl of rice topped with beef
+  sentence: "{牛丼[ぎゅうどん]}なら安[やす]くて早[はや]いよ。"
+  translation: Beef bowls are cheap and quick.
+  voice: male
+  note: "丼 (どん) is a bowl of rice with a topping: カツ丼 (pork cutlet), 天丼 (tempura)."
+
+- id: rokuga
+  word: 録画[ろくが]
+  type: suru
+  meaning: recording (video, TV)
+  sentence: 昨日[きのう]のドラマ、{録画[ろくが]}した？
+  translation: Did you record yesterday's drama?
+  voice: male
+
+- id: mizugi
+  word: 水着[みずぎ]
+  meaning: swimsuit
+  sentence: "{水着[みずぎ]}持[も]ってくるの忘[わす]れた！"
+  translation: I forgot to bring my swimsuit!
+  voice: mature-male
+
+- id: niau
+  word: 似合[にあ]う
+  type: godan
+  meaning: to suit, to look good on
+  sentence: その服[ふく]、{似合[にあ]ってる}ね。
+  translation: That outfit looks good on you.
+  source: tatoeba:10635022
+  voice: female
+
+- id: oshiire
+  word: 押[お]し入[い]れ
+  meaning: closet (deep, with sliding doors)
+  sentence: 布団[ふとん]は{押[お]し入[い]れ}にあるよ。
+  translation: The futon is in the closet.
+  voice: mature-male
+
+- id: hachimitsu
+  word: 蜂蜜[はちみつ]
+  meaning: honey
+  sentence: 砂糖[さとう]の代[か]わりに{蜂蜜[はちみつ]}入[い]れてみた。
+  translation: I tried putting in honey instead of sugar.
+  voice: male
+
+- id: bareru
+  word: ばれる
+  type: ichidan
+  meaning: to be found out, to come to light
+  sentence: 誰[だれ]にも{ばれない}よ。
+  translation: No one will find out.
+  source: tatoeba:10156104
+  voice: mature-female
+
+- id: sandaru
+  word: サンダル
+  meaning: sandals
+  sentence: "{サンダル}じゃ寒[さむ]くない？"
+  translation: Aren't you cold in sandals?
+  voice: female
+  sentence_accent: サンダルジャ サム＼クナイ
+
+- id: baa
+  word: バー
+  meaning: bar (for drinks)
+  sentence: この近[ちか]くにいい{バー}があるよ。
+  translation: There's a good bar near here.
+  voice: male
+
+- id: pasuta
+  word: パスタ
+  meaning: pasta
+  sentence: "{パスタ}、茹[ゆ]ですぎちゃった。"
+  translation: I overcooked the pasta.
+  voice: mature-male
+
+- id: teki
+  word: 敵[てき]
+  meaning: enemy
+  sentence: "{敵[てき]}、どこにいる？"
+  translation: Where's the enemy?
+  voice: male
+
+- id: nenkin
+  word: 年金[ねんきん]
+  meaning: pension
+  sentence: "{年金[ねんきん]}だけじゃ生活[せいかつ]できないよ。"
+  translation: You can't live on a pension alone.
+  voice: mature-male
+  sentence_accent: ネンキンダケジャ セエカツ デキ＼ナイヨ
+
+- id: tetsuya
+  word: 徹夜[てつや]
+  type: suru
+  meaning: staying up all night
+  sentence: "{徹夜[てつや]}でゲームしてたの？"
+  translation: Were you up all night playing games?
+  voice: mature-female
+
+- id: tesuuryou
+  word: 手数料[てすうりょう]
+  meaning: fee, commission
+  sentence: "{手数料[てすうりょう]}が百円[ひゃくえん]かかります。"
+  translation: There's a fee of a hundred yen.
+  voice: female
+
+- id: heiwa
+  word: 平和[へいわ]
+  type: na
+  meaning: peace; peaceful
+  sentence: "{平和[へいわ]}が一番[いちばん]だね。"
+  translation: There's nothing better than peace.
+  voice: mature-female
+
+- id: shimi
+  word: シミ
+  meaning: stain, spot
+  sentence: この{シミ}、取[と]れるかなあ。
+  translation: I wonder if this stain will come out.
+  voice: female
+
+- id: hoshi
+  word: 星[ほし]
+  meaning: star
+  sentence: "{星[ほし]}がきれいに見[み]えるね。"
+  translation: You can see the stars really well.
+  voice: mature-male
+
+- id: hatsuon
+  word: 発音[はつおん]
+  type: suru
+  meaning: pronunciation
+  sentence: "{発音[はつおん]}、めっちゃきれいだね！"
+  translation: Your pronunciation is really good!
+  voice: male
+
+- id: mezasu
+  word: 目指[めざ]す
+  type: godan
+  meaning: to aim for, to work toward
+  sentence: どこの大学[だいがく]{目指[めざ]してる}の？
+  translation: Which university are you aiming for?
+  voice: female
+
+- id: yonaka
+  word: 夜中[よなか]
+  meaning: the middle of the night
+  sentence: もう{夜中[よなか]}の二時[にじ]だよ。
+  translation: It's already two in the morning.
+  source: tatoeba:1113284
+  voice: male
+
+- id: megasameru
+  word: 目[め]が覚[さ]める
+  type: ichidan
+  meaning: to wake up
+  sentence: 最近[さいきん]、夜中[よなか]に{目[め]が覚[さ]める}んだよね。
+  translation: Lately I keep waking up in the middle of the night.
+  voice: mature-female
+  accent: [1, 2]
+  note: 起きる can also mean getting out of bed, 目が覚める cannot.
+
+- id: sangurasu
+  word: サングラス
+  meaning: sunglasses
+  sentence: その{サングラス}、いいじゃん！
+  translation: Those sunglasses look good!
+  voice: male
+  sentence_note: "じゃん is a casual ending that asks for agreement: \"isn't it?\", \"you know\"."
+
+- id: butaniku
+  word: 豚肉[ぶたにく]
+  meaning: pork
+  sentence: "{豚肉[ぶたにく]}は食[た]べられないんです。"
+  translation: I can't eat pork.
+  voice: mature-female
+
+- id: ijiru
+  word: いじる
+  type: godan
+  meaning: to fiddle with, to play around with; to tease
+  sentence: いつもスマホ{いじってる}ね。
+  translation: You're always playing with your phone.
+  voice: mature-female
+
+- id: kitte
+  word: 切手[きって]
+  meaning: postage stamp
+  sentence: "{切手[きって]}はいくら貼[は]ればいい？"
+  translation: How much postage do I need to put on?
+  voice: mature-male

@@ -1,0 +1,420 @@
+- id: mae
+  word: 前[まえ]
+  meaning: before, earlier; in front
+  sentence: これ、{前[まえ]}も見[み]たよ。
+  translation: I've seen this before.
+  source: tatoeba:10990281
+  voice: mature-female
+
+- id: oishii
+  word: 美味[おい]しい
+  meaning: delicious, tasty
+  sentence: すごく{美味[おい]しい}でしょ？
+  translation: It tastes very good, doesn't it?
+  source: tatoeba:9553167
+  voice: mature-male
+  note: Also written おいしい.
+  sentence_note: でしょ？ asks for agreement, like "right?". It is short for でしょう.
+
+- id: kekkou
+  word: 結構[けっこう]
+  meaning: quite, pretty (more than expected)
+  sentence: これ、{結構[けっこう]}美味[おい]しいね。
+  translation: This is pretty tasty.
+  voice: female
+  note: 結構です is also a polite "no, thank you".
+
+- id: doko
+  word: どこ
+  meaning: where
+  sentence: 今[いま]{どこ}にいるんですか？
+  translation: Where are you now?
+  source: tatoeba:4865666
+  voice: mature-female
+
+- id: zenzen
+  word: 全然[ぜんぜん]
+  meaning: (not) at all
+  sentence: "{全然[ぜんぜん]}わかりません。"
+  translation: I have no idea.
+  source: tatoeba:140787
+  voice: mature-female
+  note: Usually with a negative. In casual speech also "totally", as in 全然いいよ.
+
+- id: yatsu
+  word: やつ
+  meaning: guy; thing, one (casual, can be rude)
+  sentence: トムって、いい{やつ}だよ。
+  translation: Tom is a good guy.
+  source: tatoeba:10535024
+  voice: male
+  sentence_accent: ト＼ムッテ イ＼イ ヤ＼ツダヨ
+  note: Also written 奴.
+
+- id: iya-no
+  word: いや
+  meaning: no; well (casual, often just softens a reply)
+  sentence: "{いや}、そうじゃないよ。"
+  translation: No, that's not it.
+  voice: mature-male
+  accent: 1
+  sentence_accent: イヤ ソオジャナ＼イヨ
+
+- id: nanka
+  word: なんか
+  meaning: something; kind of, like (casual filler)
+  sentence: "{なんか}言[い]った？"
+  translation: Did you say something?
+  source: tatoeba:1522678
+  voice: mature-male
+  note: Casual form of 何か. Often just a filler, like "like" or "sort of".
+
+- id: ichi-one
+  word: 一[いち]
+  meaning: one
+  sentence: "{一時[いちじ]}に来[き]てね。"
+  translation: Come at one, OK?
+  voice: female
+
+- id: demo
+  word: でも
+  meaning: but, however
+  sentence: "{でも}、これはよくないよ。"
+  translation: But this isn't good.
+  voice: female
+  sentence_accent: デ＼モ コレワ ヨ＼クナイヨ
+
+- id: dakara
+  word: だから
+  meaning: so, that's why
+  sentence: "{だから}何[なに]が言[い]いたいの？"
+  translation: So what are you trying to say?
+  source: tatoeba:11351777
+  voice: mature-male
+
+- id: ni-two
+  word: 二[に]
+  meaning: two
+  sentence: "{二時[にじ]}までここにいるよ。"
+  translation: I'll be here until two.
+  voice: male
+
+- id: jaa
+  word: じゃあ
+  meaning: well then, in that case
+  sentence: "{じゃあ}、もう行[い]くね。"
+  translation: Well then, I'm off.
+  voice: female
+  sentence_note: When you say what you are going to do, ね makes it sound softer.
+
+- id: nande
+  word: なんで
+  meaning: why, how come
+  sentence: じゃあ、{なんで}来[こ]なかったの？
+  translation: So why didn't you come?
+  source: tatoeba:11633870
+  voice: male
+  note: Also written 何で. More casual than どうして.
+
+- id: san-three
+  word: 三[さん]
+  meaning: three
+  sentence: "{三時[さんじ]}はどう？"
+  translation: How about three o'clock?
+  voice: mature-female
+
+- id: souiu
+  word: そういう
+  meaning: that kind of, that sort of
+  sentence: "{そういう}ことじゃないよ。"
+  translation: That's not what I mean.
+  voice: female
+
+- id: hee
+  word: へえ
+  meaning: oh, really? (mild surprise or interest)
+  sentence: "{へえ}、そうなんだ。"
+  translation: Oh, is that so?
+  voice: mature-male
+
+- id: aa-oh
+  word: ああ
+  meaning: ah, oh, right (casual)
+  sentence: "{ああ}、わかった。"
+  translation: Ah, OK, got it.
+  voice: male
+  note: Shows that you understand or remember something.
+
+- id: nanpun
+  word: 何分[なんぷん]
+  meaning: how many minutes; what minute
+  sentence: あと{何分[なんぷん]}？
+  translation: How many more minutes?
+  voice: mature-male
+  note: "ふん after 2, 5, 7 and 9: 五分 (ごふん). ぷん after the others: 一分 (いっぷん), 三分 (さんぷん), 六分 (ろっぷん), 八分 (はっぷん), 十分 (じゅっぷん)."
+  sentence_note: あと before an amount means "… more" or "… left".
+
+- id: yon
+  word: 四[よん]
+  meaning: four
+  sentence: あと{四分[よんぷん]}だよ。
+  translation: Four more minutes.
+  voice: male
+  note: "Usually よん, but よ in 四時 and 四人 (よにん), and し in 四月 (しがつ) and often when counting up: いち, に, さん, し."
+
+- id: kouiu
+  word: こういう
+  meaning: this kind of, this sort of
+  sentence: "{こういう}の、前[まえ]に見[み]たことあるよ。"
+  translation: I've seen this kind of thing before.
+  source: tatoeba:8951754
+  voice: mature-female
+  sentence_note: "の after a describing word can stand for a thing, like \"one\": こういうの, \"one like this\"."
+
+- id: hora
+  word: ほら
+  meaning: look!, see?, here!
+  sentence: "{ほら}、ここにあるよ。"
+  translation: Look, it's right here.
+  source: tatoeba:3488304
+  voice: male
+
+- id: nee
+  word: ねえ
+  meaning: hey (to get someone's attention)
+  sentence: "{ねえ}、これ見[み]て。"
+  translation: Hey, look at this.
+  voice: female
+
+- id: morau
+  word: もらう
+  type: godan
+  meaning: to get, to receive
+  sentence: ねえ、それ{もらって}もいい？
+  translation: Hey, can I have that?
+  source: tatoeba:3576209
+  voice: mature-female
+  sentence_note: "〜てもいい？ asks for permission: \"may I …?\" The も is often dropped."
+
+- id: nannin
+  word: 何人[なんにん]
+  meaning: how many people
+  sentence: 今[いま]、{何人[なんにん]}いるの？
+  translation: How many people are there now?
+  voice: male
+  accent: 1
+  sentence_accent: イ＼マ ナ＼ンニン イル＼ノ
+  note: People are counted with number + 人 (にん), except 一人 (ひとり) and 二人 (ふたり).
+
+- id: hanashi
+  word: 話[はなし]
+  meaning: talk, conversation; story
+  sentence: みんな、何[なん]の{話[はなし]}をしてるの？
+  translation: What are you all talking about?
+  voice: mature-male
+
+- id: toru
+  word: 取[と]る
+  type: godan
+  meaning: to take, to pick up, to get
+  sentence: それ{取[と]って}くれる？
+  translation: Can you pass me that?
+  source: tatoeba:2419784
+  voice: female
+  sentence_note: "〜てくれる？ asks someone to do something for you: \"can you …?\""
+
+- id: daijoubu
+  word: 大丈夫[だいじょうぶ]
+  type: na
+  meaning: OK, all right, fine
+  sentence: どうしたの？{大丈夫[だいじょうぶ]}？
+  translation: What's wrong? Are you OK?
+  source: tatoeba:10565813
+  voice: mature-male
+  sentence_note: "どうしたの？ is a set question: \"what's wrong?\" or \"what happened?\""
+
+- id: tsukau
+  word: 使[つか]う
+  type: godan
+  meaning: to use
+  sentence: これ、どうやって{使[つか]う}の？
+  translation: How do you use this?
+  source: tatoeba:10914887
+  voice: female
+
+- id: go
+  word: 五[ご]
+  meaning: five
+  sentence: "{五人[ごにん]}しかいないよ。"
+  translation: There are only five people.
+  voice: male
+  sentence_note: しか with a negative verb means "only".
+
+- id: motsu
+  word: 持[も]つ
+  type: godan
+  meaning: to have, to hold, to carry
+  sentence: それ、なんで{持[も]ってる}の？
+  translation: Why do you have that?
+  voice: mature-male
+
+- id: sonna
+  word: そんな
+  meaning: such, like that
+  sentence: "{そんな}の見[み]たことない。"
+  translation: I've never seen anything like that.
+  source: tatoeba:10463253
+  voice: mature-female
+
+- id: shiru
+  word: 知[し]る
+  type: godan
+  meaning: to know, to find out
+  sentence: それ、もう{知[し]ってる}よ。
+  translation: I already know that.
+  voice: male
+  note: "\"I know\" is 知ってる, but \"I don't know\" is 知らない."
+
+- id: roku
+  word: 六[ろく]
+  meaning: six
+  sentence: "{六時[ろくじ]}に行[い]くね。"
+  translation: I'll go at six.
+  voice: mature-male
+
+- id: kou
+  word: こう
+  meaning: like this, this way
+  sentence: "{こう}やって使[つか]うんだよ。"
+  translation: This is how you use it.
+  voice: male
+
+- id: kotchi
+  word: こっち
+  meaning: this way, over here; this one
+  sentence: なんで{こっち}見[み]てるの？
+  translation: Why are you looking over here?
+  source: tatoeba:9549869
+  voice: mature-female
+  note: The polite form is こちら. In the same way, そっち, あっち and どっち become そちら, あちら and どちら.
+
+- id: ireru
+  word: 入[い]れる
+  type: ichidan
+  meaning: to put in, to let in
+  sentence: どこに{入[い]れれば}いいかわからない。
+  translation: I don't know where to put it.
+  source: tatoeba:4562320
+  voice: mature-male
+
+- id: tokoro
+  word: ところ
+  meaning: place, spot; part, moment
+  sentence: そんな{ところ}に何[なに]しに行[い]ったの？
+  translation: What did you go to a place like that for?
+  source: tatoeba:11981003
+  voice: mature-female
+  note: "Also written 所. After a verb it means \"just about to\", \"in the middle of\" or \"just now\", depending on the form: 行くところ, 食べてるところ, 今来たところ."
+  sentence_note: "しに行く means \"to go and do\": 何しに行ったの is literally \"what did you go to do?\""
+
+- id: kaku
+  word: 書[か]く
+  type: godan
+  meaning: to write
+  sentence: それ{書[か]いた}の、私[わたし]じゃないです。
+  translation: I'm not the one who wrote that.
+  voice: mature-male
+
+- id: tsukuru
+  word: 作[つく]る
+  type: godan
+  meaning: to make
+  sentence: これって、ここで{作[つく]った}んですか？
+  translation: Was this made here?
+  source: tatoeba:11052403
+  voice: mature-female
+
+- id: jibun
+  word: 自分[じぶん]
+  meaning: oneself, myself, yourself
+  sentence: これ、{自分[じぶん]}で作[つく]ったんだ。
+  translation: I made this myself.
+  source: tatoeba:10615090
+  voice: male
+
+- id: dame
+  word: ダメ
+  type: na
+  meaning: no good; not allowed, must not
+  sentence: そんなことしちゃ{ダメ}だよ。
+  translation: You shouldn't do that.
+  source: tatoeba:10589642
+  voice: female
+  note: Also written だめ or 駄目.
+  sentence_note: しちゃ is short for しては.
+
+- id: nana
+  word: 七[なな]
+  meaning: seven
+  sentence: ここから{七分[ななふん]}だよ。
+  translation: It's seven minutes from here.
+  voice: mature-female
+  sentence_accent: ココカラ ナナ＼フンダヨ
+  note: Usually なな, but しち in 七時, 七月 (しちがつ) and often when counting up.
+
+- id: kureru
+  word: くれる
+  type: ichidan
+  meaning: to give (to me or my group)
+  sentence: 何[なに]も{くれなかった}。
+  translation: They didn't give us anything.
+  source: tatoeba:12191452
+  voice: male
+
+- id: mada
+  word: まだ
+  meaning: still; (not) yet
+  sentence: なんで{まだ}ここにいるの？
+  translation: Why are you still here?
+  source: tatoeba:4120279
+  voice: female
+
+- id: kau
+  word: 買[か]う
+  type: godan
+  meaning: to buy
+  sentence: それ、どこで{買[か]った}の？
+  translation: Where did you buy that?
+  voice: mature-male
+
+- id: hachi
+  word: 八[はち]
+  meaning: eight
+  sentence: もう{八時[はちじ]}！行[い]かないと！
+  translation: It's already eight! I have to go!
+  voice: male
+
+- id: nomu
+  word: 飲[の]む
+  type: godan
+  meaning: to drink
+  sentence: 今[いま]は何[なに]も{飲[の]みたくない}。
+  translation: I don't want to drink anything right now.
+  source: tatoeba:9204145
+  voice: female
+  sentence_accent: イ＼マワ ナ＼ニモ ノミタ＼クナイ
+
+- id: kiku
+  word: 聞[き]く
+  type: godan
+  meaning: to hear, to listen; to ask
+  sentence: ねえ、{聞[き]いてる}？
+  translation: Hey, are you listening?
+  voice: male
+
+- id: mono
+  word: 物[もの]
+  meaning: thing, object
+  sentence: 食[た]べる{物[もの]}、何[なに]もないよ。
+  translation: There's nothing to eat.
+  voice: mature-female

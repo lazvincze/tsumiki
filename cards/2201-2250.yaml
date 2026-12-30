@@ -1,0 +1,383 @@
+- id: ensoku
+  word: 遠足[えんそく]
+  meaning: school outing
+  sentence: 明日[あした]の{遠足[えんそく]}、雨[あめ]だったらどうしよう。
+  translation: What if it rains on the school trip tomorrow?
+  voice: female
+
+- id: yuubinkyoku
+  word: 郵便局[ゆうびんきょく]
+  meaning: post office
+  sentence: "{郵便局[ゆうびんきょく]}って何時[なんじ]までだっけ？"
+  translation: How late is the post office open again?
+  voice: mature-male
+
+- id: kaori
+  word: 香[かお]り
+  meaning: scent, aroma (always pleasant)
+  sentence: コーヒーのいい{香[かお]り}がする。
+  translation: There's a nice smell of coffee.
+  voice: male
+
+- id: ouen
+  word: 応援[おうえん]
+  type: suru
+  meaning: cheering on, rooting for, support
+  sentence: "{応援[おうえん]}してるよ！"
+  translation: I'm rooting for you!
+  voice: mature-male
+
+- id: kigaau
+  word: 気[き]が合[あ]う
+  type: godan
+  meaning: to get along well, to click
+  sentence: あの人[ひと]とは{気[き]が合[あ]う}んだよね。
+  translation: That person and I really click.
+  voice: male
+
+- id: shuukatsu
+  word: 就活[しゅうかつ]
+  type: suru
+  meaning: job hunting (of students)
+  sentence: "{就活[しゅうかつ]}、うまくいってる？"
+  translation: Is the job hunt going well?
+  voice: mature-male
+  note: Short for 就職活動.
+
+- id: omote
+  word: 表[おもて]
+  meaning: the front, the outside
+  sentence: "{表[おもて]}はどっち？"
+  translation: Which side is the front?
+  voice: female
+  accent: 3
+  note: The opposite is 裏.
+
+- id: shoushou
+  word: 少々[しょうしょう]
+  meaning: a little, a moment (formal)
+  sentence: "{少々[しょうしょう]}お待[ま]ちください。"
+  translation: Just a moment, please.
+  voice: mature-female
+
+- id: oyatsu
+  word: おやつ
+  meaning: (afternoon) snack
+  sentence: "{おやつ}の時間[じかん]だよ！"
+  translation: It's snack time!
+  source: tatoeba:13201665
+  voice: mature-male
+
+- id: wanpiisu
+  word: ワンピース
+  meaning: dress (one piece)
+  sentence: この{ワンピース}、着[き]てみたら？
+  translation: Why don't you try on this dress?
+  voice: mature-female
+  sentence_accent: コノ ワンピ＼イス キテミ＼タラ
+
+- id: kaeru-frog
+  word: カエル
+  meaning: frog
+  sentence: "{カエル}の声[こえ]が聞[き]こえるね。"
+  translation: You can hear the frogs.
+  voice: mature-female
+
+- id: kintore
+  word: 筋[きん]トレ
+  type: suru
+  meaning: strength training, working out
+  sentence: 毎日[まいにち]{筋[きん]トレ}してるの？
+  translation: Do you work out every day?
+  voice: male
+  sentence_accent: マイニチ キントレシテルノ
+
+- id: karappo
+  word: 空[から]っぽ
+  type: na
+  meaning: empty
+  sentence: 冷蔵庫[れいぞうこ]が{空[から]っぽ}だよ。
+  translation: The fridge is empty.
+  source: tatoeba:10574509
+  voice: mature-male
+
+- id: genzai
+  word: 現在[げんざい]
+  meaning: now, at present (formal)
+  sentence: "{現在[げんざい]}、営業[えいぎょう]しておりません。"
+  translation: We are currently not open.
+  voice: female
+  speaker: female-announcer
+  sentence_note: おりません is the humble form of いません.
+
+- id: suutsukeesu
+  word: スーツケース
+  meaning: suitcase
+  sentence: "{スーツケース}、重[おも]すぎるって！"
+  translation: Your suitcase is way too heavy!
+  voice: male
+  sentence_note: "Here って does not pass on what you heard. It insists: \"I'm telling you!\""
+
+- id: shichaku
+  word: 試着[しちゃく]
+  type: suru
+  meaning: trying on (clothes)
+  sentence: "{試着[しちゃく]}してみたら、小[ちい]さかった。"
+  translation: I tried it on, and it was too small.
+  voice: male
+
+- id: omutsu
+  word: おむつ
+  meaning: diaper, nappy
+  sentence: "{おむつ}、どこに捨[す]てればいい？"
+  translation: Where should I throw away the diaper?
+  voice: mature-male
+
+- id: kai-shellfish
+  word: 貝[かい]
+  meaning: shellfish, seashell
+  sentence: 海[うみ]で{貝[かい]}拾[ひろ]ってきたよ。
+  translation: I brought back some shells from the beach.
+  voice: female
+
+- id: shiji
+  word: 指示[しじ]
+  type: suru
+  meaning: instructions, orders
+  sentence: 部長[ぶちょう]の{指示[しじ]}です。
+  translation: Those are the department head's instructions.
+  voice: mature-female
+
+- id: mochi
+  word: 餅[もち]
+  meaning: rice cake (made of pounded rice)
+  sentence: お{餅[もち]}、何個[なんこ]食[た]べる？
+  translation: How many rice cakes will you have?
+  voice: mature-male
+
+- id: kezuru
+  word: 削[けず]る
+  type: godan
+  meaning: to sharpen (a pencil), to shave off; to cut back
+  sentence: 鉛筆[えんぴつ]、{削[けず]って}くれる？
+  translation: Can you sharpen my pencil?
+  voice: male
+
+- id: keru
+  word: 蹴[け]る
+  type: godan
+  meaning: to kick
+  sentence: 椅子[いす]{蹴[け]らない}でくれる？
+  translation: Could you stop kicking my chair?
+  voice: mature-male
+
+- id: shanpuu
+  word: シャンプー
+  meaning: shampoo
+  sentence: "{シャンプー}変[か]えた？いい匂[にお]い。"
+  translation: Did you change your shampoo? It smells nice.
+  voice: male
+
+- id: shindoi
+  word: しんどい
+  meaning: exhausting, worn out (casual)
+  sentence: この階段[かいだん]、{しんどい}なあ。
+  translation: These stairs are exhausting.
+  voice: mature-male
+  note: Originally from Kansai, now common everywhere.
+
+- id: hangaku
+  word: 半額[はんがく]
+  meaning: half price
+  sentence: これ、{半額[はんがく]}だって！買[か]おう！
+  translation: This is half price! Let's buy it!
+  voice: male
+
+- id: jishin-confidence
+  word: 自信[じしん]
+  meaning: confidence
+  sentence: もっと{自信[じしん]}持[も]って！
+  translation: Have more confidence!
+  voice: mature-female
+
+- id: nandakanda
+  word: なんだかんだ
+  meaning: one way or another, despite everything (casual)
+  sentence: "{なんだかんだ}楽[たの]しかったね。"
+  translation: Despite everything, it was fun, wasn't it?
+  voice: female
+
+- id: jinkou
+  word: 人口[じんこう]
+  meaning: population
+  sentence: この辺[へん]、{人口[じんこう]}減[へ]ってるらしいよ。
+  translation: I hear the population around here is shrinking.
+  voice: male
+
+- id: taido
+  word: 態度[たいど]
+  meaning: attitude, behavior
+  sentence: 何[なに]、その{態度[たいど]}。
+  translation: What's with that attitude?
+  voice: mature-female
+
+- id: uwaki
+  word: 浮気[うわき]
+  type: suru
+  meaning: cheating, affair
+  sentence: "{浮気[うわき]}は絶対[ぜったい]に許[ゆる]さない。"
+  translation: I would never forgive cheating.
+  voice: mature-female
+
+- id: sukkiri
+  word: すっきり
+  type: suru
+  meaning: refreshed, relieved; neat, uncluttered
+  sentence: 話[はな]したら{すっきり}した。
+  translation: I feel better after talking about it.
+  source: tatoeba:10988751
+  voice: female
+
+- id: shikakui
+  word: 四角[しかく]い
+  meaning: square, rectangular
+  sentence: あの{四角[しかく]い}建物[たてもの]、何[なに]？
+  translation: What's that square building?
+  voice: male
+
+- id: hitasura
+  word: ひたすら
+  meaning: doing nothing but, single-mindedly
+  sentence: 昨日[きのう]は{ひたすら}寝[ね]てた。
+  translation: I did nothing but sleep yesterday.
+  voice: mature-male
+  sentence_accent: キノ＼オワ ヒタスラ ネテタ
+
+- id: dengen
+  word: 電源[でんげん]
+  meaning: power (switch), power supply
+  sentence: "{電源[でんげん]}、入[はい]ってる？"
+  translation: Is it switched on?
+  voice: male
+
+- id: kinen
+  word: 禁煙[きんえん]
+  type: suru
+  meaning: no smoking; quitting smoking
+  sentence: ここは{禁煙[きんえん]}ですよ。
+  translation: It's no smoking here.
+  voice: male
+
+- id: honmono
+  word: 本物[ほんもの]
+  meaning: the real thing, genuine
+  sentence: どっちが{本物[ほんもの]}？
+  translation: Which one's real?
+  source: tatoeba:11264690
+  voice: female
+
+- id: hooru
+  word: ホール
+  meaning: hall (for concerts, events)
+  sentence: この{ホール}、音[おと]がいいね。
+  translation: The sound in this hall is great.
+  voice: male
+
+- id: kureemu
+  word: クレーム
+  meaning: complaint (from a customer)
+  sentence: お客[きゃく]さんから{クレーム}が来[き]た。
+  translation: We got a complaint from a customer.
+  voice: mature-male
+  note: Does not mean "claim".
+
+- id: ryoute
+  word: 両手[りょうて]
+  meaning: both hands
+  sentence: "{両手[りょうて]}で持[も]ってね。"
+  translation: Hold it with both hands.
+  voice: mature-male
+
+- id: yogoreru
+  word: 汚[よご]れる
+  type: ichidan
+  meaning: to get dirty
+  sentence: 手[て]、{汚[よご]れる}よ。これ使[つか]って。
+  translation: You'll get your hands dirty. Use this.
+  voice: mature-female
+
+- id: chijimu
+  word: 縮[ちぢ]む
+  type: godan
+  meaning: to shrink
+  sentence: 洗[あら]ったら{縮[ちぢ]んだ}んだけど。
+  translation: It shrank when I washed it.
+  voice: male
+
+- id: gentei
+  word: 限定[げんてい]
+  type: suru
+  meaning: limited (edition, period)
+  sentence: 夏[なつ]{限定[げんてい]}の味[あじ]だよ。
+  translation: It's a summer-only flavor.
+  voice: mature-male
+
+- id: yoso
+  word: よそ
+  meaning: somewhere else; other people('s home)
+  sentence: この話[はなし]、{よそ}で言[い]わないでね。
+  translation: Don't mention this anywhere else.
+  voice: mature-male
+
+- id: keiyaku
+  word: 契約[けいやく]
+  type: suru
+  meaning: contract
+  sentence: 来月[らいげつ]で{契約[けいやく]}が切[き]れるんだよね。
+  translation: My contract runs out next month.
+  voice: female
+
+- id: masshiro
+  word: 真[ま]っ白[しろ]
+  type: na
+  meaning: pure white, completely white
+  sentence: 起[お]きたら外[そと]が{真[ま]っ白[しろ]}だった！
+  translation: When I woke up, it was all white outside!
+  voice: mature-female
+
+- id: hatachi
+  word: 二十歳[はたち]
+  meaning: twenty years old
+  sentence: 来月[らいげつ]、{二十歳[はたち]}になります。
+  translation: I'm turning twenty next month.
+  source: tatoeba:10990347
+  voice: female
+
+- id: akirameru
+  word: 諦[あきら]める
+  type: ichidan
+  meaning: to give up (on)
+  sentence: まだ{諦[あきら]めないで}！
+  translation: Don't give up yet!
+  voice: male
+
+- id: souryou
+  word: 送料[そうりょう]
+  meaning: shipping cost
+  sentence: "{送料[そうりょう]}の方[ほう]が高[たか]いじゃん！"
+  translation: The shipping costs more than the thing itself!
+  voice: male
+
+- id: omamori
+  word: お守[まも]り
+  meaning: lucky charm (from a shrine or temple)
+  sentence: これ、{お守[まも]り}。持[も]っていって。
+  translation: Here, a lucky charm. Take it with you.
+  voice: mature-male
+
+- id: izure
+  word: いずれ
+  meaning: sooner or later, eventually
+  sentence: "{いずれ}わかるよ。"
+  translation: You'll find out sooner or later.
+  voice: mature-female

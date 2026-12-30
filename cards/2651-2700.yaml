@@ -1,0 +1,379 @@
+- id: kotatsu
+  word: こたつ
+  meaning: low heated table with a blanket
+  sentence: "{こたつ}で寝[ね]ちゃダメだよ。"
+  translation: Don't fall asleep under the kotatsu.
+  voice: mature-female
+  sentence_accent: コタツデネチャ ダメ＼ダヨ
+
+- id: kizu
+  word: 傷[きず]
+  meaning: wound, scratch, scar
+  sentence: この{傷[きず]}、どうしたの？
+  translation: How did you get this cut?
+  voice: mature-female
+
+- id: itamu
+  word: 痛[いた]む
+  type: godan
+  meaning: to hurt, to ache (verb)
+  sentence: 傷[きず]、まだ{痛[いた]む}？
+  translation: Does the wound still hurt?
+  voice: male
+
+- id: kuma
+  word: 熊[くま]
+  meaning: bear
+  sentence: この山[やま]、{熊[くま]}が出[で]るらしいよ。
+  translation: I heard there are bears on this mountain.
+  voice: female
+
+- id: yane
+  word: 屋根[やね]
+  meaning: roof
+  sentence: "{屋根[やね]}、直[なお]してもらわないと。"
+  translation: We need to get the roof fixed.
+  voice: mature-male
+
+- id: tokai
+  word: 都会[とかい]
+  meaning: (big) city
+  sentence: "{都会[とかい]}で暮[く]らしてみたいな。"
+  translation: I'd like to try living in the city.
+  source: tatoeba:10189076
+  voice: female
+  sentence_accent: トカイデ クラシテミタ＼イナ
+
+- id: hikkurikaesu
+  word: ひっくり返[かえ]す
+  type: godan
+  meaning: to turn over
+  sentence: 肉[にく]、そろそろ{ひっくり返[かえ]して}。
+  translation: Turn the meat over, it's about time.
+  voice: mature-female
+
+- id: seiseki
+  word: 成績[せいせき]
+  meaning: grades, results
+  sentence: "{成績[せいせき]}が上[あ]がったよ！"
+  translation: My grades went up!
+  voice: male
+
+- id: nezumi
+  word: ネズミ
+  meaning: mouse, rat
+  sentence: 台所[だいどころ]に{ネズミ}が出[で]た！
+  translation: There was a mouse in the kitchen!
+  voice: mature-female
+
+- id: kaisatsu
+  word: 改札[かいさつ]
+  meaning: ticket gate
+  sentence: "{改札[かいさつ]}を出[で]たところで待[ま]ってる。"
+  translation: I'm waiting just outside the ticket gates.
+  voice: mature-male
+
+- id: boroboro
+  word: ボロボロ
+  type: na
+  meaning: worn out, falling apart
+  sentence: この靴[くつ]、もう{ボロボロ}だよ。
+  translation: These shoes are worn out.
+  source: tatoeba:9700881
+  voice: male
+
+- id: shiitoberuto
+  word: シートベルト
+  meaning: seat belt
+  sentence: "{シートベルト}してね。"
+  translation: Put your seat belt on.
+  voice: mature-male
+
+- id: matomo
+  word: まとも
+  type: na
+  meaning: decent, proper
+  sentence: "{まとも}な服[ふく]、持[も]ってないの？"
+  translation: Don't you have any decent clothes?
+  voice: mature-female
+
+- id: mushi-ignoring
+  word: 無視[むし]
+  type: suru
+  meaning: ignoring
+  sentence: "{無視[むし]}しないでよ。"
+  translation: Don't ignore me.
+  voice: male
+
+- id: pettobotoru
+  word: ペットボトル
+  meaning: plastic bottle
+  sentence: "{ペットボトル}は別[べつ]に捨[す]ててね。"
+  translation: Throw plastic bottles away separately.
+  voice: mature-male
+
+- id: messeeji
+  word: メッセージ
+  meaning: message
+  sentence: "{メッセージ}、見[み]た？"
+  translation: Did you see my message?
+  voice: female
+
+- id: inochi
+  word: 命[いのち]
+  meaning: life (being alive)
+  sentence: "{命[いのち]}は助[たす]かったって。よかった。"
+  translation: Apparently they're going to live. Thank goodness.
+  voice: male
+
+- id: dashi
+  word: だし
+  meaning: Japanese soup stock
+  sentence: この{だし}、何[なに]で取[と]ってるの？
+  translation: What do you make this stock from?
+  voice: mature-male
+  sentence_note: 何で is read なにで here, "from what". なんで usually means "why".
+
+- id: senpuuki
+  word: 扇風機[せんぷうき]
+  meaning: electric fan
+  sentence: "{扇風機[せんぷうき]}だけじゃ暑[あつ]いよ。"
+  translation: A fan alone isn't enough in this heat.
+  voice: male
+
+- id: koshou-breakdown
+  word: 故障[こしょう]
+  type: suru
+  meaning: breakdown (of a machine)
+  sentence: エアコンつかないんだけど、{故障[こしょう]}かな。
+  translation: The AC won't turn on. I wonder if it's broken.
+  voice: female
+
+- id: ketsuekigata
+  word: 血液型[けつえきがた]
+  meaning: blood type
+  sentence: 俺[おれ]の{血液型[けつえきがた]}、当[あ]ててみて。
+  translation: Guess my blood type.
+  voice: male
+  note: Many people in Japan link blood type to personality, so it is a common topic.
+
+- id: odoroku
+  word: 驚[おどろ]く
+  type: godan
+  meaning: to be surprised (more formal than びっくりする)
+  sentence: あの時[とき]は本当[ほんとう]に{驚[おどろ]いた}よ。
+  translation: I was really surprised that time.
+  voice: mature-male
+
+- id: sake-salmon
+  word: 鮭[さけ]
+  meaning: salmon
+  sentence: 今日[きょう]は{鮭[さけ]}を焼[や]こうかな。
+  translation: I'm thinking of making grilled salmon today.
+  source: tatoeba:11724525
+  voice: mature-female
+  note: Often called しゃけ as a food.
+
+- id: nigiyaka
+  word: にぎやか
+  type: na
+  meaning: lively, bustling
+  sentence: この辺[へん]、夜[よる]は{にぎやか}だね。
+  translation: It's lively around here at night.
+  voice: mature-male
+
+- id: tema
+  word: 手間[てま]
+  meaning: time and effort, trouble
+  sentence: これ、すごく{手間[てま]}がかかるんだよ。
+  translation: This takes a lot of time and effort.
+  voice: male
+
+- id: denpa
+  word: 電波[でんぱ]
+  meaning: (phone) reception, signal
+  sentence: ここ、{電波[でんぱ]}が悪[わる]いね。
+  translation: The reception's bad here.
+  source: tatoeba:11029495
+  voice: female
+
+- id: binbou
+  word: 貧乏[びんぼう]
+  type: na
+  meaning: poor (having little money)
+  sentence: 学生[がくせい]の時[とき]は{貧乏[びんぼう]}だったなあ。
+  translation: I was so poor as a student.
+  voice: mature-female
+
+- id: naname
+  word: 斜[なな]め
+  meaning: slanting, diagonal
+  sentence: ちょっと{斜[なな]め}になってるよ。
+  translation: It's a little crooked.
+  voice: mature-male
+
+- id: joubu
+  word: 丈夫[じょうぶ]
+  type: na
+  meaning: sturdy, strong
+  sentence: この傘[かさ]、{丈夫[じょうぶ]}だね。
+  translation: This umbrella is sturdy.
+  voice: mature-male
+
+- id: sawagu
+  word: 騒[さわ]ぐ
+  type: godan
+  meaning: to make noise, to be rowdy
+  sentence: 夜[よる]は{騒[さわ]がないで}ね。
+  translation: Don't make a lot of noise at night.
+  voice: mature-female
+
+- id: shuunyuu
+  word: 収入[しゅうにゅう]
+  meaning: income
+  sentence: "{収入[しゅうにゅう]}が減[へ]って大変[たいへん]だよ。"
+  translation: Things are tough now that my income has gone down.
+  voice: mature-male
+
+- id: gasorin
+  word: ガソリン
+  meaning: gas, petrol
+  sentence: "{ガソリン}、もうすぐなくなるよ。"
+  translation: We're about to run out of gas.
+  voice: female
+  note: A gas station is ガソリンスタンド.
+
+- id: moderu
+  word: モデル
+  meaning: (fashion) model; model (of a product)
+  sentence: "{モデル}さんみたい！"
+  translation: You look like a model!
+  voice: mature-female
+
+- id: junchou
+  word: 順調[じゅんちょう]
+  type: na
+  meaning: going well, smoothly
+  sentence: 今[いま]のところ{順調[じゅんちょう]}だよ。
+  translation: It's going well so far.
+  source: tatoeba:10314181
+  voice: male
+
+- id: hachi-bee
+  word: 蜂[はち]
+  meaning: bee, wasp
+  sentence: 動[うご]かないで！{蜂[はち]}がいる。
+  translation: Don't move! There's a bee.
+  voice: mature-male
+
+- id: akusesarii
+  word: アクセサリー
+  meaning: jewelry, accessories
+  sentence: "{アクセサリー}は何[なに]もつけないの？"
+  translation: Don't you wear any jewelry?
+  voice: male
+
+- id: seikou
+  word: 成功[せいこう]
+  type: suru
+  meaning: success
+  sentence: きっと{成功[せいこう]}するよ。
+  translation: I'm sure you'll succeed.
+  source: tatoeba:100637
+  voice: female
+
+- id: sugata
+  word: 姿[すがた]
+  meaning: figure, appearance, sight (of someone)
+  sentence: 最近[さいきん]、{姿[すがた]}を見[み]ないね。
+  translation: I haven't seen them around lately.
+  voice: male
+
+- id: okonomiyaki
+  word: お好[この]み焼[や]き
+  meaning: savory pancake with cabbage
+  sentence: "{お好[この]み焼[や]き}って家[いえ]で作[つく]れるの？"
+  translation: Can you make okonomiyaki at home?
+  voice: mature-female
+
+- id: senkyo
+  word: 選挙[せんきょ]
+  meaning: election
+  sentence: 次[つぎ]の{選挙[せんきょ]}はいつ？
+  translation: When's the next election?
+  source: tatoeba:12831099
+  voice: male
+
+- id: tameru
+  word: 貯[た]める
+  type: ichidan
+  meaning: to save up (money)
+  sentence: 旅行[りょこう]のためにお金[かね]{貯[た]めてる}んだ。
+  translation: I'm saving up for a trip.
+  voice: mature-female
+
+- id: jitto
+  word: じっと
+  type: suru
+  meaning: still, without moving
+  sentence: ちょっと{じっと}してて。
+  translation: Hold still a moment.
+  voice: female
+
+- id: kouritsu
+  word: 効率[こうりつ]
+  meaning: efficiency
+  sentence: もっと{効率[こうりつ]}よくやろう。
+  translation: Let's do it more efficiently.
+  voice: mature-male
+
+- id: beranda
+  word: ベランダ
+  meaning: balcony
+  sentence: "{ベランダ}から花火[はなび]が見[み]えるよ。"
+  translation: You can see the fireworks from the balcony.
+  voice: male
+
+- id: chikazuku
+  word: 近[ちか]づく
+  type: godan
+  meaning: to get close, to approach
+  sentence: 危[あぶ]ないから{近[ちか]づかないで}。
+  translation: It's dangerous, so don't go near it.
+  voice: female
+
+- id: nami
+  word: 波[なみ]
+  meaning: wave (in the sea)
+  sentence: 今日[きょう]は{波[なみ]}が高[たか]いね。
+  translation: The waves are high today, aren't they?
+  voice: male
+
+- id: shimekiri
+  word: 締[し]め切[き]り
+  meaning: deadline (for handing in work, applying)
+  sentence: "{締[し]め切[き]り}、明日[あした]じゃなかった？"
+  translation: Wasn't the deadline tomorrow?
+  voice: female
+
+- id: nikki
+  word: 日記[にっき]
+  meaning: diary
+  sentence: "{日記[にっき]}、三日[みっか]で終[お]わっちゃった。"
+  translation: My diary only lasted three days.
+  voice: mature-female
+
+- id: nonbiri
+  word: のんびり
+  type: suru
+  meaning: relaxing, taking it easy
+  sentence: 家[いえ]で{のんびり}したい。
+  translation: I just want to relax at home.
+  voice: mature-male
+
+- id: bin
+  word: 瓶[びん]
+  meaning: (glass) bottle, jar
+  sentence: この{瓶[びん]}、開[あ]けてくれない？
+  translation: Could you open this jar for me?
+  voice: mature-male

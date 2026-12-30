@@ -1,0 +1,389 @@
+- id: keisan
+  word: 計算[けいさん]
+  type: suru
+  meaning: calculation
+  sentence: "{計算[けいさん]}、間違[まちが]えたみたい。"
+  translation: I think I miscalculated.
+  source: tatoeba:11911796
+  voice: female
+
+- id: tagai
+  word: 互[たが]い
+  meaning: each other, one another
+  sentence: お{互[たが]い}頑張[がんば]ろうね。
+  translation: Let's both do our best.
+  voice: male
+  sentence_accent: オタガイ ガンバロ＼オネ
+  note: Usually heard as お互い. お互い様 means that both sides are in the same position.
+
+- id: guramu
+  word: グラム
+  meaning: gram
+  sentence: このお肉[にく]、{三百[さんびゃく]グラム}ください。
+  translation: Three hundred grams of this meat, please.
+  voice: mature-female
+
+- id: hannou
+  word: 反応[はんのう]
+  type: suru
+  meaning: reaction, response
+  sentence: 何[なに]、その{反応[はんのう]}？
+  translation: What's with that reaction?
+  voice: mature-male
+
+- id: modosu
+  word: 戻[もど]す
+  type: godan
+  meaning: to put back, to return (something)
+  sentence: 元[もと]の場所[ばしょ]に{戻[もど]しといて}。
+  translation: Put it back where it was.
+  source: tatoeba:9124793
+  voice: male
+  sentence_accent: モト＼ノ バショニ モド＼シトイテ
+  sentence_note: 戻しといて is short for 戻しておいて.
+
+- id: himitsu
+  word: 秘密[ひみつ]
+  meaning: secret
+  sentence: これ、二人[ふたり]だけの{秘密[ひみつ]}だよ。
+  translation: This is our little secret.
+  voice: male
+
+- id: kaze
+  word: 風邪[かぜ]
+  meaning: a cold
+  sentence: "{風邪[かぜ]}引[ひ]いちゃった。"
+  translation: I caught a cold.
+  voice: female
+  sentence_note: 風邪を引く means "to catch a cold".
+
+- id: netsu
+  word: 熱[ねつ]
+  meaning: fever; heat
+  sentence: "{熱[ねつ]}があるみたい。"
+  translation: I think I have a fever.
+  voice: mature-male
+
+- id: korona
+  word: コロナ
+  meaning: COVID
+  sentence: "{コロナ}の時[とき]は大変[たいへん]だったね。"
+  translation: Things were tough during COVID, weren't they?
+  voice: female
+
+- id: kaku-draw
+  word: 描[か]く
+  type: godan
+  meaning: to draw, to paint
+  sentence: この絵[え]、自分[じぶん]で{描[か]いた}の？
+  translation: Did you draw this yourself?
+  voice: mature-male
+  accent: 1
+  sentence_accent: コノエ ジブンデ カイタ＼ノ
+
+- id: kyori
+  word: 距離[きょり]
+  meaning: distance
+  sentence: 歩[ある]いて行[い]ける{距離[きょり]}だよ。
+  translation: It's within walking distance.
+  voice: mature-male
+
+- id: mame
+  word: 豆[まめ]
+  meaning: bean
+  sentence: この{豆[まめ]}、まだちょっと硬[かた]いね。
+  translation: These beans are still a bit hard.
+  voice: mature-male
+
+- id: idou
+  word: 移動[いどう]
+  type: suru
+  meaning: moving, going from one place to another
+  sentence: 次[つぎ]の場所[ばしょ]に{移動[いどう]}しましょう。
+  translation: Let's move on to the next place.
+  voice: mature-female
+
+- id: kaze-wind
+  word: 風[かぜ]
+  meaning: wind
+  sentence: 今日[きょう]は{風[かぜ]}が強[つよ]いね。
+  translation: It's windy today, isn't it?
+  source: tatoeba:171502
+  voice: mature-male
+
+- id: supootsu
+  word: スポーツ
+  meaning: sports
+  sentence: 何[なに]か{スポーツ}はしてますか？
+  translation: Do you play any sports?
+  voice: mature-female
+
+- id: nasu
+  word: ナス
+  meaning: eggplant
+  sentence: "{ナス}、美味[おい]しかった。"
+  translation: The eggplant was delicious.
+  source: tatoeba:11804142
+  voice: mature-male
+
+- id: hana-nose
+  word: 鼻[はな]
+  meaning: nose
+  sentence: "{鼻[はな]}詰[つ]まってる？風邪[かぜ]？"
+  translation: Is your nose stuffed up? Do you have a cold?
+  voice: female
+
+- id: hikui
+  word: 低[ひく]い
+  meaning: low; short (height)
+  sentence: この椅子[いす]はちょっと{低[ひく]い}な。
+  translation: This chair's a bit low.
+  voice: male
+
+- id: ossharu
+  word: おっしゃる
+  type: godan
+  meaning: to say (honorific)
+  sentence: 先生[せんせい]もそう{おっしゃってました}。
+  translation: The teacher said so, too.
+  voice: female
+  note: The respectful form of 言う, used for customers and superiors.
+
+- id: orenji
+  word: オレンジ
+  meaning: orange
+  sentence: "{オレンジ}ジュース、もうないの？"
+  translation: Is there no more orange juice?
+  voice: male
+
+- id: nemui
+  word: 眠[ねむ]い
+  meaning: sleepy
+  sentence: お腹[なか]いっぱいで{眠[ねむ]く}なってきた。
+  translation: I'm full, and now I'm getting sleepy.
+  voice: female
+
+- id: nokosu
+  word: 残[のこ]す
+  type: godan
+  meaning: to leave (behind), to save (for later)
+  sentence: 私[わたし]の分[ぶん]も{残[のこ]しといて}よ。
+  translation: Leave some for me, too.
+  source: tatoeba:10528421
+  voice: female
+  sentence_accent: ワタシノブ＼ンモ ノコ＼シトイテヨ
+
+- id: mochikaeri
+  word: 持[も]ち帰[かえ]り
+  meaning: takeout, takeaway
+  sentence: お{持[も]ち帰[かえ]り}ですか？
+  translation: Is that to go?
+  voice: mature-female
+
+- id: hayaru
+  word: 流行[はや]る
+  type: godan
+  meaning: to be popular, to be in fashion; to go around (illness)
+  sentence: 最近[さいきん]はどんな歌[うた]が{流行[はや]ってる}の？
+  translation: What kind of songs are popular these days?
+  source: tatoeba:9331252
+  voice: mature-female
+
+- id: wakareru
+  word: 分[わ]かれる
+  type: ichidan
+  meaning: to be divided, to split up
+  sentence: 二[ふた]つのチームに{分[わ]かれて}ください。
+  translation: Please split up into two teams.
+  voice: male
+
+- id: hi-fire
+  word: 火[ひ]
+  meaning: fire, flame
+  sentence: "{火[ひ]}を消[け]すの、忘[わす]れないでね。"
+  translation: Don't forget to put out the fire.
+  source: tatoeba:186725
+  voice: male
+
+- id: utsuru
+  word: 映[うつ]る
+  type: godan
+  meaning: to be shown (on a screen), to be reflected (in a mirror)
+  sentence: あ、テレビに{映[うつ]ってる}！
+  translation: Oh, they're on TV!
+  voice: mature-male
+  note: For photos it is written 写る.
+
+- id: piza
+  word: ピザ
+  meaning: pizza
+  sentence: 今日[きょう]、{ピザ}頼[たの]まない？
+  translation: Shall we order pizza today?
+  voice: male
+
+- id: sa
+  word: 差[さ]
+  meaning: gap, difference (in amount, level or score)
+  sentence: そんなに{差[さ]}はないと思[おも]うよ。
+  translation: I don't think there's that much of a difference.
+  voice: male
+
+- id: jinja
+  word: 神社[じんじゃ]
+  meaning: shrine (Shinto)
+  sentence: あの{神社[じんじゃ]}、寄[よ]ってみない？
+  translation: Want to stop by that shrine?
+  voice: female
+
+- id: hoken
+  word: 保険[ほけん]
+  meaning: insurance
+  sentence: "{保険[ほけん]}には入[はい]っていますか？"
+  translation: Do you have insurance?
+  voice: mature-male
+
+- id: hayai-fast
+  word: 速[はや]い
+  meaning: fast (in speed)
+  sentence: "{速[はや]い}！もう少[すこ]しゆっくり歩[ある]いて。"
+  translation: You're too fast! Walk a bit slower.
+  voice: mature-female
+
+- id: orosu
+  word: 下[お]ろす
+  type: godan
+  meaning: to take down; to let off (a vehicle); to withdraw (money)
+  sentence: お金[かね]{下[お]ろして}くるね。
+  translation: I'm going to go and withdraw some money.
+  voice: female
+  note: For letting someone off a vehicle it is written 降ろす.
+
+- id: kubi
+  word: 首[くび]
+  meaning: neck
+  sentence: "{首[くび]}が痛[いた]くて回[まわ]らない。"
+  translation: My neck hurts and I can't turn it.
+  voice: mature-male
+  note: クビになる means "to get fired".
+
+- id: junban
+  word: 順番[じゅんばん]
+  meaning: turn, order
+  sentence: 今[いま]、{順番[じゅんばん]}を待[ま]ってるところ。
+  translation: I'm waiting for my turn right now.
+  source: tatoeba:12047513
+  voice: female
+
+- id: taishita
+  word: 大[たい]した
+  meaning: big, serious, important (usually with a negative)
+  sentence: "{大[たい]した}違[ちが]いはないよ。"
+  translation: There's no big difference.
+  source: tatoeba:10093672
+  voice: male
+
+- id: seki-cough
+  word: 咳[せき]
+  meaning: cough
+  sentence: "{咳[せき]}が止[と]まらないんだけど。"
+  translation: I can't stop coughing.
+  voice: mature-female
+
+- id: maniau
+  word: 間[ま]に合[あ]う
+  type: godan
+  meaning: to be in time, to make it
+  sentence: 今日[きょう]、会社[かいしゃ]{間[ま]に合[あ]った}？
+  translation: Were you on time for work today?
+  source: tatoeba:172065
+  voice: female
+
+- id: tokorode
+  word: ところで
+  meaning: by the way
+  sentence: "{ところで}、明日[あした]は暇[ひま]？"
+  translation: By the way, are you free tomorrow?
+  voice: male
+
+- id: okusan
+  word: 奥[おく]さん
+  meaning: (someone else's) wife
+  sentence: "{奥[おく]さん}はどんな人[ひと]なの？"
+  translation: What's your wife like?
+  source: tatoeba:118033
+  voice: mature-female
+
+- id: oyu
+  word: お湯[ゆ]
+  meaning: hot water
+  sentence: "{お湯[ゆ]}が出[で]ないんだけど。"
+  translation: There's no hot water.
+  voice: male
+
+- id: oyaji
+  word: 親父[おやじ]
+  meaning: dad, old man (rough)
+  sentence: "{親父[おやじ]}はもう寝[ね]たよ。"
+  translation: My old man's already gone to bed.
+  voice: male
+  sentence_accent: オヤジワモ＼オ ネタ＼ヨ
+
+- id: shinbun
+  word: 新聞[しんぶん]
+  meaning: newspaper
+  sentence: "{新聞[しんぶん]}はほとんど読[よ]まないよ。"
+  translation: I hardly ever read the newspaper.
+  voice: female
+
+- id: choushi
+  word: 調子[ちょうし]
+  meaning: condition, how something is going
+  sentence: 最近[さいきん]スマホの{調子[ちょうし]}が悪[わる]い。
+  translation: My phone's been acting up lately.
+  source: tatoeba:10587786
+  voice: mature-female
+
+- id: pataan
+  word: パターン
+  meaning: pattern
+  sentence: いつもの{パターン}だね。
+  translation: The usual pattern, huh?
+  voice: mature-male
+
+- id: hiraku
+  word: 開[ひら]く
+  type: godan
+  meaning: to open; to hold (an event)
+  sentence: 三十[さんじゅっ]ページを{開[ひら]いて}ください。
+  translation: Please open to page thirty.
+  voice: mature-female
+
+- id: pinku
+  word: ピンク
+  meaning: pink
+  sentence: これ、{ピンク}もあるんだ。
+  translation: Oh, this comes in pink too.
+  voice: mature-male
+
+- id: shinkansen
+  word: 新幹線[しんかんせん]
+  meaning: Shinkansen, bullet train
+  sentence: "{新幹線[しんかんせん]}で行[い]けば早[はや]いよ。"
+  translation: It's quicker if you go by bullet train.
+  voice: female
+
+- id: naisho
+  word: 内緒[ないしょ]
+  meaning: (to be kept) secret, between us (more casual than 秘密)
+  sentence: ママには{内緒[ないしょ]}ね。
+  translation: Don't tell Mom, OK?
+  voice: mature-male
+
+- id: yuube
+  word: ゆうべ
+  meaning: last night
+  sentence: "{ゆうべ}はよく寝[ね]られた？"
+  translation: Did you sleep well last night?
+  voice: mature-female
+  sentence_accent: ユウベワヨ＼ク ネラレタ
+  note: Sometimes written 昨夜, but that is usually read さくや, a more formal word. 昨日の夜 means the same.

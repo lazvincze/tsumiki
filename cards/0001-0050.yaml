@@ -1,0 +1,440 @@
+# Cards are taught in file order, top to bottom. See README.md for the format.
+
+- id: sou
+  word: そう
+  meaning: so; that's right; that way
+  sentence: "{そう}なんですか？"
+  translation: Is that so?
+  source: tatoeba:2744751
+  voice: male
+  accent: 1
+  sentence_note: んです explains something, and んですか asks for an explanation or, as here, reacts to news. After そう, a noun or a な-adjective it is なんです.
+
+- id: hai
+  word: はい
+  meaning: yes (polite)
+  sentence: "{はい}、そうです。"
+  translation: Yes, that's right.
+  voice: female
+  sentence_accent: ハ＼イ ソ＼オデス
+  note: Also said on its own when handing something over ("here you go"), or to show that you are listening.
+
+- id: nani
+  word: 何[なに]
+  meaning: what
+  sentence: はい、{何[なん]}ですか。
+  translation: Yes, what is it?
+  source: tatoeba:10931269
+  voice: female
+  note: Read なん before です, だ, の, て and usually で, and before counters, as in 何時 (なんじ, "what time"). Otherwise mostly なに. 何も + negative means "nothing", 何でも means "anything".
+
+- id: iu
+  word: 言[い]う
+  type: godan
+  meaning: to say
+  sentence: 何[なに]{言[い]ってる}の！
+  translation: What are you saying!
+  voice: mature-male
+  note: Written いう, but pronounced ゆう.
+  sentence_note: 言ってる is short for 言っている. In speech, the い of ている and ていて is usually dropped. の at the end of a question is the casual form of んですか. Said sharply, as here, it is a complaint.
+
+- id: suru
+  word: する
+  type: irregular
+  meaning: to do
+  sentence: 何[なに]{してる}の？
+  translation: What are you doing?
+  voice: mature-female
+
+- id: nai
+  word: ない
+  meaning: there is no …; to not exist, not have
+  sentence: 何[なに]も{なかった}よ。
+  translation: Nothing happened.
+  source: tatoeba:10912677
+  voice: mature-male
+  note: The opposite of ある.
+  sentence_note: Literally "there was nothing". よ at the end gives the listener new information, or reassures them.
+
+- id: ii
+  word: いい
+  meaning: good; fine, OK
+  sentence: 何[なん]でも{いい}よ。
+  translation: Anything is fine.
+  source: tatoeba:9057500
+  voice: mature-male
+  sentence_accent: ナ＼ンデモ イ＼イヨ
+  note: "Other forms start with よ: よかった, よくない, よく. Also written 良い."
+
+- id: sore
+  word: それ
+  meaning: that, it (near you, or just mentioned)
+  sentence: "{それ}はいいね。"
+  translation: That's nice.
+  source: tatoeba:2060573
+  voice: male
+  sentence_note: ね at the end shares a feeling or asks for agreement, like "isn't it?".
+
+- id: aru
+  word: ある
+  type: godan
+  meaning: there is, to exist, to have (things, events)
+  sentence: 何[なに]が{あった}の？
+  translation: What happened?
+  source: tatoeba:188169
+  voice: mature-female
+  note: For things and events. People and animals use いる.
+
+- id: un-yes
+  word: うん
+  meaning: yes, yeah (casual)
+  sentence: "{うん}、いいよ。"
+  translation: Yeah, sure.
+  voice: mature-male
+  note: Casual form of はい.
+
+- id: mou
+  word: もう
+  meaning: already; (not) anymore
+  sentence: "{もう}何[なに]もないよ。"
+  translation: There's nothing left anymore.
+  voice: male
+
+- id: kore
+  word: これ
+  meaning: this (near me)
+  sentence: "{これ}は何[なん]ですか？"
+  translation: What is this?
+  source: tatoeba:4621452
+  voice: female
+
+- id: iku
+  word: 行[い]く
+  type: godan
+  meaning: to go
+  sentence: もう{行[い]かない}と。
+  translation: I have to go now.
+  source: tatoeba:194212
+  voice: mature-male
+  sentence_note: 〜ないと is short for 〜ないといけない, "have to".
+
+- id: maa
+  word: まあ
+  meaning: well…; I guess (softens what you say)
+  sentence: "{まあ}、いいけど。"
+  translation: Well, I guess that's fine.
+  source: tatoeba:195847
+  voice: female
+  sentence_note: けど means "but". At the end of a sentence it leaves something unsaid, which softens it.
+
+- id: yaru
+  word: やる
+  type: godan
+  meaning: to do (more casual than する)
+  sentence: もう{やってる}よ。
+  translation: I'm already doing it.
+  source: tatoeba:11558968
+  voice: male
+
+- id: omou
+  word: 思[おも]う
+  type: godan
+  meaning: to think, to feel (an opinion)
+  sentence: そう{思[おも]いません}か。
+  translation: Don't you think so?
+  source: tatoeba:213776
+  voice: mature-female
+
+- id: naru
+  word: なる
+  type: godan
+  meaning: to become, to get (a certain way)
+  sentence: もうよく{なった}よ。
+  translation: It's already gotten better.
+  source: tatoeba:12698946
+  voice: mature-male
+
+- id: kuru
+  word: 来[く]る
+  type: irregular
+  meaning: to come
+  sentence: "{来[く]る}と思[おも]った。"
+  translation: I knew you would come.
+  source: tatoeba:12265193
+  voice: mature-female
+  note: The negative 来ない is read こない.
+
+- id: chotto
+  word: ちょっと
+  meaning: a little; a moment
+  sentence: "{ちょっと}いいですか。"
+  translation: Do you have a minute?
+  source: tatoeba:202862
+  voice: male
+
+- id: koto
+  word: こと
+  meaning: thing, matter (abstract)
+  sentence: やった{こと}あるの？
+  translation: Have you ever done it?
+  source: tatoeba:1484727
+  voice: mature-female
+  accent: 2
+  sentence_accent: ヤッタコト ア＼ルノ
+  sentence_note: Past verb + ことがある means "to have done before". が is often dropped.
+
+- id: are
+  word: あれ
+  meaning: that (over there, away from both of us)
+  sentence: "{あれ}、いいと思[おも]わない？"
+  translation: Don't you think that one's nice?
+  voice: mature-male
+
+- id: sugoi
+  word: すごい
+  meaning: amazing; terrific
+  sentence: これ、{すごく}ない？
+  translation: Isn't this amazing?
+  voice: female
+  sentence_accent: コレ スゴ＼クナイ
+  note: すごく means "very". Also written 凄い.
+  sentence_note: すごくない？ is the negative form, used to ask for agreement.
+
+- id: hito
+  word: 人[ひと]
+  meaning: person
+  sentence: いい{人[ひと]}だと思[おも]うよ。
+  translation: I think he's a good person.
+  voice: mature-female
+
+- id: iru
+  word: いる
+  type: ichidan
+  meaning: to be, there is (people, animals)
+  sentence: そう言[い]う人[ひと]も{いる}よ。
+  translation: Some people do say that.
+  voice: female
+
+- id: wakaru
+  word: わかる
+  type: godan
+  meaning: to understand; to know
+  sentence: 言[い]いたいことは{わかる}よ。
+  translation: I know what you mean.
+  source: tatoeba:174815
+  voice: male
+  note: Also often written 分かる.
+
+- id: miru
+  word: 見[み]る
+  type: ichidan
+  meaning: to look, to see, to watch
+  sentence: ちょっと{見[み]て}くる。
+  translation: I'll go and have a look.
+  voice: female
+  sentence_note: 見てくる is literally "look and come back". 〜てくる is often used when you leave for a moment to do something.
+
+- id: hontou
+  word: 本当[ほんとう]
+  meaning: truth, real; (本当に) really
+  sentence: "{本当[ほんとう]}にそう思[おも]ってるの？"
+  translation: Do you really think so?
+  source: tatoeba:10723637
+  voice: mature-female
+  note: Often shortened to ほんと when speaking.
+
+- id: watashi
+  word: 私[わたし]
+  meaning: I, me (neutral, polite)
+  sentence: うん。{私[わたし]}もそう思[おも]うよ。
+  translation: Yeah. I think so, too.
+  source: tatoeba:10060082
+  voice: female
+
+- id: ima
+  word: 今[いま]
+  meaning: now; just now
+  sentence: "{今[いま]}、何[なん]て言[い]ったんですか？"
+  translation: What did you just say?
+  source: tatoeba:9722185
+  voice: mature-male
+  sentence_accent: イ＼マ ナ＼ンテ イッタ＼ンデスカ
+  sentence_note: 何て言う is a casual form of 何と言う.
+
+- id: dou
+  word: どう
+  meaning: how; what (do you think)
+  sentence: それって、{どう}思[おも]う？
+  translation: What do you think about that?
+  source: tatoeba:205792
+  voice: mature-female
+  sentence_note: "って after a noun can be a casual は: それって means それは."
+
+- id: toki
+  word: 時[とき]
+  meaning: time, when (…)
+  sentence: 来[き]たい{時[とき]}に来[く]ればいいよ。
+  translation: Come whenever you want.
+  source: tatoeba:8531379
+  voice: male
+  accent: 0
+  sentence_accent: キタ＼イトキニ ク＼レバ イ＼イヨ
+  sentence_note: 来れば is the "if" form of 来る. 〜ばいい means "you can just …" or "you should …".
+
+- id: sono
+  word: その
+  meaning: that … (+ noun; near you, or just mentioned)
+  sentence: "{その}時[とき]、何[なに]してたの？"
+  translation: What were you doing then?
+  voice: mature-female
+
+- id: kono
+  word: この
+  meaning: this … (+ noun)
+  sentence: "{この}人[ひと]、見[み]たことある？"
+  translation: Have you seen this person before?
+  voice: mature-male
+
+- id: nanji
+  word: 何時[なんじ]
+  meaning: what time
+  sentence: 今[いま]、{何時[なんじ]}？
+  translation: What time is it now?
+  voice: male
+  note: "The hours are number + 時. Irregular: 四時 (よじ), 七時 (しちじ) and 九時 (くじ)."
+
+- id: yappari
+  word: やっぱり
+  meaning: after all; as I thought
+  sentence: "{やっぱり}私[わたし]も行[い]く。"
+  translation: I'll go too, after all.
+  voice: female
+  note: Casual form of やはり.
+
+- id: chigau
+  word: 違[ちが]う
+  type: godan
+  meaning: to be different; to be wrong
+  sentence: これとこれ、何[なに]が{違[ちが]う}の？
+  translation: What's the difference between these two?
+  source: tatoeba:13083034
+  voice: mature-male
+  note: On its own, 違う is a common way to say "no, that's not it".
+
+- id: taberu
+  word: 食[た]べる
+  type: ichidan
+  meaning: to eat
+  sentence: これ、{食[た]べる}？
+  translation: Want to eat this?
+  voice: mature-female
+
+- id: iie
+  word: いいえ
+  meaning: no (polite)
+  sentence: "{いいえ}、違[ちが]います。"
+  translation: No, that's not right.
+  voice: female
+  sentence_accent: イイイエ チガイマ＼ス
+  note: In casual speech, people say いや or ううん. いえ is a softer いいえ.
+
+- id: koko
+  word: ここ
+  meaning: here
+  sentence: あ、{ここ}にいたんだ。
+  translation: Oh, so this is where you were.
+  voice: male
+  sentence_note: In statements, んだ is the casual form of んです. It also shows that you have just found something out, as here. The polite form of that is んですか.
+
+- id: ato
+  word: あと
+  meaning: later, after; the rest
+  sentence: 私[わたし]は{あと}から行[い]きます。
+  translation: I'll join you later.
+  source: tatoeba:157194
+  voice: mature-male
+  note: Also written 後.
+
+- id: kanji
+  word: 感[かん]じ
+  meaning: feeling, impression, vibe
+  sentence: それ、いい{感[かん]じ}だね。
+  translation: That's looking good.
+  voice: female
+
+- id: soko
+  word: そこ
+  meaning: there (near you, or just mentioned)
+  sentence: "{そこ}にいてね。"
+  translation: Stay there, OK?
+  voice: female
+  sentence_note: "A て form on its own is a casual request: いて, \"stay\". ね at the end makes it friendlier."
+
+- id: dekiru
+  word: できる
+  type: ichidan
+  meaning: to be able to, can do; to be done, to be ready
+  sentence: 何[なに]も{できなかった}よ。
+  translation: I couldn't do anything.
+  voice: mature-female
+
+- id: ore
+  word: 俺[おれ]
+  meaning: I, me (casual, masculine)
+  sentence: "{俺[おれ]}は行[い]かない。"
+  translation: I'm not going.
+  source: tatoeba:11825831
+  voice: male
+
+- id: deru
+  word: 出[で]る
+  type: ichidan
+  meaning: to go out, to leave; to come out
+  sentence: もう{出[で]ました}。
+  translation: I have already left.
+  source: tatoeba:11310760
+  voice: mature-male
+
+- id: san
+  word: さん
+  meaning: Mr., Ms. (after a name)
+  sentence: 田中[たなか]{さん}、いますか？
+  translation: Is Mr. Tanaka in?
+  voice: male
+  note: Never used for yourself. ちゃん (for children and close friends) and 君 (くん, mostly for boys and younger men) are more casual.
+
+- id: tabun
+  word: 多分[たぶん]
+  meaning: probably, maybe
+  sentence: "{多分[たぶん]}そうだよ。"
+  translation: That's probably right.
+  source: tatoeba:8823041
+  voice: mature-male
+  sentence_accent: タ＼ブン ソ＼オダヨ
+
+- id: hairu
+  word: 入[はい]る
+  type: godan
+  meaning: to enter, to go in; to fit in
+  sentence: どうやって{入[はい]った}んですか？
+  translation: How did you get in?
+  source: tatoeba:12760031
+  voice: female
+  sentence_note: どうやって means "how, in what way".
+
+- id: minna
+  word: みんな
+  meaning: everyone; all
+  sentence: "{みんな}はどう思[おも]う？"
+  translation: What do you guys think?
+  source: tatoeba:8609378
+  voice: male
+
+- id: uun
+  word: ううん
+  meaning: no (casual)
+  sentence: "{ううん}、見[み]てない。"
+  translation: No, I haven't seen it.
+  voice: female
+  accent: 1
+  note: Unlike in うん, the pitch dips in the middle and rises at the end.

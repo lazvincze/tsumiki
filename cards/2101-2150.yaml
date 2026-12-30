@@ -1,0 +1,387 @@
+- id: waribiki
+  word: 割引[わりびき]
+  type: suru
+  meaning: discount
+  sentence: これ、{割引[わりびき]}になりますか？
+  translation: Is there a discount on this?
+  voice: female
+
+- id: touzen
+  word: 当然[とうぜん]
+  meaning: natural, only to be expected; of course (a little stiffer than 当たり前)
+  sentence: 怒[おこ]るのは{当然[とうぜん]}だよ。
+  translation: It's only natural to be angry.
+  source: tatoeba:9089092
+  voice: female
+
+- id: nattoku
+  word: 納得[なっとく]
+  type: suru
+  meaning: being convinced, accepting (an explanation)
+  sentence: その説明[せつめい]じゃ{納得[なっとく]}できない。
+  translation: I can't accept that explanation.
+  voice: male
+  sentence_accent: ソノ セツメエジャ ナットクデキ＼ナイ
+
+- id: chekkuin
+  word: チェックイン
+  type: suru
+  meaning: check-in
+  sentence: "{チェックイン}は三時[さんじ]からです。"
+  translation: Check-in is from three.
+  voice: mature-female
+
+- id: mikata
+  word: 味方[みかた]
+  meaning: ally, someone on your side
+  sentence: 私[わたし]はいつも{味方[みかた]}だよ。
+  translation: I'm always on your side.
+  voice: female
+
+- id: hanasu-release
+  word: 放[はな]す
+  type: godan
+  meaning: to let go of, to release
+  sentence: 痛[いた]い！{放[はな]して}よ！
+  translation: Ow! Let go!
+  source: tatoeba:77110
+  voice: female
+
+- id: kiseki
+  word: 奇跡[きせき]
+  meaning: miracle
+  sentence: これはもう{奇跡[きせき]}だよ！
+  translation: This is nothing short of a miracle!
+  voice: mature-female
+  accent: 2
+  sentence_accent: コレワモ＼オ キセキダ＼ヨ
+
+- id: hikaru
+  word: 光[ひか]る
+  type: godan
+  meaning: to shine, to glow
+  sentence: 何[なに]か{光[ひか]ってる}よ。
+  translation: Something's shining.
+  voice: mature-male
+
+- id: hagemasu
+  word: 励[はげ]ます
+  type: godan
+  meaning: to cheer up, to encourage
+  sentence: 落[お]ち込[こ]んでるから{励[はげ]まして}あげて。
+  translation: They're feeling down, so cheer them up.
+  voice: mature-female
+
+- id: tetsuzuki
+  word: 手続[てつづ]き
+  type: suru
+  meaning: paperwork, procedure
+  sentence: "{手続[てつづ]き}、めんどくさいね。"
+  translation: The paperwork is such a hassle, isn't it?
+  voice: mature-male
+
+- id: besuto
+  word: ベスト
+  type: na
+  meaning: the best (option)
+  sentence: これが{ベスト}だと思[おも]う。
+  translation: I think this is the best option.
+  voice: male
+
+- id: houchou
+  word: 包丁[ほうちょう]
+  meaning: kitchen knife
+  sentence: この{包丁[ほうちょう]}、全然[ぜんぜん]切[き]れない。
+  translation: This knife doesn't cut at all.
+  voice: female
+
+- id: kiyou
+  word: 器用[きよう]
+  type: na
+  meaning: good with one's hands
+  sentence: "{器用[きよう]}だね！売[う]れるよ、これ。"
+  translation: You're so good with your hands! You could sell this.
+  voice: male
+  note: The opposite is 不器用 (ぶきよう).
+
+- id: gyuuniku
+  word: 牛肉[ぎゅうにく]
+  meaning: beef
+  sentence: "{牛肉[ぎゅうにく]}って最近[さいきん]高[たか]いよね。"
+  translation: Beef has become expensive lately, hasn't it?
+  voice: mature-female
+
+- id: madamada
+  word: まだまだ
+  meaning: still (a lot more, a long way to go)
+  sentence: いえ、{まだまだ}です。
+  translation: No, I still have a long way to go.
+  voice: mature-male
+  accent: 1
+  sentence_note: A modest answer when someone praises your Japanese.
+
+- id: furikomu
+  word: 振[ふ]り込[こ]む
+  type: godan
+  meaning: to transfer (money)
+  sentence: お金[かね]、もう{振[ふ]り込[こ]んだ}よ。
+  translation: I've already transferred the money.
+  voice: female
+
+- id: darui
+  word: だるい
+  meaning: sluggish, heavy (of the body)
+  sentence: 体[からだ]が{だるい}。風邪[かぜ]っぽいなあ。
+  translation: My body feels heavy. I think I'm coming down with a cold.
+  voice: male
+  sentence_accent: カラダガ ダル＼イ カゼッポ＼イナア
+  sentence_note: "っぽい means \"-ish, seems like\": 風邪っぽい (feeling a cold coming), 子供っぽい (childish)."
+
+- id: nazo
+  word: 謎[なぞ]
+  meaning: mystery, riddle
+  sentence: あの人[ひと]は{謎[なぞ]}が多[おお]いね。
+  translation: There's a lot of mystery about that person.
+  voice: mature-female
+
+- id: mori
+  word: 森[もり]
+  meaning: forest, woods
+  sentence: "{森[もり]}の中[なか]にカフェがあるんだって。"
+  translation: I heard there's a café in the forest.
+  voice: mature-male
+
+- id: shibireru
+  word: しびれる
+  type: ichidan
+  meaning: to go numb, to have pins and needles
+  sentence: 足[あし]が{しびれて}立[た]てない！
+  translation: My leg's gone numb, I can't stand up!
+  voice: mature-male
+
+- id: minato
+  word: 港[みなと]
+  meaning: harbor, port
+  sentence: "{港[みなと]}まで散歩[さんぽ]してきたよ。"
+  translation: I walked to the harbor.
+  voice: male
+
+- id: yousu
+  word: 様子[ようす]
+  meaning: the state of things, how someone or something looks
+  sentence: しばらく{様子[ようす]}を見[み]よう。
+  translation: Let's wait and see for a while.
+  source: tatoeba:216086
+  voice: mature-female
+  sentence_accent: シバ＼ラク ヨオスオミヨ＼オ
+
+- id: yooguruto
+  word: ヨーグルト
+  meaning: yogurt
+  sentence: 朝[あさ]は{ヨーグルト}だけです。
+  translation: I just have yogurt in the morning.
+  voice: male
+
+- id: soushiki
+  word: 葬式[そうしき]
+  meaning: funeral
+  sentence: 昨日[きのう]、おじいちゃんのお{葬式[そうしき]}だった。
+  translation: It was Grandpa's funeral yesterday.
+  voice: female
+
+- id: tayoru
+  word: 頼[たよ]る
+  type: godan
+  meaning: to rely on
+  sentence: いつでも{頼[たよ]って}ね。
+  translation: You can count on me anytime.
+  voice: mature-male
+
+- id: ikemen
+  word: イケメン
+  meaning: good-looking guy
+  sentence: あの人[ひと]、{イケメン}じゃない？
+  translation: Isn't that guy good-looking?
+  voice: female
+  accent: 0
+
+- id: imaichi
+  word: いまいち
+  meaning: not that great, not quite there
+  sentence: この映画[えいが]、{いまいち}だったな。
+  translation: This movie wasn't that great.
+  voice: male
+
+- id: teishoku
+  word: 定食[ていしょく]
+  meaning: set meal (with rice, soup and side dishes)
+  sentence: 今日[きょう]は魚[さかな]の{定食[ていしょく]}にする。
+  translation: I'll have the fish set meal today.
+  voice: male
+
+- id: ike
+  word: 池[いけ]
+  meaning: pond
+  sentence: "{池[いけ]}に落[お]ちるなよ！"
+  translation: Don't fall into the pond!
+  voice: mature-male
+
+- id: oikakeru
+  word: 追[お]いかける
+  type: ichidan
+  meaning: to chase, to run after
+  sentence: 知[し]らない人[ひと]に{追[お]いかけられた}！
+  translation: A stranger chased me!
+  voice: male
+
+- id: jisui
+  word: 自炊[じすい]
+  type: suru
+  meaning: cooking for oneself
+  sentence: お金[かね]ないから{自炊[じすい]}してる。
+  translation: I'm broke, so I cook for myself.
+  voice: male
+
+- id: kansou-impressions
+  word: 感想[かんそう]
+  meaning: one's impressions, thoughts (on a movie, a book …)
+  sentence: 映画[えいが]の{感想[かんそう]}は？
+  translation: What did you think of the movie?
+  source: tatoeba:10657621
+  voice: mature-female
+
+- id: gazou
+  word: 画像[がぞう]
+  meaning: image, picture (on a screen)
+  sentence: さっきの{画像[がぞう]}、送[おく]って。
+  translation: Send me that picture from before.
+  voice: male
+
+- id: kuri
+  word: 栗[くり]
+  meaning: chestnut
+  sentence: "{栗[くり]}ご飯[はん]、大好[だいす]き。"
+  translation: I love chestnut rice.
+  voice: male
+
+- id: dousoukai
+  word: 同窓会[どうそうかい]
+  meaning: class reunion
+  sentence: "{同窓会[どうそうかい]}、誰[だれ]が来[く]るかな。"
+  translation: I wonder who'll come to the reunion.
+  voice: mature-female
+
+- id: saitei
+  word: 最低[さいてい]
+  type: na
+  meaning: awful (person, behavior); the lowest, at least
+  sentence: あいつ、{最低[さいてい]}だね。
+  translation: That guy's awful.
+  source: tatoeba:10100139
+  voice: female
+
+- id: kaji
+  word: 火事[かじ]
+  meaning: fire (a building burning)
+  sentence: 大変[たいへん]！{火事[かじ]}だ！
+  translation: Oh no! Fire!
+  voice: mature-female
+
+- id: zairyou
+  word: 材料[ざいりょう]
+  meaning: ingredients, materials
+  sentence: カレーの{材料[ざいりょう]}、買[か]ってきたよ。
+  translation: I bought the ingredients for curry.
+  voice: mature-male
+
+- id: dakko
+  word: 抱[だ]っこ
+  type: suru
+  meaning: holding, carrying (a child, a pet) in one's arms
+  sentence: 赤[あか]ちゃん、{抱[だ]っこ}してもいい？
+  translation: Can I hold the baby?
+  voice: mature-female
+
+- id: takuhaibin
+  word: 宅配便[たくはいびん]
+  meaning: parcel delivery (service)
+  sentence: "{宅配便[たくはいびん]}です！"
+  translation: Parcel delivery!
+  voice: male
+
+- id: tokkuni
+  word: とっくに
+  meaning: long ago, already
+  sentence: "{とっくに}終[お]わってるよ。"
+  translation: It finished ages ago.
+  voice: female
+
+- id: tsumoru
+  word: 積[つ]もる
+  type: godan
+  meaning: to pile up (snow, dust)
+  sentence: 明日[あした]は雪[ゆき]が{積[つ]もる}かもね。
+  translation: The snow might stick tomorrow.
+  voice: mature-female
+
+- id: hisshi
+  word: 必死[ひっし]
+  type: na
+  meaning: desperate, frantic
+  sentence: "{必死[ひっし]}で逃[に]げたよ。"
+  translation: I ran for my life.
+  source: tatoeba:153100
+  voice: mature-male
+
+- id: daikirai
+  word: 大嫌[だいきら]い
+  type: na
+  meaning: hated; to hate, can't stand (stronger than 嫌い)
+  sentence: 虫[むし]は{大嫌[だいきら]い}！
+  translation: I hate bugs!
+  voice: female
+
+- id: furaipan
+  word: フライパン
+  meaning: frying pan
+  sentence: "{フライパン}、まだ洗[あら]ってないよ。"
+  translation: I haven't washed the frying pan yet.
+  voice: female
+
+- id: kouji
+  word: 工事[こうじ]
+  type: suru
+  meaning: construction work
+  sentence: "{工事[こうじ]}の音[おと]がうるさいね。"
+  translation: The construction work is noisy.
+  voice: male
+
+- id: shokuyoku
+  word: 食欲[しょくよく]
+  meaning: appetite
+  sentence: 最近[さいきん]、あまり{食欲[しょくよく]}がなくて。
+  translation: I haven't had much of an appetite lately.
+  voice: mature-male
+
+- id: bunpou
+  word: 文法[ぶんぽう]
+  meaning: grammar
+  sentence: "{文法[ぶんぽう]}が難[むずか]しいんですよね。"
+  translation: It's the grammar that's difficult.
+  voice: male
+
+- id: homeru
+  word: 褒[ほ]める
+  type: ichidan
+  meaning: to praise
+  sentence: 先生[せんせい]に{褒[ほ]められた}！
+  translation: My teacher praised me!
+  voice: male
+
+- id: tereru
+  word: 照[て]れる
+  type: ichidan
+  meaning: to feel shy, to be embarrassed (by praise)
+  sentence: そんなに褒[ほ]められると{照[て]れる}よ。
+  translation: You're making me blush with all that praise.
+  voice: mature-male

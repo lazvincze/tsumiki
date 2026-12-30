@@ -1,0 +1,384 @@
+- id: kami
+  word: 紙[かみ]
+  meaning: paper
+  sentence: "{紙[かみ]}に書[か]いておいて。"
+  translation: Write it down on a piece of paper.
+  voice: mature-male
+
+- id: yameru-quit
+  word: 辞[や]める
+  type: ichidan
+  meaning: to quit (a job, a school)
+  sentence: 会社[かいしゃ]{辞[や]める}って本当[ほんとう]？
+  translation: Is it true you're quitting your job?
+  voice: male
+  sentence_note: "って after a whole phrase is a casual と: it marks what is said or thought. Here: \"is it true that …?\""
+
+- id: koohii
+  word: コーヒー
+  meaning: coffee
+  sentence: "{コーヒー}、もう一杯[いっぱい]どう？"
+  translation: How about another cup of coffee?
+  voice: female
+  sentence_accent: コオヒ＼イ モオイ＼ッパイ ド＼オ
+
+- id: soretomo
+  word: それとも
+  meaning: or (between two questions)
+  sentence: コーヒー？{それとも}お茶[ちゃ]？
+  translation: Coffee? Or tea?
+  voice: female
+
+- id: shikkari
+  word: しっかり
+  meaning: firmly, properly, well
+  sentence: 朝[あさ]は{しっかり}食[た]べた方[ほう]がいいよ。
+  translation: You should eat well in the morning.
+  voice: mature-male
+
+- id: chikara
+  word: 力[ちから]
+  meaning: strength, power
+  sentence: もっと{力[ちから]}を入[い]れて。
+  translation: Put more strength into it.
+  voice: mature-female
+
+- id: mawasu
+  word: 回[まわ]す
+  type: godan
+  meaning: to turn (something), to pass around
+  sentence: もう少[すこ]し右[みぎ]に{回[まわ]して}。
+  translation: Turn it a little more to the right.
+  voice: mature-male
+
+- id: tori
+  word: 鳥[とり]
+  meaning: bird
+  sentence: 見[み]て、きれいな{鳥[とり]}！
+  translation: Look, what a pretty bird!
+  voice: mature-female
+  sentence_accent: ミ＼テ キ＼レエナ トリ
+
+- id: ataru
+  word: 当[あ]たる
+  type: godan
+  meaning: to hit; to be right (a guess); to win (a prize)
+  sentence: 半分[はんぶん]{当[あ]たってる}。
+  translation: You're half right.
+  source: tatoeba:3367115
+  voice: male
+
+- id: katte
+  word: 勝手[かって]
+  type: na
+  meaning: selfish; without asking
+  sentence: "{勝手[かって]}に見[み]ないでよ。"
+  translation: Don't look at it without asking.
+  voice: female
+
+- id: kibishii
+  word: 厳[きび]しい
+  meaning: strict, severe
+  sentence: うちの親[おや]、結構[けっこう]{厳[きび]しかった}よ。
+  translation: My parents were pretty strict.
+  voice: male
+
+- id: joukyou
+  word: 状況[じょうきょう]
+  meaning: situation, circumstances
+  sentence: 今[いま]の{状況[じょうきょう]}を教[おし]えてください。
+  translation: Please tell me what the situation is now.
+  voice: mature-female
+
+- id: nuku
+  word: 抜[ぬ]く
+  type: godan
+  meaning: to pull out, to remove; to skip
+  sentence: ちょっと力[ちから]を{抜[ぬ]いて}。
+  translation: Relax a bit.
+  voice: mature-male
+  sentence_note: 力を抜く is literally "to take out the strength".
+
+- id: jouzu
+  word: 上手[じょうず]
+  type: na
+  meaning: good at, skilled
+  sentence: 英語[えいご]、{上手[じょうず]}だね！
+  translation: Your English is really good!
+  voice: female
+
+- id: ryou
+  word: 量[りょう]
+  meaning: quantity, amount
+  sentence: "{量[りょう]}はこのくらいでいい？"
+  translation: Is this amount OK?
+  voice: male
+
+- id: katai
+  word: 硬[かた]い
+  meaning: hard, tough
+  sentence: この肉[にく]、ちょっと{硬[かた]い}ね。
+  translation: This meat is a bit tough.
+  voice: mature-female
+  note: Also written 固い.
+
+- id: suteki
+  word: 素敵[すてき]
+  type: na
+  meaning: lovely, wonderful
+  sentence: "{素敵[すてき]}な写真[しゃしん]ですね。"
+  translation: What a lovely photo.
+  voice: male
+
+- id: kimochiwarui
+  word: 気持[きも]ち悪[わる]い
+  meaning: feeling sick; disgusting, creepy
+  sentence: 飲[の]みすぎて{気持[きも]ち悪[わる]い}。
+  translation: I drank too much, I feel sick.
+  voice: mature-male
+  accent: 5
+
+- id: mazui
+  word: まずい
+  meaning: bad-tasting; bad, awkward (situation)
+  sentence: あそこのコーヒー、{まずい}よね。
+  translation: The coffee there is bad, isn't it?
+  voice: female
+
+- id: kanou
+  word: 可能[かのう]
+  type: na
+  meaning: possible
+  sentence: 明日[あした]までって{可能[かのう]}ですか？
+  translation: Would by tomorrow be possible?
+  voice: mature-male
+
+- id: shiryou
+  word: 資料[しりょう]
+  meaning: materials, documents (to read or refer to)
+  sentence: "{資料[しりょう]}、送[おく]っておきました。"
+  translation: I've sent you the materials.
+  voice: female
+
+- id: kenkyuu
+  word: 研究[けんきゅう]
+  type: suru
+  meaning: research
+  sentence: 大学[だいがく]で何[なに]を{研究[けんきゅう]}してるんですか？
+  translation: What are you researching at the university?
+  voice: female
+
+- id: ha
+  word: 歯[は]
+  meaning: tooth
+  sentence: 昨日[きのう]から{歯[は]}が痛[いた]くて。
+  translation: My tooth has been hurting since yesterday.
+  voice: male
+  sentence_note: A sentence can end in 〜て when the rest is understood. It often gives a reason.
+
+- id: awaseru
+  word: 合[あ]わせる
+  type: ichidan
+  meaning: to match, to adjust; to put together
+  sentence: 時間[じかん]は{合[あ]わせる}よ。
+  translation: I'll adjust to your schedule.
+  voice: mature-female
+
+- id: kizuku
+  word: 気付[きづ]く
+  type: godan
+  meaning: to notice, to realize
+  sentence: 全然[ぜんぜん]{気付[きづ]かなかった}。
+  translation: I didn't notice at all.
+  voice: mature-male
+
+- id: kireru
+  word: 切[き]れる
+  type: ichidan
+  meaning: to be cut off; to run out, to expire
+  sentence: あ、電話[でんわ]が{切[き]れた}。
+  translation: Oh, the call got cut off.
+  voice: mature-female
+
+- id: tsunagaru
+  word: つながる
+  type: godan
+  meaning: to be connected
+  sentence: ネットに{つながらない}んだけど。
+  translation: I can't connect to the internet.
+  voice: mature-male
+
+- id: neko
+  word: 猫[ねこ]
+  meaning: cat
+  sentence: あの{猫[ねこ]}、いつもここにいるね。
+  translation: That cat's always here.
+  voice: female
+
+- id: aite
+  word: 相手[あいて]
+  meaning: the other person, partner; opponent
+  sentence: "{相手[あいて]}の気持[きも]ちも考[かんが]えて。"
+  translation: Think about the other person's feelings, too.
+  voice: mature-male
+
+- id: junbi
+  word: 準備[じゅんび]
+  type: suru
+  meaning: preparation
+  sentence: ううん、まだ{準備[じゅんび]}できてない。
+  translation: No, I'm not ready yet.
+  voice: mature-female
+
+- id: miso
+  word: 味噌[みそ]
+  meaning: miso
+  sentence: "{味噌[みそ]}が足[た]りないかも。"
+  translation: There might not be enough miso.
+  voice: male
+
+- id: noseru
+  word: 乗[の]せる
+  type: ichidan
+  meaning: to give a ride; to put on top
+  sentence: 駅[えき]まで{乗[の]せて}くれない？
+  translation: Can you give me a ride to the station?
+  source: tatoeba:12332880
+  voice: female
+
+- id: soshite
+  word: そして
+  meaning: and, and then
+  sentence: "{そして}最後[さいご]は、これ！"
+  translation: And last of all, this one!
+  voice: male
+
+- id: moto
+  word: 元[もと]
+  meaning: original state, origin; former
+  sentence: この部屋[へや]、{元[もと]}は何[なん]だったの？
+  translation: What was this room originally?
+  voice: mature-female
+
+- id: wakeru
+  word: 分[わ]ける
+  type: ichidan
+  meaning: to divide, to share
+  sentence: みんなで{分[わ]けよう}。
+  translation: Let's share it among everyone.
+  voice: mature-male
+  sentence_accent: ミンナ＼デ ワケヨ＼オ
+
+- id: gawa
+  word: 側[がわ]
+  meaning: side
+  sentence: こっち{側[がわ]}に座[すわ]って。
+  translation: Sit on this side.
+  voice: male
+
+- id: isshoukenmei
+  word: 一生懸命[いっしょうけんめい]
+  meaning: as hard as one can, with all one's might
+  sentence: "{一生[いっしょう]懸命[けんめい]}練習[れんしゅう]したのに！"
+  translation: And I practiced so hard!
+  voice: male
+  sentence_note: "のに at the end shows regret or annoyance: \"even though …\"."
+
+- id: deeta
+  word: データ
+  meaning: data
+  sentence: "{データ}を送[おく]ってもらえますか？"
+  translation: Could you send me the data?
+  voice: female
+
+- id: mottainai
+  word: もったいない
+  meaning: wasteful, a waste; too good for
+  sentence: 捨[す]てるのは{もったいない}よ。
+  translation: It'd be a waste to throw it away.
+  voice: mature-male
+
+- id: chikatetsu
+  word: 地下鉄[ちかてつ]
+  meaning: subway, underground
+  sentence: "{地下鉄[ちかてつ]}の方[ほう]が早[はや]いよ。"
+  translation: The subway is faster.
+  voice: mature-male
+
+- id: yuumei
+  word: 有名[ゆうめい]
+  type: na
+  meaning: famous
+  sentence: あの人[ひと]、{有名[ゆうめい]}なの？
+  translation: Is that person famous?
+  voice: mature-female
+  accent: 0
+
+- id: onsen
+  word: 温泉[おんせん]
+  meaning: hot spring
+  sentence: 今度[こんど]みんなで{温泉[おんせん]}に行[い]こうよ。
+  translation: Let's all go to a hot spring sometime.
+  voice: mature-male
+
+- id: kimochiii
+  word: 気持[きも]ちいい
+  meaning: pleasant, comfortable, feeling good
+  sentence: お風呂[ふろ]、{気持[きも]ちよかった}！
+  translation: That bath felt great!
+  voice: male
+  sentence_accent: オフ＼ロ キモチヨ＼カッタ
+  note: Short for 気持ちがいい.
+
+- id: saishuuteki
+  word: 最終的[さいしゅうてき]
+  type: na
+  meaning: in the end, finally; final
+  sentence: "{最終的[さいしゅうてき]}には自分[じぶん]で決[き]めることだよ。"
+  translation: In the end, it's up to you to decide.
+  voice: mature-female
+
+- id: fudan
+  word: 普段[ふだん]
+  meaning: usually, normally
+  sentence: "{普段[ふだん]}はお酒[さけ]飲[の]まないんだけど。"
+  translation: I don't usually drink alcohol.
+  voice: male
+
+- id: musume
+  word: 娘[むすめ]
+  meaning: daughter
+  sentence: "{娘[むすめ]}はまだ小[ちい]さいんです。"
+  translation: My daughter is still little.
+  voice: mature-female
+
+- id: otosu
+  word: 落[お]とす
+  type: godan
+  meaning: to drop, to lose
+  sentence: あ、何[なに]か{落[お]としました}よ。
+  translation: Oh, you dropped something.
+  source: tatoeba:11906583
+  voice: mature-male
+
+- id: nareru
+  word: 慣[な]れる
+  type: ichidan
+  meaning: to get used to
+  sentence: はい、だいぶ{慣[な]れて}きました。
+  translation: Yes, I've gotten pretty used to it.
+  voice: female
+
+- id: sonouchi
+  word: そのうち
+  meaning: before long, sooner or later
+  sentence: 大丈夫[だいじょうぶ]、{そのうち}慣[な]れるよ。
+  translation: Don't worry, you'll get used to it before long.
+  voice: mature-female
+
+- id: nichiyoubi
+  word: 日曜日[にちようび]
+  meaning: Sunday
+  sentence: "{日曜日[にちようび]}は何[なに]してた？"
+  translation: What did you do on Sunday?
+  voice: mature-male

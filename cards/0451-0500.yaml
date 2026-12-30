@@ -1,0 +1,391 @@
+- id: ningen
+  word: 人間[にんげん]
+  meaning: human being, person
+  sentence: "{人間[にんげん]}なんだから、忘[わす]れることもあるよ。"
+  translation: We're only human, so we forget things sometimes.
+  voice: mature-male
+
+- id: dono
+  word: どの
+  meaning: which (before a noun)
+  sentence: "{どの}バスに乗[の]ればいいの？"
+  translation: Which bus should I take?
+  voice: mature-male
+
+- id: ikura
+  word: いくら
+  meaning: how much
+  sentence: 全部[ぜんぶ]で{いくら}ですか？
+  translation: How much is it altogether?
+  voice: male
+
+- id: osu
+  word: 押[お]す
+  type: godan
+  meaning: to push, to press
+  sentence: ここを{押[お]す}と痛[いた]いですか？
+  translation: Does it hurt when I press here?
+  source: tatoeba:8576147
+  voice: mature-female
+
+- id: yasai
+  word: 野菜[やさい]
+  meaning: vegetable
+  sentence: "{野菜[やさい]}もちゃんと食[た]べてね。"
+  translation: Make sure you eat your vegetables too.
+  voice: mature-male
+
+- id: asobu
+  word: 遊[あそ]ぶ
+  type: godan
+  meaning: to play, to hang out
+  sentence: 明日[あした]、うちに{遊[あそ]び}に来[こ]ない？
+  translation: Do you want to come over to my place tomorrow?
+  voice: female
+  sentence_note: 遊びに行く and 遊びに来る mean "to visit" or "to come over".
+
+- id: shiraberu
+  word: 調[しら]べる
+  type: ichidan
+  meaning: to look up, to check, to investigate
+  sentence: あとで{調[しら]べて}みるね。
+  translation: I'll look it up later.
+  voice: male
+
+- id: hotondo
+  word: ほとんど
+  meaning: almost all, mostly; (with negative) hardly
+  sentence: 昨日[きのう]は{ほとんど}寝[ね]てない。
+  translation: I hardly slept yesterday.
+  voice: female
+  sentence_accent: キノ＼オワ ホト＼ンド ネテナイ
+
+- id: samui
+  word: 寒[さむ]い
+  meaning: cold (weather)
+  sentence: 外[そと]、めっちゃ{寒[さむ]い}よ。
+  translation: It's freezing outside.
+  voice: male
+
+- id: mattaku
+  word: 全[まった]く
+  meaning: (not) at all; completely (more formal than 全然)
+  sentence: 料理[りょうり]は{全[まった]く}できないんです。
+  translation: I can't cook at all.
+  voice: mature-female
+  sentence_accent: リョ＼オリワ マッタク デキ＼ナインデス
+
+- id: konbanwa
+  word: こんばんは
+  meaning: good evening
+  sentence: あ、{こんばんは}。寒[さむ]いですね。
+  translation: Oh, good evening. It's cold, isn't it?
+  voice: mature-male
+
+- id: tooru
+  word: 通[とお]る
+  type: godan
+  meaning: to pass, to go through
+  sentence: すみません、{通[とお]ります}。
+  translation: Excuse me, I'm coming through.
+  source: tatoeba:3277390
+  voice: male
+
+- id: hou
+  word: 方[ほう]
+  meaning: the one that is more … (in comparisons); side, direction
+  sentence: どっちの{方[ほう]}が好[す]き？
+  translation: Which one do you like better?
+  voice: female
+  note: Read かた, it is a polite word for "person".
+
+- id: raku
+  word: 楽[らく]
+  type: na
+  meaning: easy, comfortable
+  sentence: こっちの方[ほう]が{楽[らく]}だよ。
+  translation: This way is easier.
+  voice: mature-female
+
+- id: nigatsu
+  word: 二月[にがつ]
+  meaning: February
+  sentence: "{二月[にがつ]}が一番[いちばん]寒[さむ]いよね。"
+  translation: February is the coldest, isn't it?
+  voice: mature-male
+
+- id: atsui
+  word: 暑[あつ]い
+  meaning: hot (weather)
+  sentence: この部屋[へや]、{暑[あつ]くない}？
+  translation: Isn't it hot in this room?
+  voice: male
+  sentence_accent: コノ ヘヤ アツ＼クナイ
+
+- id: kare
+  word: 彼[かれ]
+  meaning: he, him; boyfriend
+  sentence: "{彼[かれ]}とはもう会[あ]ってないよ。"
+  translation: I'm not seeing him anymore.
+  voice: female
+
+- id: oku-back
+  word: 奥[おく]
+  meaning: the back, the inner part
+  sentence: "{奥[おく]}の部屋[へや]で待[ま]ってて。"
+  translation: Wait in the back room.
+  voice: male
+
+- id: mado
+  word: 窓[まど]
+  meaning: window
+  sentence: 暑[あつ]いね。{窓[まど]}開[あ]けようか？
+  translation: It's hot, isn't it? Shall I open the window?
+  voice: mature-female
+
+- id: suwaru
+  word: 座[すわ]る
+  type: godan
+  meaning: to sit
+  sentence: ここ、{座[すわ]って}もいいですか？
+  translation: May I sit here?
+  voice: female
+
+- id: nando
+  word: 何度[なんど]
+  meaning: how many degrees; how many times (also 何回)
+  sentence: 今日[きょう]、{何度[なんど]}あるの？
+  translation: How many degrees is it today?
+  voice: mature-male
+  note: 何度も means "many times".
+
+- id: kiru-wear
+  word: 着[き]る
+  type: ichidan
+  meaning: to wear, to put on
+  sentence: これ、{着[き]て}みる？
+  translation: Do you want to try this on?
+  voice: male
+  sentence_accent: コレ キテミ＼ル
+
+- id: kami-hair
+  word: 髪[かみ]
+  meaning: hair (on the head)
+  sentence: "{髪[かみ]}切[き]った？いいね！"
+  translation: Did you get a haircut? Looks good!
+  voice: mature-male
+  sentence_accent: カミキ＼ッタ イ＼イネ
+
+- id: hashiru
+  word: 走[はし]る
+  type: godan
+  meaning: to run
+  sentence: 駅[えき]まで{走[はし]ろう}！
+  translation: Let's run to the station!
+  voice: female
+  sentence_accent: エ＼キマデ ハシロ＼オ
+
+- id: dekai
+  word: でかい
+  meaning: huge, big (casual)
+  sentence: この肉[にく]、{でかい}な。
+  translation: This piece of meat is huge.
+  voice: mature-male
+
+- id: sangatsu
+  word: 三月[さんがつ]
+  meaning: March
+  sentence: "{三月[さんがつ]}にまた来[き]ます。"
+  translation: I'll come again in March.
+  voice: mature-female
+
+- id: kutsu
+  word: 靴[くつ]
+  meaning: shoes
+  sentence: その{靴[くつ]}、いいね。新[あたら]しいの？
+  translation: Nice shoes! Are they new?
+  voice: male
+
+- id: densha
+  word: 電車[でんしゃ]
+  meaning: train
+  sentence: あ、{電車[でんしゃ]}行[い]っちゃった。
+  translation: Oh no, the train just left.
+  voice: mature-female
+
+- id: hataraku
+  word: 働[はたら]く
+  type: godan
+  meaning: to work
+  sentence: どこで{働[はたら]いてる}んですか？
+  translation: Where do you work?
+  voice: male
+
+- id: nugu
+  word: 脱[ぬ]ぐ
+  type: godan
+  meaning: to take off (clothes, shoes)
+  sentence: ここで靴[くつ]を{脱[ぬ]いで}ください。
+  translation: Please take off your shoes here.
+  source: tatoeba:2105549
+  voice: mature-male
+
+- id: yousuruni
+  word: 要[よう]するに
+  meaning: in short, in other words
+  sentence: "{要[よう]するに}、行[い]きたくないってこと？"
+  translation: In other words, you don't want to go?
+  voice: female
+  sentence_accent: ヨオス＼ルニ イキタクナ＼イッテコト
+  sentence_note: "ってこと？ checks what someone means: \"so you're saying …?\""
+
+- id: kariru
+  word: 借[か]りる
+  type: ichidan
+  meaning: to borrow
+  sentence: ちょっと電話[でんわ]{借[か]りて}もいい？
+  translation: Can I borrow your phone for a second?
+  voice: male
+
+- id: shigatsu
+  word: 四月[しがつ]
+  meaning: April
+  sentence: "{四月[しがつ]}から新[あたら]しい仕事[しごと]なんだ。"
+  translation: I'm starting a new job in April.
+  voice: male
+
+- id: haku-wear
+  word: 履[は]く
+  type: godan
+  meaning: to wear, to put on (pants, shoes)
+  sentence: 靴[くつ]、{履[は]いた}ままでいいよ。
+  translation: You can keep your shoes on.
+  voice: female
+  sentence_accent: クツ ハイタママ＼デ イ＼イヨ
+
+- id: imeeji
+  word: イメージ
+  type: suru
+  meaning: image, impression
+  sentence: "{イメージ}と全然[ぜんぜん]違[ちが]った。"
+  translation: It was totally different from what I had imagined.
+  voice: mature-female
+
+- id: erabu
+  word: 選[えら]ぶ
+  type: godan
+  meaning: to choose
+  sentence: 好[す]きな物[もの]を{選[えら]んで}いいよ。
+  translation: You can choose whatever you like.
+  voice: mature-male
+
+- id: jitsuha
+  word: 実[じつ]は
+  meaning: actually, to tell the truth
+  sentence: "{実[じつ]は}、まだ誰[だれ]にも話[はな]してないんだよね。"
+  translation: Actually, I haven't told anyone yet.
+  voice: mature-female
+
+- id: karada
+  word: 体[からだ]
+  meaning: body; health
+  sentence: 食[た]べ過[す]ぎは{体[からだ]}に悪[わる]いよ。
+  translation: Eating too much is bad for you.
+  source: tatoeba:10690137
+  voice: mature-male
+
+- id: genki
+  word: 元気[げんき]
+  type: na
+  meaning: healthy, well; lively
+  sentence: ええ、みんな{元気[げんき]}ですよ。
+  translation: Yes, everyone's doing well.
+  voice: mature-male
+
+- id: komaru
+  word: 困[こま]る
+  type: godan
+  meaning: to be in trouble, to have a problem
+  sentence: "{困[こま]った}ことがあったら言[い]ってね。"
+  translation: Let me know if you have any trouble.
+  voice: mature-female
+
+- id: yama
+  word: 山[やま]
+  meaning: mountain
+  sentence: "{山[やま]}が見[み]える部屋[へや]がいいな。"
+  translation: I'd like a room with a view of the mountains.
+  voice: male
+
+- id: okagesamade
+  word: おかげさまで
+  meaning: thanks to you, thankfully; (on its own) fine, thank you
+  sentence: "{おかげさまで}、元気[げんき]です。"
+  translation: I'm doing well, thank you.
+  voice: mature-female
+  accent: 0
+  sentence_accent: オカゲサマデ ゲ＼ンキデス
+  note: A polite answer when someone asks how you or your family are.
+
+- id: baka
+  word: バカ
+  type: na
+  meaning: idiot; stupid, silly
+  sentence: "{バカ}にしないでよ！"
+  translation: Don't make fun of me!
+  voice: mature-female
+  note: Also written 馬鹿.
+  sentence_note: バカにする means "to make fun of".
+
+- id: kagi
+  word: 鍵[かぎ]
+  meaning: key, lock
+  sentence: "{鍵[かぎ]}、ちゃんとかけた？"
+  translation: Did you lock the door properly?
+  voice: female
+  sentence_note: 鍵をかける means "to lock".
+
+- id: hanbun
+  word: 半分[はんぶん]
+  meaning: half
+  sentence: "{半分[はんぶん]}食[た]べる？"
+  translation: Do you want half?
+  voice: male
+
+- id: abunai
+  word: 危[あぶ]ない
+  meaning: dangerous; watch out!
+  sentence: "{危[あぶ]ない}！車[くるま]が来[き]てるよ。"
+  translation: Watch out! There's a car coming.
+  voice: male
+
+- id: motomoto
+  word: もともと
+  meaning: originally, from the start
+  sentence: "{もともと}あまり好[す]きじゃなかったし。"
+  translation: I never really liked it in the first place.
+  voice: male
+
+- id: yoko
+  word: 横[よこ]
+  meaning: side, beside; sideways
+  sentence: ちょっと{横[よこ]}になったら？
+  translation: Why don't you lie down for a bit?
+  voice: female
+  sentence_note: "横になる means \"to lie down\". 〜たら？ is a casual suggestion: \"why don't you …?\""
+
+- id: ojisan
+  word: おじさん
+  meaning: uncle; middle-aged man
+  sentence: あの{おじさん}、誰[だれ]？
+  translation: Who's that man?
+  voice: male
+  note: Calling a man おじさん to his face can offend him, because it suggests that he is old. The same goes for おばさん and women.
+
+- id: kekkon
+  word: 結婚[けっこん]
+  type: suru
+  meaning: marriage; to get married
+  sentence: 二人[ふたり]はいつ{結婚[けっこん]}したの？
+  translation: When did you two get married?
+  voice: female

@@ -1,0 +1,390 @@
+- id: narubeku
+  word: なるべく
+  meaning: as … as possible, if at all possible
+  sentence: "{なるべく}早[はや]く来[き]てね。"
+  translation: Come as soon as you can.
+  source: tatoeba:10900250
+  voice: mature-male
+
+- id: dekirudake
+  word: できるだけ
+  meaning: as … as possible, as much as one can (stronger than なるべく)
+  sentence: "{できるだけ}のことはするよ。"
+  translation: I'll do whatever I can.
+  voice: male
+
+- id: benri
+  word: 便利[べんり]
+  type: na
+  meaning: convenient, handy
+  sentence: これ、すごく{便利[べんり]}だよ。
+  translation: This is really handy.
+  source: tatoeba:10832965
+  voice: female
+
+- id: shiyakusho
+  word: 市役所[しやくしょ]
+  meaning: city hall
+  sentence: 明日[あした]、{市役所[しやくしょ]}行[い]ってくるね。
+  translation: I'm going to city hall tomorrow.
+  voice: male
+
+- id: yaruki
+  word: やる気[き]
+  meaning: motivation
+  sentence: 今日[きょう]は{やる気[き]}が出[で]ない。
+  translation: I can't get motivated today.
+  source: tatoeba:1483503
+  voice: mature-female
+
+- id: ringo
+  word: リンゴ
+  meaning: apple
+  sentence: この{リンゴ}、甘[あま]いね。
+  translation: This apple is sweet.
+  voice: female
+
+- id: shi
+  word: 市[し]
+  meaning: city (as an administration)
+  sentence: これ、{市[し]}のイベントなんだよ。
+  translation: This is an event run by the city.
+  voice: female
+
+- id: kachi
+  word: 価値[かち]
+  meaning: value, worth
+  sentence: 見[み]る{価値[かち]}はあるよ。
+  translation: It's worth seeing.
+  voice: mature-female
+
+- id: kusai
+  word: 臭[くさ]い
+  meaning: smelly, stinking
+  sentence: ここ、なんか{臭[くさ]くない}？
+  translation: Doesn't it kind of stink in here?
+  source: tatoeba:188110
+  voice: male
+  sentence_accent: ココ ナ＼ンカ クサ＼クナイ
+
+- id: koukan
+  word: 交換[こうかん]
+  type: suru
+  meaning: exchange, swapping
+  sentence: これとそれ、{交換[こうかん]}しない？
+  translation: Want to swap this for that?
+  voice: mature-female
+
+- id: jiko-accident
+  word: 事故[じこ]
+  meaning: accident
+  sentence: "{事故[じこ]}でバスが遅[おく]れてます。"
+  translation: The bus is late because of an accident.
+  voice: mature-male
+
+- id: naoru-heal
+  word: 治[なお]る
+  type: godan
+  meaning: to get better, to heal
+  sentence: 風邪[かぜ]、もう{治[なお]った}？
+  translation: Is your cold better?
+  voice: mature-female
+
+- id: juku
+  word: 塾[じゅく]
+  meaning: cram school
+  sentence: もう{塾[じゅく]}に行[い]く時間[じかん]だよ。
+  translation: It's time for cram school.
+  voice: mature-female
+
+- id: soba
+  word: そば
+  meaning: beside, by one's side; near
+  sentence: ずっと{そば}にいてね。
+  translation: Stay by my side, okay?
+  voice: male
+  sentence_accent: ズット ソ＼バニ イテネ
+
+- id: tamaru
+  word: たまる
+  type: godan
+  meaning: to pile up, to build up
+  sentence: メール、すごい{たまってる}。
+  translation: My emails have really piled up.
+  voice: female
+  sentence_accent: メエル スゴ＼イ タマッテル
+
+- id: tanjun
+  word: 単純[たんじゅん]
+  type: na
+  meaning: simple (not complex); simple-minded
+  sentence: "{単純[たんじゅん]}な間違[まちが]いだよ。"
+  translation: It's just a simple mistake.
+  voice: mature-male
+
+- id: tobasu
+  word: 飛[と]ばす
+  type: godan
+  meaning: to skip; to make fly
+  sentence: わからない問題[もんだい]は{飛[と]ばして}いいよ。
+  translation: You can skip the questions you don't understand.
+  voice: mature-female
+
+- id: mukaeru
+  word: 迎[むか]える
+  type: ichidan
+  meaning: to meet (someone arriving), to pick up; to welcome
+  sentence: 駅[えき]まで{迎[むか]え}に行[い]くよ。
+  translation: I'll come pick you up at the station.
+  voice: male
+
+- id: rajio
+  word: ラジオ
+  meaning: radio
+  sentence: 車[くるま]では、いつも{ラジオ}聞[き]いてるよ。
+  translation: I always listen to the radio in the car.
+  voice: female
+
+- id: atatameru
+  word: 温[あたた]める
+  type: ichidan
+  meaning: to heat up, to warm up
+  sentence: こちら、{温[あたた]めます}か？
+  translation: Shall I heat this up for you?
+  source: tatoeba:2806584
+  voice: mature-male
+
+- id: yakeru
+  word: 焼[や]ける
+  type: ichidan
+  meaning: to be baked, to be grilled; to burn; to get tanned
+  sentence: パンが{焼[や]けた}よ！
+  translation: The bread's ready!
+  voice: mature-female
+
+- id: oopun
+  word: オープン
+  type: suru
+  meaning: opening (of a shop); open
+  sentence: 新[あたら]しい店[みせ]が{オープン}したよ。
+  translation: A new shop has opened.
+  voice: male
+
+- id: kotae
+  word: 答[こた]え
+  meaning: answer
+  sentence: この{答[こた]え}、合[あ]ってる？
+  translation: Is this answer right?
+  voice: female
+
+- id: sarani
+  word: さらに
+  meaning: even more, further
+  sentence: "{さらに}安[やす]くなってる！"
+  translation: It's gotten even cheaper!
+  voice: male
+
+- id: otearai
+  word: お手洗[てあら]い
+  meaning: restroom (politer than トイレ)
+  sentence: "{お手洗[てあら]い}はどちらですか？"
+  translation: Where is the restroom?
+  voice: female
+
+- id: sentaku
+  word: 選択[せんたく]
+  type: suru
+  meaning: choice, selection
+  sentence: 難[むずか]しい{選択[せんたく]}だね。
+  translation: It's a tough choice.
+  source: tatoeba:11698077
+  voice: mature-male
+
+- id: tadashii
+  word: 正[ただ]しい
+  meaning: right, correct
+  sentence: どれが{正[ただ]しい}の？
+  translation: Which one is right?
+  voice: mature-female
+
+- id: handan
+  word: 判断[はんだん]
+  type: suru
+  meaning: judgment, decision
+  sentence: いい{判断[はんだん]}だったと思[おも]うよ。
+  translation: I think it was a good call.
+  voice: mature-male
+
+- id: reizouko
+  word: 冷蔵庫[れいぞうこ]
+  meaning: refrigerator
+  sentence: "{冷蔵庫[れいぞうこ]}に入[い]れておいて。"
+  translation: Put it in the fridge.
+  voice: female
+  sentence_accent: レエゾ＼オコニ イレテオイテ
+
+- id: kayui
+  word: 痒[かゆ]い
+  meaning: itchy
+  sentence: 目[め]が{痒[かゆ]い}。
+  translation: My eyes are itchy.
+  voice: male
+
+- id: kankou
+  word: 観光[かんこう]
+  type: suru
+  meaning: sightseeing, tourism
+  sentence: "{観光[かんこう]}で来[き]ました。"
+  translation: I'm here for sightseeing.
+  source: tatoeba:9046236
+  voice: mature-female
+
+- id: kichinto
+  word: きちんと
+  meaning: neatly, properly (a bit more formal than ちゃんと)
+  sentence: 部屋[へや]は{きちんと}片付[かたづ]けてね。
+  translation: Tidy your room properly.
+  voice: mature-male
+
+- id: sewa
+  word: 世話[せわ]
+  type: suru
+  meaning: looking after, taking care of (a person, an animal)
+  sentence: 子供[こども]の{世話[せわ]}で忙[いそが]しくて。
+  translation: I'm busy looking after the kids.
+  voice: mature-female
+
+- id: soosu
+  word: ソース
+  meaning: sauce
+  sentence: "{ソース}はかける？"
+  translation: Do you want sauce on it?
+  voice: male
+
+- id: ninjin
+  word: 人参[にんじん]
+  meaning: carrot
+  sentence: "{人参[にんじん]}、もう切[き]った？"
+  translation: Have you cut the carrots yet?
+  voice: mature-male
+
+- id: nou
+  word: 脳[のう]
+  meaning: brain
+  sentence: これは{脳[のう]}にいいらしいよ。
+  translation: Apparently this is good for your brain.
+  voice: male
+
+- id: bunshou
+  word: 文章[ぶんしょう]
+  meaning: writing, text, sentences
+  sentence: この{文章[ぶんしょう]}、誰[だれ]が書[か]いたの？
+  translation: Who wrote this text?
+  voice: female
+
+- id: tenkiyohou
+  word: 天気予報[てんきよほう]
+  meaning: weather forecast
+  sentence: "{天気[てんき]予報[よほう]}だと、午後[ごご]から雨[あめ]だよ。"
+  translation: The forecast says rain starting in the afternoon.
+  voice: mature-female
+  sentence_note: だと after a source means "according to".
+
+- id: migaku
+  word: 磨[みが]く
+  type: godan
+  meaning: to brush (teeth), to polish
+  sentence: 歯[は]は{磨[みが]いた}？
+  translation: Did you brush your teeth?
+  voice: mature-male
+
+- id: ranchi
+  word: ランチ
+  meaning: lunch (often at a restaurant)
+  sentence: "{ランチ}、一緒[いっしょ]にどう？"
+  translation: How about lunch together?
+  voice: female
+
+- id: okosu
+  word: 起[お]こす
+  type: godan
+  meaning: to wake (someone) up; to cause
+  sentence: 六時[ろくじ]に{起[お]こして}。
+  translation: Wake me up at six.
+  voice: male
+
+- id: girigiri
+  word: ぎりぎり
+  meaning: just barely, at the last moment
+  sentence: "{ぎりぎり}間[ま]に合[あ]った！"
+  translation: I just barely made it!
+  source: tatoeba:11013762
+  voice: mature-female
+  accent: 0
+
+- id: gutaiteki
+  word: 具体的[ぐたいてき]
+  type: na
+  meaning: concrete, specific
+  sentence: もっと{具体的[ぐたいてき]}に言[い]って。
+  translation: Be more specific.
+  voice: male
+
+- id: sutaato
+  word: スタート
+  type: suru
+  meaning: start
+  sentence: "{スタート}は何時[なんじ]だっけ？"
+  translation: What time does it start again?
+  voice: mature-female
+
+- id: senbei
+  word: せんべい
+  meaning: rice cracker
+  sentence: "{せんべい}食[た]べる？"
+  translation: Want a rice cracker?
+  voice: mature-male
+
+- id: daikon
+  word: 大根[だいこん]
+  meaning: daikon, white radish
+  sentence: "{大根[だいこん]}、安[やす]かったから買[か]ってきた。"
+  translation: Daikon was cheap, so I bought some.
+  voice: mature-female
+  accent: 0
+  sentence_accent: ダイコン ヤス＼カッタカラ カッテキ＼タ
+
+- id: suuji
+  word: 数字[すうじ]
+  meaning: number, figure, digit
+  sentence: "{数字[すうじ]}を一[ひと]つ選[えら]んで。"
+  translation: Pick a number.
+  source: tatoeba:3496864
+  voice: male
+
+- id: sentaku-laundry
+  word: 洗濯[せんたく]
+  type: suru
+  meaning: laundry, washing clothes
+  sentence: 雨[あめ]だから{洗濯[せんたく]}できないね。
+  translation: It's raining, so we can't do the laundry.
+  voice: female
+  sentence_accent: ア＼メダカラ センタクデキ＼ナイネ
+
+- id: dansu
+  word: ダンス
+  type: suru
+  meaning: dance, dancing
+  sentence: "{ダンス}、どこで覚[おぼ]えたの？"
+  translation: Where did you learn to dance?
+  voice: mature-male
+
+- id: majime
+  word: 真面目[まじめ]
+  type: na
+  meaning: serious, earnest, hard-working
+  sentence: もっと{真面目[まじめ]}にやってよ。
+  translation: Take this more seriously.
+  source: tatoeba:10703299
+  voice: female
+  sentence_accent: モ＼ット マジメニヤッテヨ

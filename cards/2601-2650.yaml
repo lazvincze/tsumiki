@@ -1,0 +1,389 @@
+- id: horu
+  word: 掘[ほ]る
+  type: godan
+  meaning: to dig
+  sentence: 犬[いぬ]が庭[にわ]に穴[あな]を{掘[ほ]っちゃった}。
+  translation: The dog dug a hole in the garden.
+  source: tatoeba:101988
+  voice: female
+
+- id: hanami
+  word: 花見[はなみ]
+  type: suru
+  meaning: cherry blossom viewing
+  sentence: 今年[ことし]の{花見[はなみ]}、いつにする？
+  translation: When should we go see the cherry blossoms this year?
+  voice: mature-female
+
+- id: muku-peel
+  word: 剥[む]く
+  type: godan
+  meaning: to peel
+  sentence: リンゴ、{剥[む]いて}くれる？
+  translation: Can you peel an apple for me?
+  source: tatoeba:10557749
+  voice: mature-female
+
+- id: awa
+  word: 泡[あわ]
+  meaning: foam, bubbles
+  sentence: このビール、{泡[あわ]}多[おお]すぎない？
+  translation: Isn't there too much foam on this beer?
+  voice: male
+  sentence_accent: コノビ＼イル アワ オオスギ＼ナイ
+
+- id: ryuugaku
+  word: 留学[りゅうがく]
+  type: suru
+  meaning: studying abroad
+  sentence: ええ、一年[いちねん]{留学[りゅうがく]}してました。
+  translation: Yes, I studied abroad for a year.
+  voice: male
+
+- id: roujin
+  word: 老人[ろうじん]
+  meaning: old person (can sound blunt)
+  sentence: "{老人[ろうじん]}ホームで働[はたら]いてます。"
+  translation: I work at a nursing home.
+  voice: mature-male
+  note: About a person, お年寄り is more polite.
+  sentence_note: 老人ホーム is the usual word for a nursing home.
+
+- id: seeru
+  word: セール
+  meaning: sale
+  sentence: 今[いま]、{セール}やってるよ。
+  translation: They're having a sale right now.
+  voice: mature-male
+
+- id: aidea
+  word: アイデア
+  meaning: idea
+  sentence: いい{アイデア}だね！
+  translation: That's a great idea!
+  source: tatoeba:9930578
+  voice: female
+
+- id: nikoniko
+  word: ニコニコ
+  type: suru
+  meaning: smiling
+  sentence: いつも{ニコニコ}してるよね。
+  translation: You're always smiling.
+  voice: mature-female
+  accent: 1
+
+- id: kigaeru
+  word: 着替[きが]える
+  type: ichidan
+  meaning: to change (clothes)
+  sentence: "{着替[きが]える}から待[ま]ってて。"
+  translation: Wait while I get changed.
+  voice: mature-female
+
+- id: netchuushou
+  word: 熱中症[ねっちゅうしょう]
+  meaning: heatstroke
+  sentence: 水[みず]飲[の]まないと{熱中症[ねっちゅうしょう]}になるよ。
+  translation: You'll get heatstroke if you don't drink water.
+  voice: mature-female
+
+- id: genkin
+  word: 現金[げんきん]
+  meaning: cash
+  sentence: "{現金[げんきん]}でも大丈夫[だいじょうぶ]ですか？"
+  translation: Can I pay in cash?
+  source: tatoeba:11890833
+  voice: male
+
+- id: korobu
+  word: 転[ころ]ぶ
+  type: godan
+  meaning: to fall down, to fall over
+  sentence: 階段[かいだん]で{転[ころ]んじゃった}。
+  translation: I fell on the stairs.
+  voice: female
+  sentence_accent: カイダンデ コロンジャッタ
+
+- id: chairo
+  word: 茶色[ちゃいろ]
+  meaning: brown
+  sentence: "{茶色[ちゃいろ]}の靴[くつ]を探[さが]してるんです。"
+  translation: I'm looking for brown shoes.
+  voice: male
+
+- id: sappari
+  word: さっぱり
+  type: suru
+  meaning: light, refreshing; (with わからない) not at all
+  sentence: "{さっぱり}した物[もの]が食[た]べたい。"
+  translation: I feel like eating something light.
+  voice: mature-male
+  sentence_accent: サッパ＼リシタモノガ タベタ＼イ
+
+- id: zatsu
+  word: 雑[ざつ]
+  type: na
+  meaning: sloppy, careless
+  sentence: 仕事[しごと]が{雑[ざつ]}だよ。
+  translation: Your work is sloppy.
+  source: tatoeba:2692381
+  voice: mature-female
+
+- id: houkago
+  word: 放課後[ほうかご]
+  meaning: after school
+  sentence: "{放課後[ほうかご]}、カラオケ行[い]かない？"
+  translation: Want to go to karaoke after school?
+  voice: male
+
+- id: jiman
+  word: 自慢[じまん]
+  type: suru
+  meaning: boasting, being proud of
+  sentence: また{自慢[じまん]}してる。
+  translation: They're bragging again.
+  voice: mature-male
+
+- id: fukushuu
+  word: 復習[ふくしゅう]
+  type: suru
+  meaning: going over what one learned, review
+  sentence: 昨日[きのう]の{復習[ふくしゅう]}、ちゃんとやった？
+  translation: Did you go over yesterday's lesson?
+  voice: mature-female
+
+- id: sensu
+  word: センス
+  meaning: (good) taste, sense (for something)
+  sentence: 服[ふく]の{センス}がいいね。
+  translation: You have good taste in clothes.
+  voice: female
+
+- id: sokkuri
+  word: そっくり
+  type: na
+  meaning: looking just like, identical
+  sentence: お父[とう]さんに{そっくり}だね。
+  translation: You look just like your father.
+  source: tatoeba:1157303
+  voice: mature-male
+  sentence_accent: オト＼オサンニ ソック＼リダネ
+
+- id: ito
+  word: 糸[いと]
+  meaning: thread
+  sentence: 服[ふく]から{糸[いと]}が出[で]てるよ。
+  translation: There's a thread hanging from your clothes.
+  voice: mature-female
+
+- id: hari
+  word: 針[はり]
+  meaning: needle; hand of a clock
+  sentence: "{針[はり]}と糸[いと]、ある？"
+  translation: Do you have a needle and thread?
+  voice: male
+
+- id: taiyou
+  word: 太陽[たいよう]
+  meaning: the sun
+  sentence: やっと{太陽[たいよう]}が出[で]てきたね。
+  translation: The sun's finally come out.
+  voice: female
+
+- id: taisaku
+  word: 対策[たいさく]
+  meaning: measures, steps (against a problem)
+  sentence: 地震[じしん]の{対策[たいさく]}、何[なに]かしてる？
+  translation: Are you doing anything to prepare for earthquakes?
+  voice: mature-female
+  sentence_accent: ジシンノタイサク ナ＼ニカ シテル
+
+- id: tansan
+  word: 炭酸[たんさん]
+  meaning: carbonation; carbonated drink
+  sentence: これ、{炭酸[たんさん]}入[はい]ってる？
+  translation: Is this carbonated?
+  voice: male
+
+- id: tenin
+  word: 店員[てんいん]
+  meaning: store clerk, salesperson
+  sentence: "{店員[てんいん]}さん、すごく親切[しんせつ]だったよ。"
+  translation: The store clerk was really helpful.
+  voice: male
+
+- id: hamigaki
+  word: 歯磨[はみが]き
+  type: suru
+  meaning: brushing one's teeth
+  sentence: "{歯磨[はみが]き}した？じゃあ、寝[ね]よう。"
+  translation: Did you brush your teeth? OK, bedtime.
+  voice: mature-female
+
+- id: depaato
+  word: デパート
+  meaning: department store
+  sentence: これ、{デパート}で買[か]ったの。
+  translation: I bought this at a department store.
+  source: tatoeba:159726
+  voice: female
+
+- id: hannichi
+  word: 半日[はんにち]
+  meaning: half a day
+  sentence: "{半日[はんにち]}で終[お]わったよ。"
+  translation: It only took half a day.
+  voice: mature-male
+
+- id: gara
+  word: 柄[がら]
+  meaning: pattern, design (on cloth)
+  sentence: こういう{柄[がら]}、好[す]きだなあ。
+  translation: I love patterns like this.
+  voice: mature-male
+  note: "Often in compounds: 花柄 (はながら) is a floral pattern."
+
+- id: naifu
+  word: ナイフ
+  meaning: knife (for eating, a pocket knife)
+  sentence: "{ナイフ}とフォークをください。"
+  translation: A knife and fork, please.
+  voice: female
+
+- id: wakamono
+  word: 若者[わかもの]
+  meaning: young people
+  sentence: これ、{若者[わかもの]}に人気[にんき]なんだって。
+  translation: Apparently this is popular with young people.
+  voice: mature-male
+
+- id: nasakenai
+  word: 情[なさ]けない
+  meaning: pathetic, shameful
+  sentence: こんなことで泣[な]いて、{情[なさ]けない}。
+  translation: Crying over something like this... I'm pathetic.
+  voice: male
+
+- id: housou
+  word: 放送[ほうそう]
+  type: suru
+  meaning: broadcast, airing
+  sentence: あの番組[ばんぐみ]、いつ{放送[ほうそう]}するの？
+  translation: When does that show air?
+  voice: mature-female
+
+- id: jimi
+  word: 地味[じみ]
+  type: na
+  meaning: plain, low-key
+  sentence: この服[ふく]、{地味[じみ]}すぎるかな？
+  translation: Are these clothes too plain?
+  voice: male
+  accent: 2
+
+- id: tsukamaru
+  word: 捕[つか]まる
+  type: godan
+  meaning: to be caught
+  sentence: 渋滞[じゅうたい]に{捕[つか]まっちゃった}。
+  translation: I got caught in a traffic jam.
+  source: tatoeba:11266660
+  voice: mature-male
+  sentence_accent: ジュウタイニ ツカマッチャッタ
+
+- id: shoubu
+  word: 勝負[しょうぶ]
+  type: suru
+  meaning: match, contest (to see who wins)
+  sentence: じゃあ、{勝負[しょうぶ]}しよう！
+  translation: All right, let's see who wins!
+  voice: female
+
+- id: pasupooto
+  word: パスポート
+  meaning: passport
+  sentence: "{パスポート}、まだ使[つか]えるかな。"
+  translation: I wonder if my passport is still valid.
+  voice: male
+  sentence_accent: パスポ＼オト マ＼ダ ツカエル＼カナ
+
+- id: honya
+  word: 本屋[ほんや]
+  meaning: bookstore
+  sentence: 駅[えき]の{本屋[ほんや]}、まだやってるかな？
+  translation: I wonder if the bookstore at the station is still open.
+  voice: male
+
+- id: ame-candy
+  word: 飴[あめ]
+  meaning: (hard) candy
+  sentence: "{飴[あめ]}、なめる？"
+  translation: Want a piece of candy?
+  voice: female
+
+- id: chuugokugo
+  word: 中国語[ちゅうごくご]
+  meaning: Chinese (language)
+  sentence: "{中国語[ちゅうごくご]}も話[はな]せるの？"
+  translation: You speak Chinese too?
+  voice: female
+
+- id: shinsen
+  word: 新鮮[しんせん]
+  type: na
+  meaning: fresh
+  sentence: この魚[さかな]、すごく{新鮮[しんせん]}だね。
+  translation: This fish is really fresh.
+  voice: male
+
+- id: hougen
+  word: 方言[ほうげん]
+  meaning: dialect
+  sentence: おばあちゃんの{方言[ほうげん]}、わからない。
+  translation: I don't understand Grandma's dialect.
+  voice: male
+
+- id: oozei
+  word: 大勢[おおぜい]
+  meaning: a large number of people
+  sentence: "{大勢[おおぜい]}の方[ほう]が楽[たの]しいよ。"
+  translation: The more the merrier.
+  source: tatoeba:9343990
+  voice: mature-female
+
+- id: kakari
+  word: 係[かかり]
+  meaning: the person on duty, being in charge of (a task)
+  sentence: "{係[かかり]}の人[ひと]に聞[き]いてください。"
+  translation: Please ask the person on duty.
+  voice: mature-male
+
+- id: hodou
+  word: 歩道[ほどう]
+  meaning: sidewalk, pavement
+  sentence: 危[あぶ]ないから{歩道[ほどう]}を歩[ある]いて。
+  translation: It's dangerous, walk on the sidewalk.
+  voice: mature-male
+
+- id: kawakasu
+  word: 乾[かわ]かす
+  type: godan
+  meaning: to dry (something)
+  sentence: 髪[かみ]の毛[け]、ちゃんと{乾[かわ]かして}ね。
+  translation: Dry your hair properly.
+  voice: mature-female
+
+- id: doraiyaa
+  word: ドライヤー
+  meaning: hairdryer
+  sentence: "{ドライヤー}の音[おと]で何[なに]も聞[き]こえない。"
+  translation: I can't hear a thing over the hairdryer.
+  voice: mature-female
+
+- id: koibito
+  word: 恋人[こいびと]
+  meaning: boyfriend or girlfriend, lover
+  sentence: "{恋人[こいびと]}ができたんだって？"
+  translation: I hear you're seeing someone?
+  voice: mature-male

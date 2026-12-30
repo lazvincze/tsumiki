@@ -1,0 +1,388 @@
+- id: utsuru-move
+  word: 移[うつ]る
+  type: godan
+  meaning: to move (to another place); to spread (a cold)
+  sentence: 隣[となり]の部屋[へや]に{移[うつ]りましょう}。
+  translation: Let's move to the next room.
+  voice: male
+
+- id: kafe
+  word: カフェ
+  meaning: café
+  sentence: 近[ちか]くの{カフェ}で話[はな]さない？
+  translation: Want to talk at a café nearby?
+  voice: mature-female
+
+- id: kiiro
+  word: 黄色[きいろ]
+  meaning: yellow
+  sentence: "{黄色[きいろ]}のやつ、可愛[かわい]くない？"
+  translation: Isn't the yellow one cute?
+  voice: male
+  sentence_accent: キイロノヤ＼ツ カワイ＼クナイ
+  note: The adjective is 黄色い.
+
+- id: kikan
+  word: 期間[きかん]
+  meaning: period (of time)
+  sentence: "{期間[きかん]}はどのくらいですか？"
+  translation: How long will it be for?
+  source: tatoeba:183398
+  voice: mature-female
+
+- id: heijitsu
+  word: 平日[へいじつ]
+  meaning: weekday
+  sentence: "{平日[へいじつ]}は人[ひと]が少[すく]ないよ。"
+  translation: There aren't many people on weekdays.
+  source: tatoeba:11283960
+  voice: mature-female
+
+- id: sabishii
+  word: 寂[さび]しい
+  meaning: lonely
+  sentence: 一人[ひとり]で{寂[さび]しくない}？
+  translation: Don't you get lonely on your own?
+  voice: mature-male
+  sentence_accent: ヒト＼リデ サビシ＼クナイ
+
+- id: hitorigurashi
+  word: 一人暮[ひとりぐ]らし
+  type: suru
+  meaning: living alone
+  sentence: "{一人[ひとり]暮[ぐ]らし}、もう慣[な]れた？"
+  translation: Have you gotten used to living alone?
+  voice: mature-male
+
+- id: ninki
+  word: 人気[にんき]
+  meaning: popularity, popular
+  sentence: この店[みせ]、すごい{人気[にんき]}だね。
+  translation: This place is really popular, isn't it?
+  voice: female
+
+- id: shouhin
+  word: 商品[しょうひん]
+  meaning: product, item for sale
+  sentence: こちら、人気[にんき]の{商品[しょうひん]}なんです。
+  translation: This is one of our popular items.
+  voice: male
+
+- id: meshi
+  word: 飯[めし]
+  meaning: meal, food (rough)
+  sentence: もう{飯[めし]}食[く]った？
+  translation: Have you eaten yet?
+  voice: mature-male
+
+- id: raibu
+  word: ライブ
+  meaning: live concert, gig
+  sentence: 来週[らいしゅう]、{ライブ}行[い]くんだ。
+  translation: I'm going to a concert next week.
+  voice: female
+
+- id: kaminoke
+  word: 髪[かみ]の毛[け]
+  meaning: hair, a hair (on the head)
+  sentence: ご飯[はん]に{髪[かみ]の毛[け]}入[はい]ってた。
+  translation: There was a hair in my food.
+  voice: female
+
+- id: kuraberu
+  word: 比[くら]べる
+  type: ichidan
+  meaning: to compare
+  sentence: 他[ほか]の人[ひと]と{比[くら]べないで}。
+  translation: Don't compare me with other people.
+  source: tatoeba:10302007
+  voice: male
+
+- id: sentakuki
+  word: 洗濯機[せんたくき]
+  meaning: washing machine
+  sentence: "{洗濯機[せんたくき]}、まだ回[まわ]ってるよ。"
+  translation: The washing machine is still running.
+  voice: female
+
+- id: jinsei
+  word: 人生[じんせい]
+  meaning: life (one's course through it)
+  sentence: "{人生[じんせい]}、いろいろあるよね。"
+  translation: Life has its ups and downs, doesn't it?
+  voice: mature-male
+
+- id: tsuru
+  word: 釣[つ]る
+  type: godan
+  meaning: to fish, to catch (a fish)
+  sentence: この魚[さかな]、誰[だれ]が{釣[つ]った}の？
+  translation: Who caught this fish?
+  voice: male
+
+- id: sasu
+  word: 刺[さ]す
+  type: godan
+  meaning: to stab, to prick, to sting, to bite (insect)
+  sentence: 何[なに]かに{刺[さ]された}みたい。
+  translation: I think something stung me.
+  voice: mature-female
+
+- id: touji
+  word: 当時[とうじ]
+  meaning: at that time, back then
+  sentence: "{当時[とうじ]}はまだ学生[がくせい]でした。"
+  translation: I was still a student at the time.
+  source: tatoeba:2228514
+  voice: mature-female
+
+- id: tokui
+  word: 得意[とくい]
+  type: na
+  meaning: good at, one's strong point
+  sentence: 計算[けいさん]は{得意[とくい]}だよ。
+  translation: I'm good with numbers.
+  source: tatoeba:107957
+  voice: mature-male
+
+- id: otoshiyori
+  word: お年寄[としよ]り
+  meaning: elderly person
+  sentence: この辺[へん]は{お年寄[としよ]り}が多[おお]いね。
+  translation: There are a lot of elderly people around here.
+  voice: male
+  accent: 0
+
+- id: hakaru
+  word: 測[はか]る
+  type: godan
+  meaning: to measure
+  sentence: 箱[はこ]のサイズは{測[はか]った}？
+  translation: Did you measure the box?
+  voice: mature-male
+
+- id: yawarakai
+  word: 柔[やわ]らかい
+  meaning: soft, tender
+  sentence: この肉[にく]、すごく{柔[やわ]らかい}！
+  translation: This meat is so tender!
+  source: tatoeba:7977647
+  voice: mature-female
+
+- id: achikochi
+  word: あちこち
+  meaning: here and there, all over the place
+  sentence: "{あちこち}探[さが]したけど、なかった。"
+  translation: I looked all over, but it wasn't there.
+  voice: male
+
+- id: ana
+  word: 穴[あな]
+  meaning: hole
+  sentence: 靴[くつ]に{穴[あな]}が開[あ]いてるよ。
+  translation: There's a hole in your shoe.
+  voice: female
+  sentence_accent: クツ＼ニ アナ＼ガ アイテル＼ヨ
+
+- id: kyoku
+  word: 曲[きょく]
+  meaning: song, piece of music
+  sentence: この{曲[きょく]}、何[なん]て言[い]うの？
+  translation: What's this song called?
+  voice: male
+
+- id: kurai
+  word: 暗[くら]い
+  meaning: dark; gloomy
+  sentence: 外[そと]はもう{暗[くら]い}よ。
+  translation: It's already dark out.
+  voice: mature-female
+
+- id: takushii
+  word: タクシー
+  meaning: taxi
+  sentence: "{タクシー}、呼[よ]ぼうか？"
+  translation: Shall I call a taxi?
+  voice: female
+
+- id: okazu
+  word: おかず
+  meaning: dish that goes with rice
+  sentence: "{おかず}、もう一[ひと]つ作[つく]ろうか？"
+  translation: Shall I make one more dish?
+  voice: mature-female
+  sentence_accent: オカズ モオヒト＼ツ ツクロ＼オカ
+
+- id: denki
+  word: 電気[でんき]
+  meaning: electricity; the light
+  sentence: 出[で]る時[とき]、{電気[でんき]}消[け]してね。
+  translation: Turn off the light when you leave.
+  voice: mature-female
+
+- id: eakon
+  word: エアコン
+  meaning: air conditioner
+  sentence: "{エアコン}つけてもいい？"
+  translation: Can I turn on the air conditioner?
+  voice: female
+
+- id: mabushii
+  word: まぶしい
+  meaning: too bright, dazzling
+  sentence: 電気[でんき]つけないで。{まぶしい}！
+  translation: Don't turn the light on. It's too bright!
+  voice: mature-male
+
+- id: sumu-finished
+  word: 済[す]む
+  type: godan
+  meaning: to be finished, to be over; to get by
+  sentence: もう{済[す]んだ}ことだよ。
+  translation: That's over and done with.
+  voice: mature-male
+
+- id: tokubetsu
+  word: 特別[とくべつ]
+  type: na
+  meaning: special
+  sentence: 今日[きょう]だけ{特別[とくべつ]}だよ。
+  translation: Just for today, as a special treat.
+  voice: mature-female
+
+- id: koukousei
+  word: 高校生[こうこうせい]
+  meaning: high school student
+  sentence: "{高校生[こうこうせい]}の時[とき]、何[なん]の部活[ぶかつ]してた？"
+  translation: What club were you in in high school?
+  voice: female
+  accent: 3
+
+- id: chuugakusei
+  word: 中学生[ちゅうがくせい]
+  meaning: junior high school student
+  sentence: もう{中学生[ちゅうがくせい]}？大[おお]きくなったね。
+  translation: In junior high already? You've gotten so big.
+  voice: mature-male
+
+- id: ika
+  word: イカ
+  meaning: squid
+  sentence: "{イカ}は焼[や]いても美味[おい]しいよ。"
+  translation: Squid is good grilled, too.
+  voice: female
+
+- id: tsumaranai
+  word: つまらない
+  meaning: boring; trivial
+  sentence: 一人[ひとり]で行[い]っても{つまらない}よ。
+  translation: It's no fun going alone.
+  voice: male
+
+- id: masaka
+  word: まさか
+  meaning: no way, don't tell me (that …)
+  sentence: "{まさか}、忘[わす]れたの？"
+  translation: Don't tell me you forgot!
+  voice: mature-female
+
+- id: riyou
+  word: 利用[りよう]
+  type: suru
+  meaning: use, making use of (a service or facility)
+  sentence: ご{利用[りよう]}ありがとうございます。
+  translation: Thank you for using our service.
+  voice: mature-male
+
+- id: kurou
+  word: 苦労[くろう]
+  type: suru
+  meaning: hardship, having a hard time
+  sentence: いろいろ{苦労[くろう]}したんだね。
+  translation: You've been through a lot, haven't you?
+  source: tatoeba:10900103
+  voice: mature-male
+  accent: 1
+
+- id: guai
+  word: 具合[ぐあい]
+  meaning: condition (health, machines), how one is feeling
+  sentence: "{具合[ぐあい]}が悪[わる]いの？"
+  translation: Are you feeling sick?
+  voice: male
+  sentence_note: 具合が悪い means "to feel ill".
+
+- id: sasou
+  word: 誘[さそ]う
+  type: godan
+  meaning: to invite, to ask (someone) to join
+  sentence: "{誘[さそ]って}くれてありがとう。"
+  translation: Thanks for inviting me.
+  voice: mature-female
+
+- id: chuusha
+  word: 注射[ちゅうしゃ]
+  type: suru
+  meaning: injection, shot
+  sentence: "{注射[ちゅうしゃ]}、痛[いた]くなかった？"
+  translation: Didn't the shot hurt?
+  voice: female
+  sentence_accent: チュウシャ イタ＼クナカッタ
+
+- id: happa
+  word: 葉[は]っぱ
+  meaning: leaf
+  sentence: "{葉[は]っぱ}が赤[あか]くなってきたね。"
+  translation: The leaves are turning red.
+  voice: mature-male
+
+- id: sakkaa
+  word: サッカー
+  meaning: soccer
+  sentence: "{サッカー}って何人[なんにん]でやるの？"
+  translation: How many players does it take to play soccer?
+  voice: female
+  sentence_accent: サ＼ッカアッテ ナ＼ンニンデ ヤル＼ノ
+
+- id: shatsu
+  word: シャツ
+  meaning: shirt
+  sentence: あの白[しろ]い{シャツ}の人[ひと]が先生[せんせい]だよ。
+  translation: The person in the white shirt is the teacher.
+  voice: male
+  sentence_accent: アノ シロ＼イ シャ＼ツノ ヒトガ センセ＼エダヨ
+
+- id: shuushoku
+  word: 就職[しゅうしょく]
+  type: suru
+  meaning: getting a job (after school), employment
+  sentence: やっと{就職[しゅうしょく]}が決[き]まった！
+  translation: I finally got a job!
+  source: tatoeba:193066
+  voice: female
+
+- id: katsudou
+  word: 活動[かつどう]
+  type: suru
+  meaning: activity
+  sentence: 就職[しゅうしょく]{活動[かつどう]}はどう？
+  translation: How's the job hunt going?
+  source: tatoeba:11563522
+  voice: mature-male
+
+- id: shougatsu
+  word: 正月[しょうがつ]
+  meaning: New Year (the first days of January)
+  sentence: もうすぐお{正月[しょうがつ]}ですね。
+  translation: It'll be New Year's soon.
+  source: tatoeba:11119154
+  voice: mature-female
+
+- id: akemashiteomedetou
+  word: あけましておめでとう
+  meaning: Happy New Year
+  sentence: "{あけましておめでとう}！今年[ことし]もよろしくね。"
+  translation: Happy New Year! Here's to another good year together.
+  voice: female
+  accent: [3, 0]
+  note: Only said once the new year has begun. Before that, people say よいお年を (よいおとしを). The polite form is あけましておめでとうございます.

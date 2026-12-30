@@ -1,0 +1,391 @@
+- id: juugatsu
+  word: 十月[じゅうがつ]
+  meaning: October
+  sentence: "{十月[じゅうがつ]}にまた会[あ]おうね。"
+  translation: Let's meet again in October.
+  voice: mature-male
+
+- id: soreni
+  word: それに
+  meaning: besides, what's more
+  sentence: 今日[きょう]は寒[さむ]いし、{それに}仕事[しごと]もあるし。
+  translation: It's cold today, and besides, I have work.
+  voice: male
+
+- id: kininaru
+  word: 気[き]になる
+  type: godan
+  meaning: to be on one's mind, to be curious about
+  sentence: ずっと{気[き]になってた}んだよね。
+  translation: I've been wondering about it for a long time.
+  voice: mature-female
+
+- id: kinisuru
+  word: 気[き]にする
+  type: irregular
+  meaning: to mind, to worry about
+  sentence: 誰[だれ]も{気[き]にしてない}よ。
+  translation: Nobody minds.
+  voice: male
+
+- id: aitsu
+  word: あいつ
+  meaning: that guy, he, she (rough)
+  sentence: "{あいつ}、まだ来[こ]ないな。"
+  translation: That guy still isn't here.
+  voice: mature-male
+
+- id: tomaru-stop
+  word: 止[と]まる
+  type: godan
+  meaning: to stop, to come to a stop
+  sentence: 電車[でんしゃ]が{止[と]まってる}らしいよ。
+  translation: Apparently the trains aren't running.
+  voice: female
+  sentence_note: らしい at the end means "apparently, I heard".
+
+- id: mawari
+  word: 周[まわ]り
+  meaning: surroundings, the people around
+  sentence: "{周[まわ]り}の人[ひと]に聞[き]いてみて。"
+  translation: Ask the people around you.
+  source: tatoeba:10329999
+  voice: male
+
+- id: sora
+  word: 空[そら]
+  meaning: sky
+  sentence: 見[み]て、{空[そら]}がすごい色[いろ]！
+  translation: Look, the sky's an amazing color!
+  voice: male
+
+- id: juuichigatsu
+  word: 十一月[じゅういちがつ]
+  meaning: November
+  sentence: "{十一月[じゅういちがつ]}からここに住[す]んでます。"
+  translation: I've been living here since November.
+  voice: mature-female
+
+- id: watasu
+  word: 渡[わた]す
+  type: godan
+  meaning: to hand over, to give
+  sentence: これ、先生[せんせい]に{渡[わた]して}おいて。
+  translation: Give this to the teacher for me.
+  voice: female
+
+- id: shuukan
+  word: 週間[しゅうかん]
+  meaning: week (counting weeks)
+  sentence: 一[いっ]{週間[しゅうかん]}休[やす]みを取[と]りました。
+  translation: I took a week off.
+  voice: mature-male
+  sentence_accent: イッシュ＼ウカン ヤスミ＼オ トリマ＼シタ
+
+- id: kamera
+  word: カメラ
+  meaning: camera
+  sentence: "{カメラ}、持[も]ってきた？"
+  translation: Did you bring your camera?
+  voice: mature-female
+
+- id: suteru
+  word: 捨[す]てる
+  type: ichidan
+  meaning: to throw away
+  sentence: これは{捨[す]てないで}ください。
+  translation: Please don't throw this away.
+  source: tatoeba:12760080
+  voice: mature-male
+
+- id: joudan
+  word: 冗談[じょうだん]
+  meaning: joke
+  sentence: "{冗談[じょうだん]}だから怒[おこ]らないでよ。"
+  translation: It's just a joke, so don't get mad.
+  voice: mature-male
+
+- id: ten
+  word: 点[てん]
+  meaning: point, score
+  sentence: 英語[えいご]、何[なん]{点[てん]}だった？
+  translation: What did you get in English?
+  voice: female
+
+- id: juunigatsu
+  word: 十二月[じゅうにがつ]
+  meaning: December
+  sentence: "{十二月[じゅうにがつ]}はみんな忙[いそが]しいね。"
+  translation: Everyone is busy in December.
+  voice: mature-male
+
+- id: suu
+  word: 吸[す]う
+  type: godan
+  meaning: to breathe in; to smoke
+  sentence: 外[そと]で{吸[す]って}ください。
+  translation: Please smoke outside.
+  voice: male
+
+- id: itasu
+  word: いたす
+  type: godan
+  meaning: to do (humble, very polite)
+  sentence: すぐにご連絡[れんらく]{いたします}。
+  translation: I will contact you right away.
+  voice: mature-male
+  sentence_note: ご is a polite prefix like お. ご〜いたす is a humble way to say what you do for someone.
+
+- id: tateru
+  word: 立[た]てる
+  type: ichidan
+  meaning: to stand (something) up; to make (noise, a plan)
+  sentence: 音[おと]を{立[た]てないで}。
+  translation: Don't make any noise.
+  source: tatoeba:188308
+  voice: male
+
+- id: ushiro
+  word: 後[うし]ろ
+  meaning: behind, back
+  sentence: "{後[うし]ろ}の人[ひと]、見[み]えますか？"
+  translation: Can the people in the back see?
+  voice: mature-female
+
+- id: okiru
+  word: 起[お]きる
+  type: ichidan
+  meaning: to get up, to wake up; to happen
+  sentence: 今日[きょう]、何時[なんじ]に{起[お]きた}の？
+  translation: What time did you get up today?
+  voice: mature-male
+
+- id: gozaimasu
+  word: ございます
+  meaning: there is, to have (very polite form of ある)
+  sentence: 他[ほか]の色[いろ]も{ございます}よ。
+  translation: We have other colors, too.
+  voice: female
+  note: Used by staff, who also say でございます for です. It is the same word as in ありがとうございます.
+
+- id: setsumei
+  word: 説明[せつめい]
+  type: suru
+  meaning: explanation
+  sentence: もう一回[いっかい]{説明[せつめい]}してもらえますか？
+  translation: Could you explain that one more time?
+  voice: mature-female
+  sentence_accent: モオイッカ＼イ セツメエシテモラエマ＼スカ
+
+- id: mainichi
+  word: 毎日[まいにち]
+  meaning: every day
+  sentence: うん、{毎日[まいにち]}やってるよ。
+  translation: Yeah, I do it every day.
+  voice: mature-male
+
+- id: arau
+  word: 洗[あら]う
+  type: godan
+  meaning: to wash
+  sentence: 先[さき]に手[て]を{洗[あら]って}きて。
+  translation: Go and wash your hands first.
+  voice: mature-female
+
+- id: tsuitachi
+  word: 一日[ついたち]
+  meaning: the first (of the month)
+  sentence: "{一日[ついたち]}から仕事[しごと]だよ。"
+  translation: I have work starting on the first.
+  voice: male
+
+- id: onnanoko
+  word: 女[おんな]の子[こ]
+  meaning: girl
+  sentence: あの{女[おんな]の子[こ]}、誰[だれ]だろう。
+  translation: I wonder who that girl is.
+  voice: male
+
+- id: otokonoko
+  word: 男[おとこ]の子[こ]
+  meaning: boy
+  sentence: うちは{男[おとこ]の子[こ]}だよ。
+  translation: Ours is a boy.
+  voice: mature-female
+
+- id: seikatsu
+  word: 生活[せいかつ]
+  type: suru
+  meaning: life, daily life
+  sentence: 日本[にほん]での{生活[せいかつ]}はどうですか？
+  translation: How's life in Japan?
+  voice: mature-female
+
+- id: futsuka
+  word: 二日[ふつか]
+  meaning: the second (of the month); two days
+  sentence: あと{二日[ふつか]}で休[やす]みだ！
+  translation: Two more days until vacation!
+  voice: female
+  sentence_accent: ア＼ト フツカデ ヤスミ＼ダ
+
+- id: bubun
+  word: 部分[ぶぶん]
+  meaning: part, portion
+  sentence: この{部分[ぶぶん]}、よくわからなかった。
+  translation: I didn't really understand this part.
+  voice: male
+
+- id: hidari
+  word: 左[ひだり]
+  meaning: left
+  sentence: そこを{左[ひだり]}に行[い]ってください。
+  translation: Go left there, please.
+  voice: female
+
+- id: meeru
+  word: メール
+  type: suru
+  meaning: email, text message
+  sentence: あとで{メール}するね。
+  translation: I'll email you later.
+  voice: male
+
+- id: niru
+  word: 似[に]る
+  type: ichidan
+  meaning: to look like, to be similar
+  sentence: お母[かあ]さんに{似[に]てる}ね。
+  translation: You look like your mother.
+  voice: mature-male
+  sentence_accent: オカ＼アサンニ ニテルネ
+  note: Almost always used as 似ている or 似てる.
+
+- id: owari
+  word: 終[お]わり
+  meaning: the end
+  sentence: え、もう{終[お]わり}？
+  translation: What, it's over already?
+  voice: mature-male
+
+- id: toshi
+  word: 年[とし]
+  meaning: age (of a person); year
+  sentence: "{年[とし]}を取[と]ると大変[たいへん]だね。"
+  translation: Getting old is tough.
+  voice: mature-female
+  accent: 2
+  note: Also written 歳 for age.
+  sentence_note: 年を取る means "to get older".
+
+- id: mikka
+  word: 三日[みっか]
+  meaning: the third (of the month); three days
+  sentence: "{三日[みっか]}も休[やす]みなの？いいな。"
+  translation: You get three days off? Lucky you.
+  voice: male
+  sentence_accent: ミッカモ ヤスミ＼ナノ イ＼イナ
+
+- id: hiru
+  word: 昼[ひる]
+  meaning: noon, daytime; (お昼) lunch
+  sentence: お{昼[ひる]}、何[なに]食[た]べたい？
+  translation: What do you want to have for lunch?
+  voice: male
+  sentence_accent: オヒ＼ル ナ＼ニ タベタ＼イ
+
+- id: migi
+  word: 右[みぎ]
+  meaning: right (side)
+  sentence: ううん、左[ひだり]じゃなくて{右[みぎ]}。
+  translation: No, not left. Right.
+  voice: mature-male
+  sentence_accent: ウ＼ウウン ヒダリジャナ＼クテ ミギ
+
+- id: kakunin
+  word: 確認[かくにん]
+  type: suru
+  meaning: check, confirmation; to check, to confirm
+  sentence: もう一度[いちど]{確認[かくにん]}します。
+  translation: I'll check once more.
+  voice: male
+  sentence_note: もう一度 (いちど) means "once more".
+
+- id: karai
+  word: 辛[から]い
+  meaning: spicy, hot
+  sentence: これ、そんなに{辛[から]くない}よ。
+  translation: This isn't that spicy.
+  voice: female
+  sentence_accent: コレ ソンナニ カラ＼クナイヨ
+
+- id: hiroi
+  word: 広[ひろ]い
+  meaning: spacious, wide
+  sentence: 中[なか]は結構[けっこう]{広[ひろ]い}よ。
+  translation: It's pretty spacious inside.
+  voice: male
+
+- id: oriru
+  word: 降[お]りる
+  type: ichidan
+  meaning: to get off, to go down
+  sentence: 次[つぎ]の駅[えき]で{降[お]りよう}。
+  translation: Let's get off at the next station.
+  voice: female
+  sentence_accent: ツギ＼ノ エ＼キデ オリヨ＼オ
+
+- id: chuugoku
+  word: 中国[ちゅうごく]
+  meaning: China
+  sentence: "{中国[ちゅうごく]}に行[い]ったことある？"
+  translation: Have you ever been to China?
+  voice: mature-male
+  sentence_accent: チュ＼ウゴクニ イッタコト ア＼ル
+
+- id: sagasu
+  word: 探[さが]す
+  type: godan
+  meaning: to look for
+  sentence: 座[すわ]る場所[ばしょ]、{探[さが]してる}んだけど。
+  translation: I'm looking for a place to sit.
+  voice: mature-female
+
+- id: kanjiru
+  word: 感[かん]じる
+  type: ichidan
+  meaning: to feel, to sense
+  sentence: 最近[さいきん]、年[とし]を{感[かん]じる}なあ。
+  translation: I've been feeling my age lately.
+  voice: mature-male
+  sentence_accent: サイキン トシ＼オ カンジルナ＼ア
+
+- id: chuugaku
+  word: 中学[ちゅうがく]
+  meaning: middle school
+  sentence: "{中学[ちゅうがく]}の友達[ともだち]に会[あ]ってきた。"
+  translation: I went to see a friend from middle school.
+  voice: female
+
+- id: ryokou
+  word: 旅行[りょこう]
+  type: suru
+  meaning: trip, travel
+  sentence: "{旅行[りょこう]}はどうだった？"
+  translation: How was your trip?
+  voice: mature-male
+
+- id: kurasu
+  word: クラス
+  meaning: class (group of students)
+  sentence: また同[おな]じ{クラス}だね！
+  translation: We're in the same class again!
+  voice: female
+
+- id: yaku
+  word: 焼[や]く
+  type: godan
+  meaning: to grill, to bake, to toast
+  sentence: 肉[にく]はもう{焼[や]いた}？
+  translation: Have you grilled the meat yet?
+  voice: mature-male

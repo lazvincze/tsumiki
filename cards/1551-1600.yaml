@@ -1,0 +1,386 @@
+- id: koora
+  word: コーラ
+  meaning: cola
+  sentence: "{コーラ}、まだある？"
+  translation: Is there any cola left?
+  voice: male
+
+- id: shokuba
+  word: 職場[しょくば]
+  meaning: workplace
+  sentence: "{職場[しょくば]}は近[ちか]いんですか？"
+  translation: Is your workplace close by?
+  voice: mature-male
+
+- id: jikai
+  word: 次回[じかい]
+  meaning: next time, the next one
+  sentence: "{次回[じかい]}の会議[かいぎ]はいつですか？"
+  translation: When's the next meeting?
+  voice: male
+
+- id: fuyasu
+  word: 増[ふ]やす
+  type: godan
+  meaning: to increase (something), to get more
+  sentence: 人[ひと]を{増[ふ]やさない}と無理[むり]だよ。
+  translation: We can't do it unless we get more people.
+  voice: mature-female
+
+- id: wifi
+  word: Wi-Fi
+  meaning: Wi-Fi
+  sentence: ここって、{Wi-Fi}ありますか？
+  translation: Is there Wi-Fi here?
+  voice: male
+  note: Read ワイファイ.
+
+- id: shindo
+  word: 震度[しんど]
+  meaning: intensity of an earthquake (0 to 7)
+  sentence: さっきの地震[じしん]、{震度[しんど]}いくつだった？
+  translation: How strong was that earthquake just now?
+  voice: female
+  sentence_accent: サ＼ッキノ ジシン シ＼ンド イ＼クツダッタ
+  note: The Japanese scale measures how strong the shaking is at each place.
+
+- id: hantoshi
+  word: 半年[はんとし]
+  meaning: half a year
+  sentence: 日本[にほん]に来[き]て{半年[はんとし]}になります。
+  translation: It's been half a year since I came to Japan.
+  voice: mature-male
+
+- id: mayou
+  word: 迷[まよ]う
+  type: godan
+  meaning: to be unable to decide; to get lost
+  sentence: どれにするか{迷[まよ]ってる}。
+  translation: I can't decide which one to get.
+  source: tatoeba:10028899
+  voice: mature-female
+  note: 道に迷う means "to lose one's way".
+
+- id: imo
+  word: 芋[いも]
+  meaning: potato, sweet potato
+  sentence: この{芋[いも]}、甘[あま]くて美味[おい]しい。
+  translation: This sweet potato is really sweet and tasty.
+  voice: mature-male
+
+- id: muda
+  word: 無駄[むだ]
+  type: na
+  meaning: waste; useless, pointless
+  sentence: 時間[じかん]の{無駄[むだ]}だよ。
+  translation: It's a waste of time.
+  source: tatoeba:10610370
+  voice: female
+
+- id: yume
+  word: 夢[ゆめ]
+  meaning: dream
+  sentence: 昨日[きのう]、変[へん]な{夢[ゆめ]}見[み]た。
+  translation: I had a weird dream last night.
+  voice: male
+
+- id: ichi
+  word: 位置[いち]
+  meaning: position, location
+  sentence: テーブルの{位置[いち]}、変[か]えた？
+  translation: Did you change the position of the table?
+  voice: mature-female
+
+- id: gan
+  word: がん
+  meaning: cancer
+  sentence: "{がん}じゃなくてよかったね。"
+  translation: I'm so glad it wasn't cancer.
+  voice: mature-male
+  sentence_accent: ガ＼ンジャナクテ ヨ＼カッタネ
+
+- id: yarikata
+  word: やり方[かた]
+  meaning: way of doing something
+  sentence: "{やり方[かた]}、教[おし]えてくれない？"
+  translation: Could you show me how to do it?
+  voice: male
+  note: "方 (かた) after a verb stem means \"how to\": 使い方 (how to use), 読み方 (how to read)."
+
+- id: gaman
+  word: 我慢[がまん]
+  type: suru
+  meaning: putting up with, holding back, patience
+  sentence: もう{我慢[がまん]}できない！
+  translation: I can't take it anymore!
+  voice: mature-male
+
+- id: adobaisu
+  word: アドバイス
+  type: suru
+  meaning: advice
+  sentence: "{アドバイス}ありがとう。助[たす]かった。"
+  translation: Thanks for the advice. It really helped.
+  voice: male
+
+- id: kuuki
+  word: 空気[くうき]
+  meaning: air; the mood (in a group)
+  sentence: ここは{空気[くうき]}がいいね。
+  translation: The air is nice here.
+  voice: male
+  note: 空気を読む means "to read the room".
+
+- id: henpin
+  word: 返品[へんぴん]
+  type: suru
+  meaning: returning (something bought)
+  sentence: これ、{返品[へんぴん]}したいんですけど。
+  translation: I'd like to return this.
+  voice: mature-male
+
+- id: seikai
+  word: 正解[せいかい]
+  meaning: correct answer
+  sentence: "{正解[せいかい]}！よくわかったね。"
+  translation: Correct! How did you know?
+  source: tatoeba:10068226
+  voice: mature-female
+
+- id: kangae
+  word: 考[かんが]え
+  meaning: thought, idea, opinion
+  sentence: いい{考[かんが]え}があるんだけど。
+  translation: I have a good idea.
+  voice: male
+
+- id: sensou
+  word: 戦争[せんそう]
+  meaning: war
+  sentence: 早[はや]く{戦争[せんそう]}が終[お]わるといいね。
+  translation: I hope the war ends soon.
+  voice: mature-female
+  sentence_note: 〜といいね means "I hope …".
+
+- id: taoru
+  word: タオル
+  meaning: towel
+  sentence: "{タオル}、もう一枚[いちまい]ある？"
+  translation: Do you have another towel?
+  voice: mature-male
+  sentence_accent: タ＼オル モオイチ＼マイ ア＼ル
+
+- id: chuushi
+  word: 中止[ちゅうし]
+  type: suru
+  meaning: cancellation, calling off
+  sentence: 試合[しあい]、雨[あめ]で{中止[ちゅうし]}になったんだって。
+  translation: I heard the game was called off because of the rain.
+  source: tatoeba:151024
+  voice: female
+
+- id: denshirenji
+  word: 電子[でんし]レンジ
+  meaning: microwave (oven)
+  sentence: "{電子[でんし]レンジ}で温[あたた]めてね。"
+  translation: Heat it up in the microwave.
+  voice: mature-male
+
+- id: omatsuri
+  word: お祭[まつ]り
+  meaning: festival
+  sentence: "{お祭[まつ]り}、一緒[いっしょ]に行[い]かない？"
+  translation: Want to go to the festival together?
+  voice: male
+
+- id: yopparau
+  word: 酔[よ]っ払[ぱら]う
+  type: godan
+  meaning: to get (very) drunk
+  sentence: "{酔[よ]っ払[ぱら]ってる}でしょ？"
+  translation: You're drunk, aren't you?
+  source: tatoeba:226983
+  voice: mature-female
+
+- id: inshou
+  word: 印象[いんしょう]
+  meaning: impression
+  sentence: 最初[さいしょ]の{印象[いんしょう]}は、あまりよくなかったな。
+  translation: My first impression wasn't very good.
+  voice: mature-male
+  sentence_accent: サイショノ インショオワ アマリ ヨ＼クナカッタナ
+
+- id: nori-mood
+  word: ノリ
+  meaning: how readily someone joins in the fun
+  sentence: あの人[ひと]、{ノリ}がいいよね。
+  translation: They're always up for anything, aren't they?
+  voice: female
+  sentence_accent: アノ ヒト ノリガ イ＼イヨネ
+  note: From 乗る. Someone who spoils the fun is ノリが悪い.
+
+- id: uuroncha
+  word: ウーロン茶[ちゃ]
+  meaning: oolong tea
+  sentence: 私[わたし]は{ウーロン茶[ちゃ]}で。
+  translation: Oolong tea for me, please.
+  voice: female
+  sentence_note: で at the end of an order is short for でお願いします.
+
+- id: kozeni
+  word: 小銭[こぜに]
+  meaning: coins, small change
+  sentence: "{小銭[こぜに]}ある？百円[ひゃくえん]でいいんだけど。"
+  translation: Got any change? A hundred yen will do.
+  voice: mature-female
+
+- id: sakujo
+  word: 削除[さくじょ]
+  type: suru
+  meaning: deleting
+  sentence: 間違[まちが]えて{削除[さくじょ]}しちゃった。
+  translation: I deleted it by mistake.
+  voice: male
+
+- id: oru
+  word: 折[お]る
+  type: godan
+  meaning: to break (a bone, a stick); to fold
+  sentence: スキーで足[あし]{折[お]っちゃって}。
+  translation: I broke my leg skiing.
+  voice: male
+
+- id: gijutsu
+  word: 技術[ぎじゅつ]
+  meaning: technology, technique, skill
+  sentence: すごい{技術[ぎじゅつ]}だね。
+  translation: That's amazing technology.
+  voice: mature-female
+
+- id: kuwashii
+  word: 詳[くわ]しい
+  meaning: detailed; knowing a lot about
+  sentence: もっと{詳[くわ]しく}教[おし]えて。
+  translation: Tell me about it in more detail.
+  voice: mature-male
+
+- id: kouka
+  word: 効果[こうか]
+  meaning: effect
+  sentence: それ、{効果[こうか]}あった？
+  translation: Did that work for you?
+  voice: female
+
+- id: juusho
+  word: 住所[じゅうしょ]
+  meaning: address (where one lives)
+  sentence: ここに{住所[じゅうしょ]}を書[か]いてください。
+  translation: Please write your address here.
+  voice: mature-male
+
+- id: sutoresu
+  word: ストレス
+  meaning: stress
+  sentence: 最近[さいきん]、{ストレス}がたまってる。
+  translation: I've been stressed lately.
+  source: tatoeba:214587
+  voice: female
+
+- id: taoreru
+  word: 倒[たお]れる
+  type: ichidan
+  meaning: to fall over, to collapse
+  sentence: 風[かぜ]で木[き]が{倒[たお]れてる}よ。
+  translation: A tree's fallen over in the wind.
+  voice: male
+
+- id: sashiire
+  word: 差[さ]し入[い]れ
+  type: suru
+  meaning: snacks or drinks brought for others
+  sentence: これ、{差[さ]し入[い]れ}です。皆[みな]さんでどうぞ。
+  translation: I brought some snacks. They're for everyone.
+  voice: mature-male
+  note: Brought to people who are working or practicing hard.
+
+- id: chi
+  word: 血[ち]
+  meaning: blood
+  sentence: "{血[ち]}が出[で]てるよ！"
+  translation: You're bleeding!
+  voice: mature-female
+
+- id: nyuusu
+  word: ニュース
+  meaning: the news
+  sentence: "{ニュース}で言[い]ってたよ。"
+  translation: They said so on the news.
+  voice: male
+
+- id: tsubureru
+  word: 潰[つぶ]れる
+  type: ichidan
+  meaning: to go out of business; to be crushed
+  sentence: あの店[みせ]、{潰[つぶ]れた}らしいよ。
+  translation: I heard that shop went out of business.
+  voice: female
+
+- id: ninniku
+  word: ニンニク
+  meaning: garlic
+  sentence: "{ニンニク}はたくさん入[い]れてね。"
+  translation: Put in lots of garlic.
+  voice: male
+
+- id: shinpin
+  word: 新品[しんぴん]
+  meaning: brand new
+  sentence: "{新品[しんぴん]}みたいにきれいだね。"
+  translation: It looks as good as new.
+  voice: female
+
+- id: hitokoto
+  word: 一言[ひとこと]
+  meaning: a word, a few words
+  sentence: "{一言[ひとこと]}言[い]ってくれればよかったのに。"
+  translation: You should have just said something.
+  voice: mature-male
+  sentence_note: 〜ばよかったのに is literally "it would have been good if …". It is how you say "you should have …".
+
+- id: imanotokoro
+  word: 今[いま]のところ
+  meaning: for now, so far
+  sentence: "{今[いま]のところ}大丈夫[だいじょうぶ]。"
+  translation: So far, so good.
+  voice: male
+
+- id: futa
+  word: 蓋[ふた]
+  meaning: lid, cover, cap
+  sentence: "{蓋[ふた]}、どこ行[い]った？"
+  translation: Where did the lid go?
+  voice: mature-female
+
+- id: puuru
+  word: プール
+  meaning: (swimming) pool
+  sentence: "{プール}の水[みず]、冷[つめ]たいね。"
+  translation: The pool water is cold.
+  source: tatoeba:10901803
+  voice: male
+
+- id: mamoru
+  word: 守[まも]る
+  type: godan
+  meaning: to keep, to follow (a rule, a promise); to protect
+  sentence: ルールは{守[まも]って}ください。
+  translation: Please follow the rules.
+  voice: female
+
+- id: kumitateru
+  word: 組[く]み立[た]てる
+  type: ichidan
+  meaning: to put together, to assemble
+  sentence: この机[つくえ]、一人[ひとり]で{組[く]み立[た]てた}の？
+  translation: Did you put this desk together by yourself?
+  voice: mature-female

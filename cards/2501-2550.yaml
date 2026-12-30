@@ -1,0 +1,392 @@
+- id: mune
+  word: 胸[むね]
+  meaning: chest, breast, heart
+  sentence: "{胸[むね]}がドキドキしてきた。"
+  translation: My heart's starting to pound.
+  voice: male
+
+- id: akaunto
+  word: アカウント
+  meaning: (online) account
+  sentence: "{アカウント}、もう一[ひと]つ作[つく]ったの？"
+  translation: You made another account?
+  voice: mature-male
+  sentence_accent: アカ＼ウント モオヒト＼ツ ツク＼ッタノ
+
+- id: tsuma
+  word: 妻[つま]
+  meaning: (my) wife (the standard word)
+  sentence: "{妻[つま]}と相談[そうだん]してみます。"
+  translation: I'll talk it over with my wife.
+  voice: mature-male
+
+- id: otto
+  word: 夫[おっと]
+  meaning: (my) husband (the standard word)
+  sentence: "{夫[おっと]}は料理[りょうり]が全然[ぜんぜん]できないの。"
+  translation: My husband can't cook at all.
+  voice: mature-female
+  sentence_accent: オットワリョ＼オリガ ゼンゼンデキ＼ナイノ
+
+- id: ajimi
+  word: 味見[あじみ]
+  type: suru
+  meaning: tasting (to check the flavor)
+  sentence: ちょっと{味見[あじみ]}してくれる？
+  translation: Can you have a taste for me?
+  voice: mature-female
+
+- id: batabata
+  word: バタバタ
+  type: suru
+  meaning: being busy, rushing around, hectic
+  sentence: ごめん、最近[さいきん]{バタバタ}してて。
+  translation: Sorry, things have been hectic lately.
+  source: tatoeba:11163525
+  voice: female
+  accent: 1
+  sentence_accent: ゴメン サイキン バ＼タバタシテテ
+
+- id: hetakuso
+  word: 下手[へた]くそ
+  type: na
+  meaning: terrible at, really bad at (rude)
+  sentence: 俺[おれ]、絵[え]が{下手[へた]くそ}なんだよ。
+  translation: I'm terrible at drawing.
+  voice: mature-male
+
+- id: jagaimo
+  word: じゃがいも
+  meaning: potato
+  sentence: カレーに{じゃがいも}入[い]れる？
+  translation: Do you put potatoes in curry?
+  voice: male
+
+- id: mashi
+  word: まし
+  type: na
+  meaning: better (than something bad)
+  sentence: 何[なに]もないよりは{まし}だよ。
+  translation: It's better than nothing.
+  voice: mature-female
+
+- id: dasai
+  word: ダサい
+  meaning: uncool, tacky
+  sentence: その服[ふく]、ちょっと{ダサくない}？
+  translation: Isn't that outfit a bit uncool?
+  voice: male
+  sentence_accent: ソノ フク チョ＼ット ダサ＼クナイ
+  note: Blunt, so only for close friends.
+
+- id: mura
+  word: 村[むら]
+  meaning: village
+  sentence: この{村[むら]}、店[みせ]が一[ひと]つもないんだって。
+  translation: Apparently this village doesn't have a single shop.
+  voice: male
+  sentence_accent: コノ ムラ ミセ＼ガ ヒト＼ツモ ナ＼インダッテ
+
+- id: murasaki
+  word: 紫[むらさき]
+  meaning: purple
+  sentence: これ、ピンクじゃなくて{紫[むらさき]}だよ。
+  translation: This isn't pink, it's purple.
+  source: tatoeba:208891
+  voice: mature-female
+
+- id: assari
+  word: あっさり
+  meaning: light, not oily or heavy (of taste); easily, without fuss
+  sentence: "{あっさり}してて食[た]べやすいね。"
+  translation: It's light and easy to eat.
+  voice: mature-male
+
+- id: meshiagaru
+  word: 召[め]し上[あ]がる
+  type: godan
+  meaning: to eat, to drink (honorific)
+  sentence: どうぞ、{召[め]し上[あ]がって}ください。
+  translation: Please, help yourself.
+  source: tatoeba:13192786
+  voice: male
+
+- id: aseru
+  word: 焦[あせ]る
+  type: godan
+  meaning: to feel rushed, to get flustered; to panic for a moment
+  sentence: "{焦[あせ]って}間違[まちが]えちゃった。"
+  translation: I rushed and got it wrong.
+  voice: mature-female
+
+- id: abiru
+  word: 浴[あ]びる
+  type: ichidan
+  meaning: to take (a shower)
+  sentence: 先[さき]にシャワー{浴[あ]びて}くるね。
+  translation: I'll go take a shower first.
+  voice: mature-male
+
+- id: kakaeru
+  word: 抱[かか]える
+  type: ichidan
+  meaning: to have (problems, debts); to hold in one's arms
+  sentence: 一人[ひとり]で{抱[かか]えない}でね。
+  translation: Don't carry it all by yourself.
+  voice: mature-female
+
+- id: nisemono
+  word: 偽物[にせもの]
+  meaning: fake
+  sentence: これ、{偽物[にせもの]}じゃない？
+  translation: Isn't this a fake?
+  voice: female
+
+- id: karendaa
+  word: カレンダー
+  meaning: calendar
+  sentence: 来年[らいねん]の{カレンダー}、もう買[か]った？
+  translation: Have you bought next year's calendar yet?
+  voice: female
+
+- id: taiin
+  word: 退院[たいいん]
+  type: suru
+  meaning: leaving the hospital
+  sentence: もう{退院[たいいん]}したの？よかった！
+  translation: You're out of the hospital already? That's great!
+  voice: female
+
+- id: kandou
+  word: 感動[かんどう]
+  type: suru
+  meaning: being (deeply) moved, touched
+  sentence: すごく{感動[かんどう]}したよ。
+  translation: I was really moved.
+  voice: male
+
+- id: kigen
+  word: 期限[きげん]
+  meaning: time limit, deadline (how long something is valid or allowed)
+  sentence: "{期限[きげん]}はいつまで？"
+  translation: When's the deadline?
+  voice: female
+
+- id: panda
+  word: パンダ
+  meaning: panda
+  sentence: "{パンダ}、ずっと寝[ね]てたね。"
+  translation: The panda was asleep the whole time, wasn't it?
+  voice: male
+  sentence_accent: パ＼ンダ ズット ネテタネ
+
+- id: genjitsu
+  word: 現実[げんじつ]
+  meaning: reality
+  sentence: "{現実[げんじつ]}はそんなに甘[あま]くないよ。"
+  translation: The real world isn't that easy.
+  voice: mature-male
+
+- id: hanbaagaa
+  word: ハンバーガー
+  meaning: hamburger
+  sentence: "{ハンバーガー}食[た]べるの久[ひさ]しぶり。"
+  translation: It's been ages since I had a hamburger.
+  voice: mature-female
+
+- id: jijou
+  word: 事情[じじょう]
+  meaning: circumstances, situation (behind something)
+  sentence: "{事情[じじょう]}はあとで説明[せつめい]するよ。"
+  translation: I'll explain the situation later.
+  source: tatoeba:174340
+  voice: mature-female
+
+- id: tanin
+  word: 他人[たにん]
+  meaning: other people, strangers
+  sentence: "{他人[たにん]}のことは気[き]にしなくていいよ。"
+  translation: You don't have to worry about other people.
+  voice: female
+
+- id: nijikai
+  word: 二次会[にじかい]
+  meaning: second party (after the first one ends)
+  sentence: "{二次会[にじかい]}行[い]く人[ひと]！"
+  translation: Who's coming to the second round?
+  voice: male
+  accent: 2
+
+- id: kufuu
+  word: 工夫[くふう]
+  type: suru
+  meaning: putting thought into how to do something
+  sentence: もう少[すこ]し{工夫[くふう]}した方[ほう]がいいね。
+  translation: You should put a bit more thought into it.
+  voice: mature-male
+
+- id: tsuri
+  word: 釣[つ]り
+  meaning: fishing
+  sentence: 週末[しゅうまつ]はよく{釣[つ]り}に行[い]くんですよ。
+  translation: I often go fishing on weekends.
+  voice: mature-male
+
+- id: ryokan
+  word: 旅館[りょかん]
+  meaning: Japanese-style inn
+  sentence: 温泉[おんせん]がある{旅館[りょかん]}に泊[と]まりたい。
+  translation: I want to stay at an inn with hot springs.
+  voice: male
+
+- id: dezaato
+  word: デザート
+  meaning: dessert
+  sentence: "{デザート}は何[なに]がいい？"
+  translation: What would you like for dessert?
+  voice: mature-male
+
+- id: keshigomu
+  word: 消[け]しゴム
+  meaning: eraser
+  sentence: ねえ、{消[け]しゴム}持[も]ってる？
+  translation: Hey, do you have an eraser?
+  voice: male
+
+- id: shigeki
+  word: 刺激[しげき]
+  type: suru
+  meaning: stimulation, excitement; irritation (skin)
+  sentence: 子供[こども]には{刺激[しげき]}が強[つよ]すぎるよ。
+  translation: It's too intense for kids.
+  voice: mature-female
+
+- id: toku
+  word: 得[とく]
+  meaning: a good deal, advantage, profit
+  sentence: 今[いま]買[か]った方[ほう]が{得[とく]}だよ。
+  translation: You'll save money if you buy it now.
+  voice: mature-male
+
+- id: nozoku
+  word: 覗[のぞ]く
+  type: godan
+  meaning: to peek, to look into; to drop in on
+  sentence: 部屋[へや]を{覗[のぞ]かないで}よ。
+  translation: Don't peek into my room.
+  source: tatoeba:162719
+  voice: female
+
+- id: sutoorii
+  word: ストーリー
+  meaning: story, plot
+  sentence: このゲーム、{ストーリー}がいいんだよ。
+  translation: This game has a good story.
+  voice: male
+
+- id: tebukuro
+  word: 手袋[てぶくろ]
+  meaning: gloves
+  sentence: "{手袋[てぶくろ]}、持[も]ってくればよかった。"
+  translation: I should have brought gloves.
+  voice: mature-male
+
+- id: hyouban
+  word: 評判[ひょうばん]
+  meaning: reputation
+  sentence: あのお医者[いしゃ]さん、{評判[ひょうばん]}いいよ。
+  translation: That doctor has a good reputation.
+  voice: mature-male
+
+- id: tennai
+  word: 店内[てんない]
+  meaning: inside the shop
+  sentence: "{店内[てんない]}でお召[め]し上[あ]がりですか？"
+  translation: Will you be eating in?
+  voice: mature-female
+  sentence_note: Staff ask this in cafés and fast-food places. The other choice is お持ち帰り (おもちかえり).
+
+- id: meiwaku
+  word: 迷惑[めいわく]
+  type: na
+  meaning: bother, trouble (caused to others)
+  sentence: "{迷惑[めいわく]}だったら言[い]ってね。"
+  translation: Let me know if I'm bothering you.
+  source: tatoeba:10620923
+  voice: male
+
+- id: moukaru
+  word: 儲[もう]かる
+  type: godan
+  meaning: to be profitable, to make money
+  sentence: この仕事[しごと]、{儲[もう]かる}の？
+  translation: Is there good money in this job?
+  source: tatoeba:221786
+  voice: female
+
+- id: denkidai
+  word: 電気代[でんきだい]
+  meaning: electricity bill
+  sentence: 今月[こんげつ]の{電気代[でんきだい]}、高[たか]すぎる！
+  translation: This month's electricity bill is way too high!
+  voice: male
+  accent: 0
+  sentence_accent: コンゲツノ デンキ＼ダイ タカスギ＼ル
+  note: "代 is the cost of something: バス代, ガス代."
+
+- id: sunao
+  word: 素直[すなお]
+  type: na
+  meaning: honest (about one's feelings), not stubborn
+  sentence: もっと{素直[すなお]}になりなよ。
+  translation: You should be more honest with yourself.
+  voice: male
+  sentence_note: なりなよ comes from なりなさい. It is a friendly way to tell someone what they should do.
+
+- id: iraira
+  word: イライラ
+  type: suru
+  meaning: being irritated, on edge
+  sentence: 今日[きょう]はなんか{イライラ}する。
+  translation: I'm kind of irritated today.
+  voice: mature-female
+
+- id: shuukyou
+  word: 宗教[しゅうきょう]
+  meaning: religion
+  sentence: "{宗教[しゅうきょう]}の話[はなし]は難[むずか]しいね。"
+  translation: Religion is a difficult subject.
+  voice: mature-male
+
+- id: wakareru-part
+  word: 別[わか]れる
+  type: ichidan
+  meaning: to break up; to part, to say goodbye
+  sentence: 彼氏[かれし]と{別[わか]れた}の。
+  translation: I broke up with my boyfriend.
+  voice: female
+
+- id: honyaku
+  word: 翻訳[ほんやく]
+  type: suru
+  meaning: translation (of a text)
+  sentence: これ、誰[だれ]が{翻訳[ほんやく]}したの？
+  translation: Who translated this?
+  voice: mature-female
+
+- id: arawareru
+  word: 現[あらわ]れる
+  type: ichidan
+  meaning: to appear, to show up
+  sentence: やっと{現[あらわ]れた}！
+  translation: You finally showed up!
+  voice: mature-male
+
+- id: itameru
+  word: 炒[いた]める
+  type: ichidan
+  meaning: to stir-fry, to fry (in a little oil)
+  sentence: 野菜[やさい]と肉[にく]を一緒[いっしょ]に{炒[いた]めて}。
+  translation: Stir-fry the vegetables and the meat together.
+  source: tatoeba:159008
+  voice: male

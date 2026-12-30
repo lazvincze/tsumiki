@@ -1,0 +1,385 @@
+- id: warikan
+  word: 割[わ]り勘[かん]
+  meaning: splitting the bill
+  sentence: 今日[きょう]は{割[わ]り勘[かん]}にしよう。
+  translation: Let's split the bill today.
+  voice: male
+
+- id: wareru
+  word: 割[わ]れる
+  type: ichidan
+  meaning: to break (glass, dishes), to crack
+  sentence: このコップ、{割[わ]れてる}よ。
+  translation: This glass is cracked.
+  voice: mature-male
+
+- id: kamau
+  word: 構[かま]う
+  type: godan
+  meaning: to mind, to care about
+  sentence: 私[わたし]は{構[かま]わない}よ。
+  translation: I don't mind.
+  voice: mature-female
+
+- id: tera
+  word: 寺[てら]
+  meaning: temple (Buddhist)
+  sentence: このお{寺[てら]}はいつできたの？
+  translation: When was this temple built?
+  voice: male
+
+- id: onigiri
+  word: おにぎり
+  meaning: onigiri, rice ball
+  sentence: "{おにぎり}、何[なに]がいい？"
+  translation: What kind of rice ball do you want?
+  voice: female
+
+- id: dezain
+  word: デザイン
+  type: suru
+  meaning: design
+  sentence: この{デザイン}、好[す]きだな。
+  translation: I like this design.
+  voice: mature-male
+
+- id: hasamu
+  word: 挟[はさ]む
+  type: godan
+  meaning: to put between; to get (a finger …) caught
+  sentence: 人[ひと]が話[はな]してる時[とき]に口[くち]を{挟[はさ]まないで}。
+  translation: Don't cut in when someone's talking.
+  source: tatoeba:9346296
+  voice: mature-female
+  sentence_note: 口を挟む means "to interrupt", "to cut in".
+
+- id: hiruma
+  word: 昼間[ひるま]
+  meaning: the daytime
+  sentence: "{昼間[ひるま]}は働[はたら]いてます。"
+  translation: I work during the day.
+  source: tatoeba:11792764
+  voice: male
+
+- id: oshiri
+  word: お尻[しり]
+  meaning: buttocks, bottom
+  sentence: ずっと座[すわ]ってたから{お尻[しり]}が痛[いた]い。
+  translation: I've been sitting so long that my butt hurts.
+  voice: female
+
+- id: hirou
+  word: 拾[ひろ]う
+  type: godan
+  meaning: to pick up, to find (something on the ground)
+  sentence: これ、駅[えき]で{拾[ひろ]った}んだけど。
+  translation: I found this at the station.
+  voice: mature-male
+
+- id: makaseru
+  word: 任[まか]せる
+  type: ichidan
+  meaning: to leave (something) to someone
+  sentence: ここは私[わたし]に{任[まか]せて}。
+  translation: Leave this to me.
+  voice: mature-female
+
+- id: megane
+  word: メガネ
+  meaning: glasses
+  sentence: 私[わたし]の{メガネ}、見[み]なかった？
+  translation: Have you seen my glasses?
+  voice: female
+  note: Also written 眼鏡.
+
+- id: kankyou
+  word: 環境[かんきょう]
+  meaning: environment, surroundings
+  sentence: 子供[こども]にはいい{環境[かんきょう]}だよ。
+  translation: It's a good environment for kids.
+  source: tatoeba:10219193
+  voice: female
+
+- id: keshou
+  word: 化粧[けしょう]
+  type: suru
+  meaning: makeup
+  sentence: 今日[きょう]、{化粧[けしょう]}してないから見[み]ないで。
+  translation: Don't look at me, I'm not wearing any makeup today.
+  voice: female
+
+- id: daietto
+  word: ダイエット
+  type: suru
+  meaning: diet
+  sentence: 明日[あした]から{ダイエット}する！
+  translation: I'm starting a diet tomorrow!
+  voice: mature-female
+
+- id: tochi
+  word: 土地[とち]
+  meaning: land, plot of land
+  sentence: 東京[とうきょう]は{土地[とち]}が高[たか]いからね。
+  translation: Land is expensive in Tokyo, after all.
+  voice: mature-male
+
+- id: oku-hundred-million
+  word: 億[おく]
+  meaning: hundred million
+  sentence: あの家[いえ]、{一億円[いちおくえん]}もするんだって。
+  translation: I heard that house costs a hundred million yen.
+  voice: female
+  note: "Always with a number in front: 100,000,000 is 一億 (いちおく)."
+  sentence_note: する after a price means "to cost". After a verb, the だって that passes on what you heard is んだって.
+
+- id: nageru
+  word: 投[な]げる
+  type: ichidan
+  meaning: to throw
+  sentence: ボール、こっちに{投[な]げて}！
+  translation: Throw the ball over here!
+  voice: female
+
+- id: narau
+  word: 習[なら]う
+  type: godan
+  meaning: to learn (from a teacher), to take lessons
+  sentence: 料理[りょうり]、{習[なら]って}みたいな。
+  translation: I'd like to take cooking lessons.
+  voice: male
+
+- id: gaikokujin
+  word: 外国人[がいこくじん]
+  meaning: foreigner
+  sentence: "{外国人[がいこくじん]}の友達[ともだち]、いる？"
+  translation: Do you have any friends from other countries?
+  voice: mature-female
+
+- id: hirogeru
+  word: 広[ひろ]げる
+  type: ichidan
+  meaning: to spread out, to widen
+  sentence: 荷物[にもつ]、{広[ひろ]げ}すぎだよ。
+  translation: You've spread your stuff out too much.
+  voice: male
+  sentence_accent: ニ＼モツ ヒロゲスギダ＼ヨ
+
+- id: ikou
+  word: 以降[いこう]
+  meaning: from … on, … or later
+  sentence: 六時[ろくじ]{以降[いこう]}なら大丈夫[だいじょうぶ]です。
+  translation: Any time from six on is fine.
+  voice: female
+
+- id: uchuu
+  word: 宇宙[うちゅう]
+  meaning: space, the universe
+  sentence: "{宇宙[うちゅう]}に行[い]ってみたい？"
+  translation: Would you like to go to space?
+  voice: mature-male
+  sentence_accent: ウ＼チュウニ イッテミタ＼イ
+
+- id: kappu
+  word: カップ
+  meaning: cup (for coffee, tea …)
+  sentence: この{カップ}、可愛[かわい]いね。
+  translation: This cup is cute.
+  voice: mature-female
+
+- id: kensa
+  word: 検査[けんさ]
+  type: suru
+  meaning: test, examination (medical), inspection
+  sentence: "{検査[けんさ]}、どうだった？"
+  translation: How did the tests go?
+  voice: mature-male
+
+- id: nomikai
+  word: 飲[の]み会[かい]
+  meaning: drinking party, going out for drinks as a group
+  sentence: 明日[あした]の{飲[の]み会[かい]}、来[く]る？
+  translation: Are you coming out for drinks tomorrow?
+  voice: female
+
+- id: kowasu
+  word: 壊[こわ]す
+  type: godan
+  meaning: to break, to destroy (something)
+  sentence: これ、誰[だれ]が{壊[こわ]した}の？
+  translation: Who broke this?
+  voice: male
+
+- id: futago
+  word: 双子[ふたご]
+  meaning: twins
+  sentence: あの二人[ふたり]、{双子[ふたご]}なんだって。
+  translation: I heard those two are twins.
+  voice: female
+  sentence_note: After a noun, んだって is なんだって.
+
+- id: obon
+  word: お盆[ぼん]
+  meaning: Obon (mid-August holiday honoring one's ancestors)
+  sentence: "{お盆[ぼん]}には実家[じっか]に帰[かえ]ります。"
+  translation: I'm going back to my parents' home for Obon.
+  voice: female
+
+- id: shiawase
+  word: 幸[しあわ]せ
+  type: na
+  meaning: happiness; happy
+  sentence: 今[いま]、すごく{幸[しあわ]せ}。
+  translation: I'm so happy right now.
+  voice: male
+
+- id: ondo
+  word: 温度[おんど]
+  meaning: temperature (of a thing or a room)
+  sentence: 部屋[へや]の{温度[おんど]}、ちょっと下[さ]げて。
+  translation: Turn the temperature in the room down a bit.
+  voice: female
+
+- id: shizen
+  word: 自然[しぜん]
+  type: na
+  meaning: nature; natural
+  sentence: この辺[へん]はまだ{自然[しぜん]}が多[おお]いね。
+  translation: There's still a lot of nature around here.
+  voice: mature-male
+
+- id: shinjiru
+  word: 信[しん]じる
+  type: ichidan
+  meaning: to believe, to trust
+  sentence: 私[わたし]の言[い]うこと、{信[しん]じて}くれる？
+  translation: Will you believe me?
+  voice: mature-female
+
+- id: nodo
+  word: 喉[のど]
+  meaning: throat
+  sentence: 風邪[かぜ]で{喉[のど]}が痛[いた]い。
+  translation: I have a sore throat from a cold.
+  source: tatoeba:161204
+  voice: mature-male
+  note: 喉が渇いた (のどがかわいた) means "I'm thirsty".
+
+- id: saakuru
+  word: サークル
+  meaning: club (at university)
+  sentence: 今日[きょう]、{サークル}の飲[の]み会[かい]なんだ。
+  translation: I'm going out for drinks with my club today.
+  voice: female
+
+- id: soba-noodles
+  word: 蕎麦[そば]
+  meaning: soba (buckwheat noodles)
+  sentence: お昼[ひる]、{蕎麦[そば]}でいい？
+  translation: Is soba OK for lunch?
+  voice: mature-female
+  note: Also written そば.
+
+- id: hijouni
+  word: 非常[ひじょう]に
+  meaning: extremely, very (formal)
+  sentence: これは{非常[ひじょう]に}大事[だいじ]な話[はなし]です。
+  translation: This is an extremely important matter.
+  voice: mature-male
+
+- id: fumu
+  word: 踏[ふ]む
+  type: godan
+  meaning: to step on
+  sentence: 電車[でんしゃ]で足[あし]{踏[ふ]まれた}。
+  translation: Someone stepped on my foot on the train.
+  voice: female
+
+- id: buta
+  word: 豚[ぶた]
+  meaning: pig
+  sentence: "{豚[ぶた]}って頭[あたま]がいいんだよ。"
+  translation: Pigs are smart, you know.
+  source: tatoeba:10798007
+  voice: male
+
+- id: mitomeru
+  word: 認[みと]める
+  type: ichidan
+  meaning: to admit, to recognize
+  sentence: 間違[まちが]いは{認[みと]める}よ。
+  translation: I admit I made a mistake.
+  voice: mature-female
+
+- id: buji
+  word: 無事[ぶじ]
+  type: na
+  meaning: safe, without trouble
+  sentence: "{無事[ぶじ]}でよかった！"
+  translation: I'm so glad you're safe!
+  voice: female
+
+- id: mukau
+  word: 向[む]かう
+  type: godan
+  meaning: to head for, to be on one's way to
+  sentence: 今[いま]、そっちに{向[む]かってる}。
+  translation: I'm on my way to you now.
+  voice: male
+
+- id: yoppodo
+  word: よっぽど
+  meaning: really, very much (more than one would think)
+  sentence: "{よっぽど}疲[つか]れてたんだね。"
+  translation: You must have been really tired.
+  voice: mature-female
+
+- id: akarui
+  word: 明[あか]るい
+  meaning: bright, light; cheerful
+  sentence: この部屋[へや]は{明[あか]るくて}いいね。
+  translation: This room is nice and bright.
+  voice: mature-male
+
+- id: arukooru
+  word: アルコール
+  meaning: alcohol
+  sentence: これ、{アルコール}入[はい]ってる？
+  translation: Does this have alcohol in it?
+  voice: female
+
+- id: kaigo
+  word: 介護[かいご]
+  type: suru
+  meaning: care (for elderly or sick people)
+  sentence: "{介護[かいご]}の仕事[しごと]をしてます。"
+  translation: I work in elderly care.
+  voice: mature-male
+
+- id: kinchou
+  word: 緊張[きんちょう]
+  type: suru
+  meaning: being nervous, tension
+  sentence: すごく{緊張[きんちょう]}してる。
+  translation: I'm so nervous.
+  voice: mature-female
+
+- id: zasshi
+  word: 雑誌[ざっし]
+  meaning: magazine
+  sentence: この店[みせ]、{雑誌[ざっし]}で見[み]たことある。
+  translation: I've seen this place in a magazine.
+  voice: mature-male
+
+- id: shain
+  word: 社員[しゃいん]
+  meaning: employee (of a company)
+  sentence: うち、{社員[しゃいん]}三人[さんにん]しかいないよ。
+  translation: We only have three employees.
+  voice: male
+
+- id: kaishain
+  word: 会社員[かいしゃいん]
+  meaning: company employee, office worker
+  sentence: 普通[ふつう]の{会社員[かいしゃいん]}ですよ。
+  translation: I'm just a regular office worker.
+  voice: mature-male

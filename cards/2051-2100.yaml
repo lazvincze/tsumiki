@@ -1,0 +1,381 @@
+- id: aete
+  word: あえて
+  meaning: deliberately, choosing to (against expectation)
+  sentence: "{あえて}言[い]わなかったんだけど。"
+  translation: I chose not to say it.
+  voice: mature-male
+
+- id: kudaranai
+  word: くだらない
+  meaning: silly, stupid, not worth it
+  sentence: "{くだらない}ことで喧嘩[けんか]するなよ。"
+  translation: Don't fight over silly things.
+  voice: mature-male
+
+- id: ase
+  word: 汗[あせ]
+  meaning: sweat
+  sentence: すごい{汗[あせ]}だね。大丈夫[だいじょうぶ]？
+  translation: You're sweating a lot. Are you okay?
+  voice: mature-female
+
+- id: uragaeshi
+  word: 裏返[うらがえ]し
+  meaning: inside out; turned over
+  sentence: シャツ、{裏返[うらがえ]し}だよ。
+  translation: Your shirt is inside out.
+  voice: female
+
+- id: issai
+  word: 一切[いっさい]
+  meaning: (not) at all, absolutely (none) (stronger and more formal than 全然)
+  sentence: お酒[さけ]は{一切[いっさい]}飲[の]みません。
+  translation: I don't drink alcohol at all.
+  source: tatoeba:10357593
+  voice: mature-male
+
+- id: haitatsu
+  word: 配達[はいたつ]
+  type: suru
+  meaning: delivery
+  sentence: "{配達[はいたつ]}は明日[あした]になるって。"
+  translation: They say the delivery will be tomorrow.
+  voice: male
+  sentence_note: って after a verb also passes on what you heard, like だって and んだって.
+
+- id: shakkuri
+  word: しゃっくり
+  type: suru
+  meaning: hiccup
+  sentence: "{しゃっくり}って、どうやったら止[と]まる？"
+  translation: How do you stop hiccups?
+  voice: male
+
+- id: enpitsu
+  word: 鉛筆[えんぴつ]
+  meaning: pencil
+  sentence: "{鉛筆[えんぴつ]}、久[ひさ]しぶりに使[つか]ったなあ。"
+  translation: I haven't used a pencil in ages.
+  voice: mature-female
+
+- id: kashikoi
+  word: 賢[かしこ]い
+  meaning: smart, clever
+  sentence: この犬[いぬ]、{賢[かしこ]い}ね。
+  translation: This dog is smart.
+  source: tatoeba:11966058
+  voice: male
+
+- id: piiman
+  word: ピーマン
+  meaning: green pepper
+  sentence: え、{ピーマン}食[た]べられないの？
+  translation: Wait, you can't eat green peppers?
+  voice: male
+
+- id: kasegu
+  word: 稼[かせ]ぐ
+  type: godan
+  meaning: to earn (money)
+  sentence: もっと{稼[かせ]ぎたい}なあ。
+  translation: I wish I earned more.
+  voice: female
+  sentence_accent: モ＼ット カセギタ＼イナア
+
+- id: kansei
+  word: 完成[かんせい]
+  type: suru
+  meaning: completion, being finished
+  sentence: やっと{完成[かんせい]}した！
+  translation: It's finally finished!
+  source: tatoeba:10320223
+  voice: mature-male
+
+- id: tsuini
+  word: ついに
+  meaning: finally, at last (a big moment)
+  sentence: "{ついに}この日[ひ]が来[き]たね。"
+  translation: The day has finally come.
+  voice: mature-female
+
+- id: hoeru
+  word: 吠[ほ]える
+  type: ichidan
+  meaning: to bark
+  sentence: 隣[となり]の犬[いぬ]、よく{吠[ほ]える}んだよね。
+  translation: The dog next door barks a lot.
+  voice: mature-male
+
+- id: haragatatsu
+  word: 腹[はら]が立[た]つ
+  type: godan
+  meaning: to get angry (at something)
+  sentence: 思[おも]い出[だ]すだけで{腹[はら]が立[た]つ}。
+  translation: Just thinking about it makes me angry.
+  voice: mature-male
+  accent: [2, 1]
+
+- id: kurikaesu
+  word: 繰[く]り返[かえ]す
+  type: godan
+  meaning: to repeat
+  sentence: 同[おな]じ間違[まちが]いを{繰[く]り返[かえ]さないで}。
+  translation: Don't make the same mistake again.
+  voice: mature-female
+
+- id: infuruenza
+  word: インフルエンザ
+  meaning: the flu
+  sentence: クラスで{インフルエンザ}が流行[はや]ってるって。
+  translation: I heard the flu is going around in class.
+  voice: mature-male
+  note: Often shortened to インフル.
+
+- id: mafuraa
+  word: マフラー
+  meaning: scarf
+  sentence: "{マフラー}しないと寒[さむ]いよ。"
+  translation: You'll be cold without a scarf.
+  voice: mature-male
+  sentence_accent: マ＼フラア シナ＼イト サム＼イヨ
+
+- id: shingou
+  word: 信号[しんごう]
+  meaning: traffic light, signal
+  sentence: "{信号[しんごう]}、変[か]わったよ。"
+  translation: The light's changed.
+  voice: male
+
+- id: suutsu
+  word: スーツ
+  meaning: suit (clothes)
+  sentence: 明日[あした]は{スーツ}で来[き]てください。
+  translation: Please come in a suit tomorrow.
+  voice: female
+
+- id: setsuyaku
+  word: 節約[せつやく]
+  type: suru
+  meaning: saving (money, energy), cutting back
+  sentence: 今月[こんげつ]は{節約[せつやく]}しなきゃ。
+  translation: I have to cut back this month.
+  voice: mature-male
+
+- id: taitei
+  word: 大抵[たいてい]
+  meaning: usually, in most cases; (大抵の) most
+  sentence: "{大抵[たいてい]}の人[ひと]は知[し]ってるよ。"
+  translation: Most people know about it.
+  voice: male
+
+- id: nengajou
+  word: 年賀状[ねんがじょう]
+  meaning: New Year's card
+  sentence: 今年[ことし]は{年賀状[ねんがじょう]}、出[だ]さないことにした。
+  translation: I've decided not to send New Year's cards this year.
+  voice: mature-female
+  sentence_note: "〜ことにする means \"to decide to\": 出さないことにした, \"I decided not to send any\"."
+
+- id: hanabi
+  word: 花火[はなび]
+  meaning: fireworks
+  sentence: あそこなら{花火[はなび]}がよく見[み]えるよ。
+  translation: You can see the fireworks really well from over there.
+  source: tatoeba:234417
+  voice: mature-male
+
+- id: yukata
+  word: 浴衣[ゆかた]
+  meaning: yukata, light summer kimono
+  sentence: 花火[はなび]には{浴衣[ゆかた]}で行[い]こうよ。
+  translation: Let's wear yukata to the fireworks.
+  voice: female
+
+- id: katakana
+  word: カタカナ
+  meaning: katakana
+  sentence: "{カタカナ}で書[か]いてください。"
+  translation: Please write it in katakana.
+  voice: mature-female
+
+- id: fuman
+  word: 不満[ふまん]
+  type: na
+  meaning: dissatisfaction; dissatisfied
+  sentence: 何[なに]が{不満[ふまん]}なの？
+  translation: What are you unhappy about?
+  voice: female
+
+- id: oudanhodou
+  word: 横断歩道[おうだんほどう]
+  meaning: crosswalk
+  sentence: あそこに{横断[おうだん]歩道[ほどう]}あるよ。
+  translation: There's a crosswalk over there.
+  voice: male
+
+- id: furuutsu
+  word: フルーツ
+  meaning: fruit (often in desserts, drinks)
+  sentence: "{フルーツ}がたくさん入[はい]ってるね。"
+  translation: There's a lot of fruit in it.
+  voice: female
+
+- id: hottoku
+  word: ほっとく
+  type: godan
+  meaning: to leave alone, to ignore
+  sentence: "{ほっといて}よ！"
+  translation: Leave me alone!
+  source: tatoeba:188391
+  voice: female
+  note: Short for 放っておく (ほうっておく or ほっておく).
+
+- id: shukujitsu
+  word: 祝日[しゅくじつ]
+  meaning: public holiday
+  sentence: 明日[あした]は{祝日[しゅくじつ]}だから休[やす]みだよ。
+  translation: Tomorrow's a public holiday, so we're off.
+  voice: mature-male
+
+- id: makura
+  word: 枕[まくら]
+  meaning: pillow
+  sentence: "{枕[まくら]}が高[たか]すぎて寝[ね]られない。"
+  translation: My pillow is too high to sleep on.
+  voice: mature-female
+  sentence_accent: マ＼クラガ タカス＼ギテ ネラレ＼ナイ
+
+- id: yatta
+  word: やった
+  meaning: yes!, hooray!
+  sentence: "{やった}！明日[あした]は休[やす]みだ！"
+  translation: Yes! I'm off tomorrow!
+  voice: male
+
+- id: zaiko
+  word: 在庫[ざいこ]
+  meaning: stock (goods in a shop)
+  sentence: "{在庫[ざいこ]}があるか見[み]てきます。"
+  translation: I'll go check if we have it in stock.
+  voice: mature-male
+
+- id: ichiichi
+  word: いちいち
+  meaning: every little thing, one by one (annoying)
+  sentence: "{いちいち}聞[き]かないで。"
+  translation: Don't ask me about every little thing.
+  voice: female
+
+- id: saru
+  word: 猿[さる]
+  meaning: monkey
+  sentence: "{猿[さる]}にお菓子[かし]を取[と]られた！"
+  translation: A monkey took my snacks!
+  voice: mature-female
+
+- id: suika
+  word: スイカ
+  meaning: watermelon
+  sentence: "{スイカ}切[き]ったよ。食[た]べる？"
+  translation: I cut up some watermelon. Want some?
+  voice: mature-male
+
+- id: kidoku
+  word: 既読[きどく]
+  meaning: "\"read\" (mark on a message)"
+  sentence: "{既読[きどく]}なのに返事[へんじ]がない。"
+  translation: They've read it, but they haven't replied.
+  voice: female
+  note: Shown in chat apps such as LINE.
+
+- id: suugaku
+  word: 数学[すうがく]
+  meaning: mathematics
+  sentence: "{数学[すうがく]}が一番[いちばん]嫌[きら]いだった。"
+  translation: Math was what I hated most.
+  voice: female
+
+- id: hanamizu
+  word: 鼻水[はなみず]
+  meaning: runny nose
+  sentence: "{鼻水[はなみず]}出[で]てるよ。はい、ティッシュ。"
+  translation: Your nose is running. Here, a tissue.
+  voice: mature-male
+
+- id: amaeru
+  word: 甘[あま]える
+  type: ichidan
+  meaning: to lean on someone, to act spoiled
+  sentence: たまには{甘[あま]えて}もいいんだよ。
+  translation: It's OK to lean on someone once in a while.
+  voice: mature-female
+
+- id: paato
+  word: パート
+  meaning: part-time job (often of parents)
+  sentence: 母[はは]は{パート}に出[で]てます。
+  translation: My mother works part time.
+  voice: female
+  note: Students' part-time jobs are called バイト.
+
+- id: chiryou
+  word: 治療[ちりょう]
+  type: suru
+  meaning: (medical) treatment
+  sentence: "{治療[ちりょう]}、いつまでかかるの？"
+  translation: How long will the treatment take?
+  voice: male
+
+- id: sodatsu
+  word: 育[そだ]つ
+  type: godan
+  meaning: to grow up, to be raised
+  sentence: 田舎[いなか]で{育[そだ]った}んです。
+  translation: I grew up in the country.
+  source: tatoeba:81815
+  voice: mature-female
+
+- id: haiyuu
+  word: 俳優[はいゆう]
+  meaning: actor
+  sentence: この{俳優[はいゆう]}、他[ほか]に何[なに]に出[で]てた？
+  translation: What else has this actor been in?
+  voice: male
+  sentence_accent: コノ ハイユウ ホカニ ナ＼ニニ デ＼テタ
+
+- id: kurushii
+  word: 苦[くる]しい
+  meaning: painful, hard to bear, hard to breathe
+  sentence: 走[はし]りすぎて息[いき]が{苦[くる]しい}。
+  translation: I ran so much I can hardly breathe.
+  voice: mature-male
+
+- id: yuuenchi
+  word: 遊園地[ゆうえんち]
+  meaning: amusement park
+  sentence: 子供[こども]たちと{遊園地[ゆうえんち]}に行[い]ってきた。
+  translation: I went to an amusement park with the kids.
+  voice: mature-male
+
+- id: tsuchi
+  word: 土[つち]
+  meaning: soil, dirt, earth
+  sentence: 靴[くつ]に{土[つち]}がついてるよ。
+  translation: You've got dirt on your shoes.
+  voice: mature-female
+
+- id: panku
+  word: パンク
+  type: suru
+  meaning: flat tire, puncture
+  sentence: 自転車[じてんしゃ]、{パンク}しちゃった。
+  translation: My bike got a flat tire.
+  voice: mature-female
+
+- id: otsumami
+  word: おつまみ
+  meaning: snack (to go with drinks)
+  sentence: 何[なに]か{おつまみ}ない？
+  translation: Is there anything to snack on with our drinks?
+  source: tatoeba:188136
+  voice: mature-male

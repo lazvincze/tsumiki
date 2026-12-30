@@ -1,0 +1,391 @@
+- id: tenpura
+  word: 天[てん]ぷら
+  meaning: tempura
+  sentence: "{天[てん]ぷら}が食[た]べたいな。"
+  translation: I feel like having tempura.
+  voice: female
+  sentence_accent: テンプラガタベタ＼イナ
+
+- id: hansode
+  word: 半袖[はんそで]
+  meaning: short sleeves
+  sentence: もう{半袖[はんそで]}でいいくらいだね。
+  translation: It's already warm enough for short sleeves.
+  voice: mature-male
+  sentence_note: "くらい after a phrase shows the degree: 半袖でいいくらい, \"to the point that short sleeves will do\"."
+
+- id: tokeru
+  word: 溶[と]ける
+  type: ichidan
+  meaning: to melt, to dissolve
+  sentence: アイス、{溶[と]けてる}よ！
+  translation: Your ice cream is melting!
+  voice: male
+
+- id: niwa
+  word: 庭[にわ]
+  meaning: garden, yard
+  sentence: "{庭[にわ]}に猫[ねこ]がいるよ。"
+  translation: There's a cat in the garden.
+  voice: mature-female
+
+- id: osananajimi
+  word: 幼[おさな]なじみ
+  meaning: childhood friend
+  sentence: あの人[ひと]、{幼[おさな]なじみ}なんだ。
+  translation: That's my childhood friend over there.
+  voice: mature-male
+
+- id: pen
+  word: ペン
+  meaning: pen
+  sentence: この{ペン}、誰[だれ]の？
+  translation: Whose pen is this?
+  voice: male
+
+- id: kogeru
+  word: 焦[こ]げる
+  type: ichidan
+  meaning: to burn (food), to get scorched
+  sentence: なんか{焦[こ]げてる}匂[にお]いしない？
+  translation: Doesn't it smell like something's burning?
+  voice: mature-male
+  sentence_accent: ナ＼ンカ コ＼ゲテル ニオ＼イ シナイ
+
+- id: ateru
+  word: 当[あ]てる
+  type: ichidan
+  meaning: to guess; to hit, to put against
+  sentence: 誰[だれ]が来[き]たか、{当[あ]てて}みて。
+  translation: Guess who's here.
+  source: tatoeba:120596
+  voice: female
+
+- id: eikyou
+  word: 影響[えいきょう]
+  type: suru
+  meaning: influence, effect
+  sentence: 友達[ともだち]の{影響[えいきょう]}で始[はじ]めたんだ。
+  translation: A friend got me into it.
+  voice: male
+
+- id: ataeru
+  word: 与[あた]える
+  type: ichidan
+  meaning: to give (an impression, an effect, a chance; formal)
+  sentence: 子供[こども]に悪[わる]い影響[えいきょう]を{与[あた]えそう}。
+  translation: It looks like it'd be a bad influence on kids.
+  voice: female
+
+- id: musubu
+  word: 結[むす]ぶ
+  type: godan
+  meaning: to tie
+  sentence: 髪[かみ]、後[うし]ろで{結[むす]んだら}？
+  translation: Why don't you tie your hair back?
+  voice: mature-female
+
+- id: kinenbi
+  word: 記念日[きねんび]
+  meaning: anniversary
+  sentence: 今日[きょう]、何[なん]の{記念日[きねんび]}か覚[おぼ]えてる？
+  translation: Do you remember what anniversary it is today?
+  voice: female
+
+- id: makkura
+  word: 真[ま]っ暗[くら]
+  type: na
+  meaning: pitch dark
+  sentence: 五時[ごじ]なのにもう{真[ま]っ暗[くら]}だね。
+  translation: It's only five and it's already pitch dark.
+  voice: mature-female
+
+- id: kamu
+  word: 噛[か]む
+  type: godan
+  meaning: to bite, to chew
+  sentence: よく{噛[か]んで}食[た]べてね。
+  translation: Chew your food well.
+  voice: mature-female
+
+- id: kawaku
+  word: 乾[かわ]く
+  type: godan
+  meaning: to dry, to get dry
+  sentence: 天気[てんき]いいから、すぐ{乾[かわ]く}よ。
+  translation: It's sunny, so it'll dry in no time.
+  voice: male
+
+- id: migigawa
+  word: 右側[みぎがわ]
+  meaning: right side
+  sentence: 駅[えき]を出[で]て{右側[みぎがわ]}にありますよ。
+  translation: It's on the right when you come out of the station.
+  voice: female
+
+- id: ginkou
+  word: 銀行[ぎんこう]
+  meaning: bank
+  sentence: この辺[へん]に{銀行[ぎんこう]}ありますか？
+  translation: Is there a bank around here?
+  voice: mature-female
+
+- id: kossori
+  word: こっそり
+  meaning: secretly, on the quiet
+  sentence: "{こっそり}教[おし]えてあげる。"
+  translation: I'll tell you in secret.
+  voice: mature-female
+  sentence_note: 〜てあげる means to do something for someone.
+
+- id: shoppai
+  word: しょっぱい
+  meaning: salty
+  sentence: このスープ、{しょっぱくない}？
+  translation: Isn't this soup salty?
+  source: tatoeba:9831568
+  voice: mature-male
+  sentence_accent: コノス＼ウプ ショッパ＼クナイ
+
+- id: tare
+  word: タレ
+  meaning: sauce (for dipping, grilled food)
+  sentence: "{タレ}をつけて食[た]べてね。"
+  translation: Dip it in the sauce before you eat it.
+  voice: female
+
+- id: yorimichi
+  word: 寄[よ]り道[みち]
+  type: suru
+  meaning: stopping off on the way
+  sentence: "{寄[よ]り道[みち]}しないで帰[かえ]ってきてね。"
+  translation: Come straight home, OK?
+  voice: mature-female
+  sentence_accent: ヨリミチシナ＼イデ カ＼エッテキテネ
+
+- id: bibiru
+  word: ビビる
+  type: godan
+  meaning: to get scared, to be startled (casual)
+  sentence: 急[きゅう]に出[で]てこないで。{ビビった}！
+  translation: Don't jump out like that! You scared me!
+  voice: male
+
+- id: deeto
+  word: デート
+  type: suru
+  meaning: date
+  sentence: 明日[あした]{デート}なんだ。どうしよう！
+  translation: I have a date tomorrow. What do I do?!
+  voice: female
+
+- id: kushami
+  word: くしゃみ
+  type: suru
+  meaning: sneeze
+  sentence: さっきから{くしゃみ}ばかりしてるね。
+  translation: You've been sneezing nonstop.
+  voice: male
+
+- id: taku
+  word: 炊[た]く
+  type: godan
+  meaning: to cook (rice)
+  sentence: ご飯[はん]、{炊[た]いて}おいたよ。
+  translation: I've cooked the rice.
+  voice: mature-male
+  sentence_accent: ゴ＼ハン タイテオイタ＼ヨ
+
+- id: chuumon
+  word: 注文[ちゅうもん]
+  type: suru
+  meaning: order (in a restaurant or shop)
+  sentence: もう{注文[ちゅうもん]}した？
+  translation: Have you ordered yet?
+  source: tatoeba:11046759
+  voice: male
+
+- id: reisei
+  word: 冷静[れいせい]
+  type: na
+  meaning: calm, level-headed
+  sentence: ちょっと{冷静[れいせい]}になろうよ。
+  translation: Let's calm down a bit.
+  voice: female
+
+- id: tsutomeru
+  word: 勤[つと]める
+  type: ichidan
+  meaning: to work for, to be employed at
+  sentence: 銀行[ぎんこう]に{勤[つと]めて}十年[じゅうねん]になります。
+  translation: I've been working at a bank for ten years.
+  voice: mature-male
+
+- id: suidou
+  word: 水道[すいどう]
+  meaning: water supply, tap
+  sentence: "{水道[すいどう]}の水[みず]、飲[の]めるよ。"
+  translation: You can drink the tap water.
+  voice: mature-female
+
+- id: douji
+  word: 同時[どうじ]
+  meaning: the same time, simultaneous
+  sentence: "{同時[どうじ]}に二[ふた]つはできないよ。"
+  translation: I can't do two things at the same time.
+  voice: female
+
+- id: nenmatsu
+  word: 年末[ねんまつ]
+  meaning: the end of the year
+  sentence: もう{年末[ねんまつ]}だね、早[はや]いなあ。
+  translation: It's the end of the year already. Time flies.
+  voice: mature-male
+
+- id: joushi
+  word: 上司[じょうし]
+  meaning: (one's) boss
+  sentence: "{上司[じょうし]}に怒[おこ]られた。"
+  translation: I got told off by my boss.
+  voice: female
+
+- id: buka
+  word: 部下[ぶか]
+  meaning: person working under you
+  sentence: "{部下[ぶか]}が三人[さんにん]います。"
+  translation: I have three people under me.
+  voice: mature-male
+
+- id: hakobu
+  word: 運[はこ]ぶ
+  type: godan
+  meaning: to carry, to transport
+  sentence: これ、二階[にかい]に{運[はこ]んで}くれる？
+  translation: Can you carry this up to the second floor?
+  voice: mature-female
+
+- id: kantoku
+  word: 監督[かんとく]
+  meaning: director (of a film); coach
+  sentence: この{監督[かんとく]}の映画[えいが]、全部[ぜんぶ]見[み]たよ。
+  translation: I've seen all of this director's films.
+  voice: male
+
+- id: fuufu
+  word: 夫婦[ふうふ]
+  meaning: married couple, husband and wife
+  sentence: あの{夫婦[ふうふ]}、仲[なか]がいいね。
+  translation: That couple gets along really well.
+  voice: mature-female
+
+- id: reshiito
+  word: レシート
+  meaning: receipt
+  sentence: あ、{レシート}ください。
+  translation: Oh, can I have the receipt, please?
+  voice: mature-male
+  note: A formal receipt for expenses is 領収書 (りょうしゅうしょ).
+
+- id: dokushin
+  word: 独身[どくしん]
+  meaning: single, unmarried
+  sentence: 彼[かれ]、まだ{独身[どくしん]}なの？
+  translation: Is he still single?
+  voice: mature-male
+
+- id: manzoku
+  word: 満足[まんぞく]
+  type: suru
+  meaning: satisfaction, being content
+  sentence: もう{満足[まんぞく]}した？
+  translation: Satisfied now?
+  voice: female
+
+- id: suna
+  word: 砂[すな]
+  meaning: sand
+  sentence: 靴[くつ]に{砂[すな]}入[はい]っちゃった。
+  translation: I got sand in my shoes.
+  voice: male
+
+- id: monku
+  word: 文句[もんく]
+  meaning: complaint
+  sentence: "{文句[もんく]}ばっかり言[い]わないで。"
+  translation: Stop complaining all the time.
+  source: tatoeba:10127644
+  voice: mature-male
+  sentence_note: ばっかり is the casual form of ばかり.
+
+- id: yosou
+  word: 予想[よそう]
+  type: suru
+  meaning: expectation, prediction
+  sentence: "{予想[よそう]}より高[たか]かった。"
+  translation: It was more expensive than I expected.
+  voice: mature-male
+
+- id: hitorikko
+  word: 一人[ひとり]っ子[こ]
+  meaning: only child
+  sentence: "{一人[ひとり]っ子[こ]}だから、兄弟[きょうだい]が欲[ほ]しかったなあ。"
+  translation: I'm an only child, so I really wanted siblings.
+  voice: mature-female
+
+- id: kansou
+  word: 乾燥[かんそう]
+  type: suru
+  meaning: dryness, being dry (air, skin)
+  sentence: 今日[きょう]は空気[くうき]が{乾燥[かんそう]}してるね。
+  translation: The air is dry today.
+  source: tatoeba:12091456
+  voice: male
+
+- id: rakkii
+  word: ラッキー
+  type: na
+  meaning: lucky
+  sentence: 見[み]つかって{ラッキー}だったね。
+  translation: You were lucky to find it.
+  source: tatoeba:9915320
+  voice: female
+
+- id: shiraga
+  word: 白髪[しらが]
+  meaning: gray hair, white hair
+  sentence: 見[み]て、{白髪[しらが]}があった！
+  translation: Look, I found a gray hair!
+  voice: male
+
+- id: yofukashi
+  word: 夜更[よふ]かし
+  type: suru
+  meaning: staying up late
+  sentence: "{夜更[よふ]かし}しないで早[はや]く寝[ね]なさい。"
+  translation: Don't stay up late, go to bed.
+  voice: mature-female
+  sentence_note: なさい after a verb stem is a firm order, mostly from parents and teachers.
+
+- id: rippa
+  word: 立派[りっぱ]
+  type: na
+  meaning: splendid, impressive, admirable; proper, full-fledged
+  sentence: もう{立派[りっぱ]}な大人[おとな]だよ。
+  translation: You're a proper adult now.
+  voice: mature-female
+
+- id: janken
+  word: じゃんけん
+  type: suru
+  meaning: rock-paper-scissors
+  sentence: "{じゃんけん}で決[き]めよう。"
+  translation: Let's decide with rock-paper-scissors.
+  voice: female
+
+- id: honne
+  word: 本音[ほんね]
+  meaning: what one really thinks
+  sentence: "{本音[ほんね]}を言[い]うと、行[い]きたくない。"
+  translation: To be honest, I don't want to go.
+  voice: mature-female
+  sentence_accent: ホンネオイウ＼ト イキタクナ＼イ

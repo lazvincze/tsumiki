@@ -1,0 +1,398 @@
+- id: purasu
+  word: プラス
+  meaning: plus, a gain
+  sentence: それは{プラス}になると思[おも]うよ。
+  translation: I think that'll be a plus.
+  voice: mature-male
+
+- id: gyuunyuu
+  word: 牛乳[ぎゅうにゅう]
+  meaning: milk
+  sentence: コーヒーに{牛乳[ぎゅうにゅう]}入[い]れる？
+  translation: Do you want milk in your coffee?
+  voice: female
+
+- id: shachou
+  word: 社長[しゃちょう]
+  meaning: company president
+  sentence: え、あの人[ひと]が{社長[しゃちょう]}なの？
+  translation: Wait, that's the company president?
+  voice: male
+
+- id: senmon
+  word: 専門[せんもん]
+  meaning: specialty, major
+  sentence: それ、{専門[せんもん]}じゃないからわからないな。
+  translation: That's not my field, so I don't know.
+  voice: female
+
+- id: douga
+  word: 動画[どうが]
+  meaning: video (online, on a phone)
+  sentence: この{動画[どうが]}、めっちゃ面白[おもしろ]いよ。
+  translation: This video is really funny.
+  voice: male
+
+- id: satsuei
+  word: 撮影[さつえい]
+  type: suru
+  meaning: filming, photographing
+  sentence: 何[なに]かの{撮影[さつえい]}かな。
+  translation: I wonder if they're filming something.
+  source: tatoeba:10987670
+  voice: female
+
+- id: houkoku
+  word: 報告[ほうこく]
+  type: suru
+  meaning: report
+  sentence: 結果[けっか]はすぐ{報告[ほうこく]}してください。
+  translation: Please report the results right away.
+  voice: female
+
+- id: insatsu
+  word: 印刷[いんさつ]
+  type: suru
+  meaning: printing
+  sentence: これ、{印刷[いんさつ]}してもらえる？
+  translation: Could you print this for me?
+  voice: mature-male
+
+- id: funiki
+  word: 雰囲気[ふんいき]
+  meaning: atmosphere, mood
+  sentence: いい{雰囲気[ふんいき]}の店[みせ]だね。
+  translation: This place has a nice atmosphere.
+  voice: male
+
+- id: hanareru
+  word: 離[はな]れる
+  type: ichidan
+  meaning: to be apart, to be away from
+  sentence: もう少[すこ]し{離[はな]れて}立[た]って。
+  translation: Stand a little farther away.
+  voice: mature-male
+
+- id: wazawaza
+  word: わざわざ
+  meaning: going out of one's way (to do something)
+  sentence: "{わざわざ}来[き]てくれてありがとう。"
+  translation: Thank you for coming all this way.
+  voice: female
+
+- id: naka-relationship
+  word: 仲[なか]
+  meaning: relationship (between people)
+  sentence: クラスに{仲[なか]}がいい人[ひと]いる？
+  translation: Is there anyone in your class you get along with?
+  source: tatoeba:3589670
+  voice: mature-male
+  sentence_note: 仲がいい means "to get along well".
+
+- id: naku
+  word: 泣[な]く
+  type: godan
+  meaning: to cry
+  sentence: なんで{泣[な]いてる}の？
+  translation: Why are you crying?
+  voice: female
+
+- id: muku
+  word: 向[む]く
+  type: godan
+  meaning: to face, to turn toward; to be suited to
+  sentence: こっち{向[む]いて}！
+  translation: Look this way!
+  voice: male
+
+- id: iken
+  word: 意見[いけん]
+  meaning: opinion
+  sentence: 私[わたし]も同[おな]じ{意見[いけん]}です。
+  translation: I'm of the same opinion.
+  source: tatoeba:1218591
+  voice: mature-female
+
+- id: katazukeru
+  word: 片付[かたづ]ける
+  type: ichidan
+  meaning: to tidy up, to put away
+  sentence: 早[はや]く部屋[へや]{片付[かたづ]けて}。
+  translation: Hurry up and tidy your room.
+  voice: mature-male
+
+- id: shokuji
+  word: 食事[しょくじ]
+  type: suru
+  meaning: meal, having a meal
+  sentence: 今度[こんど]、お{食事[しょくじ]}でもどうですか？
+  translation: Would you like to have a meal together sometime?
+  voice: female
+
+- id: subete
+  word: 全[すべ]て
+  meaning: all, everything (more formal)
+  sentence: この人[ひと]の本[ほん]は{全[すべ]て}読[よ]みました。
+  translation: I've read all of this person's books.
+  source: tatoeba:10508868
+  voice: mature-male
+
+- id: hantai
+  word: 反対[はんたい]
+  type: suru
+  meaning: opposite; opposition, being against
+  sentence: 駅[えき]はこの道[みち]の{反対[はんたい]}側[がわ]だよ。
+  translation: The station is on the opposite side of this street.
+  voice: mature-female
+
+- id: mushiro
+  word: むしろ
+  meaning: rather, if anything
+  sentence: "{むしろ}こっちの方[ほう]がいいよ。"
+  translation: If anything, this one's better.
+  voice: male
+
+- id: hoikuen
+  word: 保育園[ほいくえん]
+  meaning: daycare, nursery school
+  sentence: 今日[きょう]から{保育園[ほいくえん]}なんだ。
+  translation: My kid starts daycare today.
+  voice: mature-female
+
+- id: mechakucha
+  word: めちゃくちゃ
+  meaning: insanely, crazy; a mess (casual)
+  sentence: みんな、{めちゃくちゃ}喜[よろこ]んでたよ。
+  translation: Everyone was super happy.
+  source: tatoeba:10224920
+  voice: mature-male
+  note: Often shortened to めっちゃ or めちゃ.
+
+- id: nittei
+  word: 日程[にってい]
+  meaning: schedule, dates
+  sentence: はい、{日程[にってい]}は大丈夫[だいじょうぶ]です。
+  translation: Yes, those dates work for me.
+  voice: female
+
+- id: nenrei
+  word: 年齢[ねんれい]
+  meaning: age (more formal)
+  sentence: "{年齢[ねんれい]}は関係[かんけい]ないよ。"
+  translation: Age doesn't matter.
+  voice: mature-female
+
+- id: bai
+  word: 倍[ばい]
+  meaning: times, -fold; double
+  sentence: 値段[ねだん]が{倍[ばい]}になってる。
+  translation: The price has doubled.
+  voice: male
+
+- id: ippanteki
+  word: 一般的[いっぱんてき]
+  type: na
+  meaning: general, common
+  sentence: "{一般的[いっぱんてき]}にはそう言[い]うよね。"
+  translation: That's what people generally say.
+  voice: female
+
+- id: osaeru
+  word: 押[お]さえる
+  type: ichidan
+  meaning: to hold down, to keep down
+  sentence: ここ、{押[お]さえてて}くれる？
+  translation: Could you hold this down for me?
+  voice: mature-male
+
+- id: pointo
+  word: ポイント
+  meaning: point
+  sentence: "{ポイント}は三[みっ]つあります。"
+  translation: There are three points.
+  voice: mature-female
+  note: Also the points collected on a ポイントカード in shops.
+
+- id: keeki
+  word: ケーキ
+  meaning: cake
+  sentence: "{ケーキ}は用意[ようい]できた？"
+  translation: Is the cake ready?
+  source: tatoeba:8793935
+  voice: male
+  sentence_accent: ケ＼エキワ ヨ＼オイ デ＼キタ
+
+- id: sageru
+  word: 下[さ]げる
+  type: ichidan
+  meaning: to lower; to clear away (dishes)
+  sentence: お皿[さら]を{下[さ]げて}ください。
+  translation: Please take these dishes away.
+  source: tatoeba:9207349
+  voice: mature-female
+
+- id: ageru-raise
+  word: 上[あ]げる
+  type: ichidan
+  meaning: to raise, to lift; to turn up (sound, heat)
+  sentence: 音[おと]、もうちょっと{上[あ]げて}。
+  translation: Turn the sound up a bit.
+  voice: female
+  sentence_accent: オト モオチョ＼ット アゲテ
+  note: The same verb as あげる "to give", which is usually written in kana.
+
+- id: dakedo
+  word: だけど
+  meaning: but, though (casual, a bit softer than でも)
+  sentence: "{だけど}、もう遅[おそ]いよ。"
+  translation: But it's already late.
+  voice: mature-female
+
+- id: zannen
+  word: 残念[ざんねん]
+  type: na
+  meaning: unfortunate, disappointing, a shame
+  sentence: 来[こ]られなくて{残念[ざんねん]}だったね。
+  translation: It's a shame you couldn't come.
+  voice: mature-male
+
+- id: mitsukeru
+  word: 見[み]つける
+  type: ichidan
+  meaning: to find
+  sentence: 空[あ]いてる席[せき]{見[み]つけた}よ。
+  translation: I found an empty seat.
+  source: tatoeba:9162271
+  voice: female
+
+- id: taiou
+  word: 対応[たいおう]
+  type: suru
+  meaning: dealing with, handling, response
+  sentence: 本当[ほんとう]にこれ{対応[たいおう]}できるの？
+  translation: Are you sure you can handle this?
+  source: tatoeba:8754850
+  voice: mature-male
+
+- id: yoru-drop
+  word: 寄[よ]る
+  type: godan
+  meaning: to drop by; to come closer
+  sentence: 帰[かえ]りにスーパー{寄[よ]って}いい？
+  translation: Can we drop by the supermarket on the way back?
+  voice: mature-female
+  sentence_accent: カエリ＼ニ ス＼ウパア ヨッテイ＼イ
+
+- id: undou
+  word: 運動[うんどう]
+  type: suru
+  meaning: exercise; movement
+  sentence: 最近[さいきん]、全然[ぜんぜん]{運動[うんどう]}してない。
+  translation: I haven't been exercising at all lately.
+  voice: male
+
+- id: zehi
+  word: ぜひ
+  meaning: by all means, definitely, I'd love for you to
+  sentence: "{ぜひ}遊[あそ]びに来[き]てください。"
+  translation: Please do come and visit us.
+  voice: female
+
+- id: tesuto
+  word: テスト
+  type: suru
+  meaning: test
+  sentence: 今日[きょう]の{テスト}、難[むずか]しかったね。
+  translation: Today's test was hard, wasn't it?
+  voice: male
+
+- id: hisashiburi
+  word: 久[ひさ]しぶり
+  meaning: for the first time in a long time; long time no see
+  sentence: "{久[ひさ]しぶり}！元気[げんき]だった？"
+  translation: Long time no see! How have you been?
+  source: tatoeba:11513215
+  voice: female
+
+- id: koeru
+  word: 超[こ]える
+  type: ichidan
+  meaning: to go over, to exceed
+  sentence: 百人[ひゃくにん]は{超[こ]えてる}よ。
+  translation: There are more than a hundred people.
+  voice: mature-male
+  note: For crossing a mountain or a border it is written 越える.
+
+- id: juusu
+  word: ジュース
+  meaning: juice
+  sentence: "{ジュース}飲[の]む？"
+  translation: Do you want some juice?
+  source: tatoeba:6828238
+  voice: mature-female
+  note: Also used for soft drinks in general.
+
+- id: sushi
+  word: 寿司[すし]
+  meaning: sushi
+  sentence: 久[ひさ]しぶりにお{寿司[すし]}食[た]べたいな。
+  translation: I feel like sushi, it's been a while.
+  voice: male
+  sentence_accent: ヒサシブリニ オス＼シ タベタ＼イナ
+
+- id: sentaa
+  word: センター
+  meaning: center (facility)
+  sentence: "{センター}に電話[でんわ]して聞[き]いてみるね。"
+  translation: I'll call the center and ask.
+  voice: female
+
+- id: isha
+  word: 医者[いしゃ]
+  meaning: doctor
+  sentence: "{医者[いしゃ]}に行[い]った方[ほう]がいいよ。"
+  translation: You should see a doctor.
+  voice: mature-male
+  sentence_accent: イシャニ イッタホ＼オガ イ＼イヨ
+  note: お医者さん is the friendly, everyday way to say it.
+
+- id: kyuuri
+  word: きゅうり
+  meaning: cucumber
+  sentence: "{きゅうり}だけは食[た]べられない。"
+  translation: Cucumber is the one thing I can't eat.
+  voice: mature-female
+
+- id: sagaru
+  word: 下[さ]がる
+  type: godan
+  meaning: to go down; to step back
+  sentence: 少[すこ]し後[うし]ろに{下[さ]がって}。
+  translation: Move back a little.
+  source: tatoeba:11336721
+  voice: male
+
+- id: sagyou
+  word: 作業[さぎょう]
+  type: suru
+  meaning: work, task (hands-on)
+  sentence: その{作業[さぎょう]}はどれくらいで終[お]わりますか？
+  translation: How long will it take to finish the work?
+  source: tatoeba:10786029
+  voice: female
+  sentence_note: どれくらい and どのくらい mean "how long, how much".
+
+- id: jisho
+  word: 辞書[じしょ]
+  meaning: dictionary
+  sentence: "{辞書[じしょ]}で調[しら]べてみたら？"
+  translation: Why don't you look it up in a dictionary?
+  voice: mature-male
+
+- id: souji
+  word: 掃除[そうじ]
+  type: suru
+  meaning: cleaning
+  sentence: トイレはもう{掃除[そうじ]}したよ。
+  translation: I've already cleaned the toilet.
+  voice: mature-female

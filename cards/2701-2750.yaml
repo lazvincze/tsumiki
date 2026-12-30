@@ -1,0 +1,387 @@
+- id: aratamete
+  word: 改[あらた]めて
+  meaning: (once) again, another time (properly)
+  sentence: また{改[あらた]めて}電話[でんわ]しますね。
+  translation: I'll call you again another time.
+  source: tatoeba:9553030
+  voice: male
+
+- id: saboru
+  word: サボる
+  type: godan
+  meaning: to skip (class, work), to slack off
+  sentence: 昨日[きのう]、授業[じゅぎょう]{サボった}でしょ？
+  translation: You skipped class yesterday, didn't you?
+  voice: female
+
+- id: hade
+  word: 派手[はで]
+  type: na
+  meaning: flashy, showy
+  sentence: 髪[かみ]の色[いろ]、{派手[はで]}になったね。
+  translation: Your hair color's gotten pretty flashy.
+  voice: male
+
+- id: hiyasu
+  word: 冷[ひ]やす
+  type: godan
+  meaning: to chill, to cool (something)
+  sentence: ビール、{冷[ひ]やして}おいたよ。
+  translation: I put the beer in the fridge to chill.
+  voice: mature-female
+
+- id: sassoku
+  word: 早速[さっそく]
+  meaning: right away (without waiting)
+  sentence: "{早速[さっそく]}食[た]べてみよう！"
+  translation: Let's try it right away!
+  voice: mature-male
+
+- id: butsukaru
+  word: ぶつかる
+  type: godan
+  meaning: to bump into, to crash into
+  sentence: ドアに{ぶつかっちゃった}。
+  translation: I bumped into the door.
+  voice: male
+
+- id: taosu
+  word: 倒[たお]す
+  type: godan
+  meaning: to knock down, to defeat; to recline (a seat)
+  sentence: 席[せき]、{倒[たお]して}もいいですか？
+  translation: Is it okay if I recline my seat?
+  voice: female
+
+- id: mezamashi
+  word: 目覚[めざ]まし
+  meaning: alarm clock
+  sentence: "{目覚[めざ]まし}、六時[ろくじ]でいい？"
+  translation: Is six OK for the alarm?
+  voice: mature-male
+  accent: 2
+
+- id: izen
+  word: 以前[いぜん]
+  meaning: before, formerly (more formal than 前)
+  sentence: "{以前[いぜん]}、ここに住[す]んでました。"
+  translation: I used to live here.
+  voice: mature-female
+
+- id: wagamama
+  word: わがまま
+  type: na
+  meaning: selfish, demanding
+  sentence: もう、{わがまま}言[い]うなよ。
+  translation: Come on, don't be so demanding!
+  voice: male
+  accent: 3
+  sentence_accent: モ＼オ ワガマ＼マ イウ＼ナヨ
+  sentence_note: もう at the start shows annoyance here.
+
+- id: omoide
+  word: 思[おも]い出[で]
+  meaning: memory (of something one treasures)
+  sentence: いい{思[おも]い出[で]}になったね。
+  translation: That'll be a nice memory.
+  source: tatoeba:192907
+  voice: mature-male
+
+- id: omocha
+  word: おもちゃ
+  meaning: toy
+  sentence: "{おもちゃ}は片付[かたづ]けた？"
+  translation: Did you put your toys away?
+  voice: mature-female
+
+- id: uriba
+  word: 売[う]り場[ば]
+  meaning: section, counter (in a shop)
+  sentence: おもちゃ{売[う]り場[ば]}は何階[なんがい]ですか？
+  translation: What floor is the toy section on?
+  voice: female
+
+- id: tsuuchi
+  word: 通知[つうち]
+  type: suru
+  meaning: notification
+  sentence: "{通知[つうち]}がうるさいから切[き]った。"
+  translation: The notifications were annoying, so I turned them off.
+  voice: mature-female
+
+- id: kabocha
+  word: かぼちゃ
+  meaning: pumpkin, squash
+  sentence: "{かぼちゃ}の天[てん]ぷらが好[す]き。"
+  translation: I like pumpkin tempura.
+  voice: male
+
+- id: kanpeki
+  word: 完璧[かんぺき]
+  type: na
+  meaning: perfect
+  sentence: これで{完璧[かんぺき]}！
+  translation: Now it's perfect!
+  voice: female
+
+- id: yuuki
+  word: 勇気[ゆうき]
+  meaning: courage
+  sentence: 話[はな]しかける{勇気[ゆうき]}がない。
+  translation: I don't have the courage to talk to them.
+  voice: female
+
+- id: kichou
+  word: 貴重[きちょう]
+  type: na
+  meaning: valuable, precious (rare)
+  sentence: "{貴重[きちょう]}なお時間[じかん]、ありがとうございました。"
+  translation: Thank you for your valuable time.
+  voice: male
+  sentence_accent: キチョオナ オジカン アリ＼ガトオ ゴザイマ＼シタ
+
+- id: kame
+  word: カメ
+  meaning: turtle, tortoise
+  sentence: この{カメ}、何歳[なんさい]なの？
+  translation: How old is this turtle?
+  voice: male
+
+- id: guuzen
+  word: 偶然[ぐうぜん]
+  meaning: by chance; coincidence
+  sentence: え、{偶然[ぐうぜん]}だね！
+  translation: Oh, what a coincidence!
+  voice: mature-male
+
+- id: goukaku
+  word: 合格[ごうかく]
+  type: suru
+  meaning: passing (an exam) (more formal than 受かる)
+  sentence: "{合格[ごうかく]}したら何[なに]が欲[ほ]しい？"
+  translation: What do you want if you pass?
+  voice: mature-female
+
+- id: haba
+  word: 幅[はば]
+  meaning: width
+  sentence: ドアの{幅[はば]}、測[はか]っといて。
+  translation: Measure the width of the door.
+  voice: female
+  sentence_accent: ド＼アノ ハバ ハカ＼ットイテ
+
+- id: shuuden
+  word: 終電[しゅうでん]
+  meaning: the last train
+  sentence: "{終電[しゅうでん]}、間[ま]に合[あ]うかな。"
+  translation: I wonder if I'll make the last train.
+  voice: male
+
+- id: soko-bottom
+  word: 底[そこ]
+  meaning: bottom (of a container, the sea)
+  sentence: カバンの{底[そこ]}に入[はい]ってた。
+  translation: It was at the bottom of my bag.
+  voice: female
+
+- id: sumou
+  word: 相撲[すもう]
+  meaning: sumo
+  sentence: おじいちゃん、また{相撲[すもう]}見[み]てる。
+  translation: Grandpa's watching sumo again.
+  voice: female
+
+- id: doku
+  word: どく
+  type: godan
+  meaning: to get out of the way, to move aside
+  sentence: ちょっと{どいて}。
+  translation: Move out of the way for a second.
+  voice: mature-male
+  note: どいて is blunt, so only say it to family and friends. To strangers, say すみません、通ります.
+
+- id: inoru
+  word: 祈[いの]る
+  type: godan
+  meaning: to pray, to hope
+  sentence: うまくいくように{祈[いの]ってる}。
+  translation: I'll keep my fingers crossed for you.
+  voice: male
+  sentence_note: 〜ように祈る means "to pray that" or "to hope that".
+
+- id: kyouju
+  word: 教授[きょうじゅ]
+  meaning: professor
+  sentence: あの{教授[きょうじゅ]}の話[はなし]、長[なが]いよね。
+  translation: That professor really goes on and on.
+  voice: male
+
+- id: shufu
+  word: 主婦[しゅふ]
+  meaning: housewife
+  sentence: "{主婦[しゅふ]}だって忙[いそが]しいんだから。"
+  translation: Housewives are busy too, you know.
+  voice: mature-female
+  sentence_note: "Here だって is a casual way to say も, \"too\". んだから at the end stresses something the listener should know: \"you know\"."
+
+- id: hitorigoto
+  word: 独[ひと]り言[ごと]
+  meaning: talking to oneself
+  sentence: ごめん、{独[ひと]り言[ごと]}。気[き]にしないで。
+  translation: Sorry, just talking to myself. Never mind me.
+  voice: male
+
+- id: kechappu
+  word: ケチャップ
+  meaning: ketchup
+  sentence: ポテトに{ケチャップ}つける？
+  translation: Do you want ketchup on your fries?
+  voice: male
+
+- id: famiresu
+  word: ファミレス
+  meaning: family restaurant (inexpensive chain)
+  sentence: "{ファミレス}で宿題[しゅくだい]しようよ。"
+  translation: Let's do our homework at a family restaurant.
+  voice: female
+  note: Short for ファミリーレストラン.
+
+- id: dokusho
+  word: 読書[どくしょ]
+  type: suru
+  meaning: reading (books)
+  sentence: 最近[さいきん]、{読書[どくしょ]}してないなあ。
+  translation: I haven't been reading lately.
+  voice: female
+
+- id: iiwake
+  word: 言[い]い訳[わけ]
+  type: suru
+  meaning: excuse
+  sentence: "{言[い]い訳[わけ]}は聞[き]きたくない。"
+  translation: I don't want to hear any excuses.
+  voice: mature-female
+  sentence_accent: イイワケワ キキタクナ＼イ
+
+- id: ukkari
+  word: うっかり
+  type: suru
+  meaning: carelessly, by mistake; (with する) to forget, to not pay attention
+  sentence: ごめん、{うっかり}してた。
+  translation: Sorry, it slipped my mind.
+  voice: mature-male
+
+- id: iwa
+  word: 岩[いわ]
+  meaning: rock, boulder
+  sentence: あの{岩[いわ]}まで泳[およ]ごう。
+  translation: Let's swim to that rock.
+  voice: mature-female
+  sentence_accent: アノ イワ＼マデ オヨゴ＼オ
+
+- id: kusaru
+  word: 腐[くさ]る
+  type: godan
+  meaning: to go bad, to rot
+  sentence: これ、{腐[くさ]ってない}？変[へん]な匂[にお]いする。
+  translation: Hasn't this gone bad? It smells funny.
+  voice: mature-female
+
+- id: shoumikigen
+  word: 賞味期限[しょうみきげん]
+  meaning: best-before date
+  sentence: この牛乳[ぎゅうにゅう]、{賞味[しょうみ]期限[きげん]}切[き]れてるよ。
+  translation: This milk is past its best-before date.
+  voice: male
+
+- id: senjitsu
+  word: 先日[せんじつ]
+  meaning: the other day (polite)
+  sentence: "{先日[せんじつ]}はありがとうございました。"
+  translation: Thank you for the other day.
+  voice: female
+
+- id: nakanaori
+  word: 仲直[なかなお]り
+  type: suru
+  meaning: making up (after a fight)
+  sentence: もう{仲直[なかなお]り}したの？
+  translation: Have you two made up already?
+  voice: mature-female
+
+- id: hotto
+  word: ほっと
+  type: suru
+  meaning: relieved (as the tension goes away)
+  sentence: 間[ま]に合[あ]った！{ほっと}した。
+  translation: I made it! What a relief.
+  voice: mature-female
+
+- id: urikire
+  word: 売[う]り切[き]れ
+  meaning: sold out
+  sentence: もう{売[う]り切[き]れ}だって。残念[ざんねん]。
+  translation: They say it's sold out already. Too bad.
+  voice: mature-female
+
+- id: ganko
+  word: 頑固[がんこ]
+  type: na
+  meaning: stubborn
+  sentence: 父[ちち]は{頑固[がんこ]}なんですよ。
+  translation: My father is stubborn.
+  voice: mature-male
+
+- id: borantia
+  word: ボランティア
+  type: suru
+  meaning: volunteer work, volunteer
+  sentence: 週末[しゅうまつ]は{ボランティア}をしてます。
+  translation: I volunteer on weekends.
+  voice: female
+
+- id: taikutsu
+  word: 退屈[たいくつ]
+  type: na
+  meaning: boring; bored (a bit more formal than つまらない)
+  sentence: 家[いえ]にいても{退屈[たいくつ]}だな。
+  translation: It's boring at home.
+  voice: mature-male
+
+- id: kashu
+  word: 歌手[かしゅ]
+  meaning: singer
+  sentence: この{歌手[かしゅ]}、最近[さいきん]人気[にんき]だよね。
+  translation: This singer is really popular lately, right?
+  voice: female
+
+- id: akogareru
+  word: 憧[あこが]れる
+  type: ichidan
+  meaning: to admire, to dream of being like
+  sentence: 子供[こども]の頃[ころ]、歌手[かしゅ]に{憧[あこが]れてた}。
+  translation: As a kid, I dreamed of being a singer.
+  voice: male
+
+- id: sasu-umbrella
+  word: さす
+  type: godan
+  meaning: to put up (an umbrella)
+  sentence: 傘[かさ]{ささない}の？濡[ぬ]れるよ。
+  translation: Aren't you putting up your umbrella? You'll get wet.
+  voice: mature-male
+
+- id: nagameru
+  word: 眺[なが]める
+  type: ichidan
+  meaning: to gaze at
+  sentence: 海[うみ]をずっと{眺[なが]めてた}。
+  translation: I just sat gazing at the sea.
+  voice: male
+
+- id: shokki
+  word: 食器[しょっき]
+  meaning: dishes, tableware
+  sentence: "{食器[しょっき]}、足[た]りるかな。"
+  translation: I wonder if we have enough dishes.
+  voice: mature-female

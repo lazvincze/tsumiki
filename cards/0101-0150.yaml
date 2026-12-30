@@ -1,0 +1,412 @@
+- id: kyuu
+  word: 九[きゅう]
+  meaning: nine
+  sentence: みんなで{九人[きゅうにん]}だよ。
+  translation: There are nine of us in all.
+  voice: female
+  note: Usually きゅう, but く in 九時 and 九月 (くがつ).
+
+- id: sensei
+  word: 先生[せんせい]
+  meaning: teacher; doctor (as a form of address)
+  sentence: "{先生[せんせい]}、どう思[おも]いますか？"
+  translation: What do you think, doctor?
+  source: tatoeba:11633873
+  voice: mature-male
+
+- id: ee
+  word: ええ
+  meaning: yes (soft, polite)
+  sentence: "{ええ}、そうですよ。"
+  translation: Yes, that's right.
+  voice: female
+  sentence_accent: エ＼エ ソ＼オデスヨ
+
+- id: uchi
+  word: うち
+  meaning: my place, home; my family, we
+  sentence: 今[いま]から{うち}に来[く]る？
+  translation: Do you want to come over to my place now?
+  voice: female
+  note: Also written 家, but that is usually read いえ.
+
+- id: hajimemashite
+  word: はじめまして
+  meaning: nice to meet you (at a first meeting)
+  sentence: "{はじめまして}、トムです。"
+  translation: Nice to meet you, I'm Tom.
+  voice: mature-male
+  note: Often written 初めまして.
+
+- id: jikan
+  word: 時間[じかん]
+  meaning: time; hour
+  sentence: 今[いま]はそんな{時間[じかん]}ないよ。
+  translation: I've got no time for that now.
+  source: tatoeba:11256086
+  voice: male
+
+- id: naruhodo
+  word: なるほど
+  meaning: I see, that makes sense
+  sentence: "{なるほど}ね。そういうことか。"
+  translation: I see. So that's what it is.
+  voice: mature-female
+  sentence_note: か at the end is not a question here. It shows that you have just understood something.
+
+- id: juu
+  word: 十[じゅう]
+  meaning: ten
+  sentence: "{十人[じゅうにん]}も来[き]たの？"
+  translation: Ten people came?
+  voice: male
+  note: "Numbers up to 99 are built from 1–10: 十一 (11), 二十 (20), 二十一 (21)."
+  sentence_note: "も after a number shows that it is surprisingly many: \"as many as ten people\"."
+
+- id: jaane
+  word: じゃあね
+  meaning: bye, see you (casual)
+  sentence: 私[わたし]、こっちだから。{じゃあね}！
+  translation: I'm going this way. Bye!
+  voice: female
+  note: またね is another casual way to say it.
+  sentence_note: から at the end gives a reason and leaves the rest unsaid.
+
+- id: yoroshikuonegaishimasu-yoroshiku
+  word: よろしくお願[ねが]いします
+  meaning: nice to meet you; thank you in advance
+  sentence: トムです。{よろしくお願[ねが]いします}。
+  translation: I'm Tom. Nice to meet you.
+  voice: mature-male
+  note: Said when meeting someone, asking a favor or starting to work together. Friends just say よろしく.
+
+- id: ki
+  word: 気[き]
+  meaning: feeling, mind, mood (used in many phrases)
+  sentence: 今[いま]は食[た]べる{気[き]}がしないな。
+  translation: I don't feel like eating now.
+  voice: male
+  sentence_accent: イ＼マワ タベ＼ルキガシナイナ
+  sentence_note: な or なあ at the end shows that you are thinking aloud.
+
+- id: han-half
+  word: 半[はん]
+  meaning: half past; half
+  sentence: もう三時[さんじ]{半[はん]}だよ。
+  translation: It's already half past three.
+  voice: mature-female
+  note: "Also added to other amounts: 一時間半 (an hour and a half). On its own, half of something is 半分 (はんぶん)."
+
+- id: amari
+  word: あまり
+  meaning: (not) very, (not) much
+  sentence: "{あまり}時間[じかん]ないんだよね。"
+  translation: I don't have much time.
+  voice: mature-female
+  note: Used with a negative. Often あんまり when speaking.
+  sentence_note: よね combines よ and ね. It checks that the listener agrees or, as here, tells them something in a softer way.
+
+- id: kyou
+  word: 今日[きょう]
+  meaning: today
+  sentence: "{今日[きょう]}はここまでにしよう。"
+  translation: Let's call it a day.
+  source: tatoeba:4260187
+  voice: mature-male
+  sentence_note: "しよう is the \"let's\" form of する. 〜にする means \"to decide on, to make it\". Literally: \"Let's make it up to here for today.\""
+
+- id: zenbu
+  word: 全部[ぜんぶ]
+  meaning: all, everything
+  sentence: あれ{全部[ぜんぶ]}本当[ほんとう]だったの？
+  translation: Was all of that true?
+  source: tatoeba:8728679
+  voice: female
+
+- id: naka
+  word: 中[なか]
+  meaning: inside, middle
+  sentence: これ、{中[なか]}に何[なに]が入[はい]ってるの？
+  translation: What's inside this?
+  voice: mature-male
+
+- id: mata
+  word: また
+  meaning: again; also
+  sentence: じゃあ、{また}あとで。
+  translation: Well, see you later.
+  source: tatoeba:9699354
+  voice: female
+
+- id: betsu
+  word: 別[べつ]
+  meaning: different, separate, another
+  sentence: それなら話[はなし]は{別[べつ]}だよ。
+  translation: In that case, it's a different story.
+  source: tatoeba:205710
+  voice: mature-male
+  note: 別の before a noun.
+  sentence_note: "なら after a word means \"if it is …\": それなら, \"in that case\"."
+
+- id: dasu
+  word: 出[だ]す
+  type: godan
+  meaning: to take out, to put out; to hand in
+  sentence: 中[なか]の物[もの]を全部[ぜんぶ]{出[だ]して}。
+  translation: Take everything out of it.
+  voice: female
+
+- id: asoko
+  word: あそこ
+  meaning: over there, that place
+  sentence: 先生[せんせい]は{あそこ}にいるよ。
+  translation: The teacher is over there.
+  source: tatoeba:11052427
+  voice: male
+
+- id: futsuu
+  word: 普通[ふつう]
+  meaning: normal, usual; normally
+  sentence: ううん、これが{普通[ふつう]}だよ。
+  translation: No, this is normal.
+  voice: mature-male
+
+- id: hi
+  word: 日[ひ]
+  meaning: day; sun
+  sentence: その{日[ひ]}は時間[じかん]がないんです。
+  translation: I don't have time that day.
+  voice: male
+  sentence_accent: ソノヒ＼ワ ジカンガナ＼インデス
+
+- id: yoku
+  word: よく
+  meaning: often; well
+  sentence: ここには{よく}来[く]るの？
+  translation: Do you come here often?
+  voice: mature-female
+
+- id: dare
+  word: 誰[だれ]
+  meaning: who
+  sentence: "{誰[だれ]}が書[か]いたか知[し]ってる？"
+  translation: Do you know who wrote it?
+  source: tatoeba:10673588
+  voice: male
+
+- id: arigatou
+  word: ありがとう
+  meaning: thank you
+  sentence: 今日[きょう]は来[き]てくれて{ありがとう}。
+  translation: Thank you for coming today.
+  source: tatoeba:8619684
+  voice: mature-female
+  note: The polite form is ありがとうございます.
+
+- id: itsu
+  word: いつ
+  meaning: when
+  sentence: "{いつ}がいい？"
+  translation: When's good for you?
+  voice: mature-male
+
+- id: daremo
+  word: 誰[だれ]も
+  meaning: nobody (with a negative)
+  sentence: "{誰[だれ]も}いないの？"
+  translation: Is nobody there?
+  voice: male
+  accent: 0
+
+- id: kaeru
+  word: 帰[かえ]る
+  type: godan
+  meaning: to go home, to go back
+  sentence: もう{帰[かえ]る}の？
+  translation: Are you leaving already?
+  voice: mature-female
+
+- id: ko
+  word: 子[こ]
+  meaning: child, kid
+  sentence: 今日[きょう]はいい{子[こ]}にしてた？
+  translation: Were you good today?
+  source: tatoeba:9941495
+  voice: mature-male
+  sentence_accent: キョ＼オワ イ＼イコニ シテ＼タ
+  note: Usually has a word before it, as in いい子 or うちの子.
+
+- id: sorede
+  word: それで
+  meaning: so, and then; because of that
+  sentence: "{それで}、どうなったの？"
+  translation: So, what happened in the end?
+  voice: female
+
+- id: suki
+  word: 好[す]き
+  type: na
+  meaning: liked, favorite; to like
+  sentence: "{好[す]き}なことしていいよ。"
+  translation: You can do whatever you like.
+  source: tatoeba:11069514
+  voice: male
+  sentence_accent: スキ＼ナコト シテイ＼イヨ
+
+- id: ichiban
+  word: 一番[いちばん]
+  meaning: the most; number one, best
+  sentence: これが{一番[いちばん]}いいんだよ。
+  translation: This is the best one.
+  source: tatoeba:9254965
+  voice: female
+
+- id: tashika
+  word: 確[たし]か
+  type: na
+  meaning: sure, certain; (確かに) that's true, indeed
+  sentence: "{確[たし]かに}そうだね。"
+  translation: That's true, actually.
+  voice: male
+  sentence_accent: タ＼シカニ ソ＼オダネ
+  note: 確か without に at the start of a sentence means "if I remember right".
+
+- id: issho
+  word: 一緒[いっしょ]
+  meaning: together
+  sentence: これ、{一緒[いっしょ]}に見[み]ない？
+  translation: Want to watch this together?
+  voice: mature-female
+
+- id: dokoka
+  word: どこか
+  meaning: somewhere
+  sentence: "{どこか}に行[い]きたいな。"
+  translation: I want to go somewhere.
+  voice: mature-female
+  note: Often said as どっか in casual speech.
+
+- id: nanika
+  word: 何[なに]か
+  meaning: something, anything
+  sentence: "{何[なに]か}買[か]いたい物[もの]ある？"
+  translation: Is there anything you want to buy?
+  source: tatoeba:3859221
+  voice: male
+
+- id: matsu
+  word: 待[ま]つ
+  type: godan
+  meaning: to wait
+  sentence: ここでちょっと{待[ま]ってて}。
+  translation: Stay here and wait a bit.
+  source: tatoeba:10654635
+  voice: mature-female
+
+- id: omatase
+  word: お待[ま]たせ
+  meaning: sorry to keep you waiting (casual)
+  sentence: "{お待[ま]たせ}！行[い]こう！"
+  translation: Sorry to keep you waiting! Let's go!
+  voice: male
+  accent: 0
+  note: The polite form is お待たせしました, which staff also say when they bring your order.
+  sentence_note: "行こう is the \"let's\" form of 行く. Verbs like 食べる take よう: 食べよう. With か it asks \"shall we …?\" or \"shall I …?\""
+
+- id: iya-unpleasant
+  word: 嫌[いや]
+  type: na
+  meaning: unpleasant; don't want to
+  sentence: "{嫌[いや]}だ、行[い]きたくない。"
+  translation: No, I don't want to go.
+  voice: male
+  sentence_accent: イヤ＼ダ イキタクナ＼イ
+  note: 嫌だ is often shortened to やだ when speaking.
+
+- id: boku
+  word: 僕[ぼく]
+  meaning: I, me (male, softer than 俺)
+  sentence: "{僕[ぼく]}も一緒[いっしょ]に行[い]っていい？"
+  translation: Can I come with you too?
+  voice: male
+  sentence_accent: ボ＼クモ イッショニ イッテイ＼イ
+
+- id: fuun
+  word: ふーん
+  meaning: hm, I see (can sound uninterested)
+  sentence: "{ふーん}、それでどうなったの？"
+  translation: Hm, and then what happened?
+  voice: male
+
+- id: kangaeru
+  word: 考[かんが]える
+  type: ichidan
+  meaning: to think about, to consider
+  sentence: そのことはもう{考[かんが]えたくない}。
+  translation: I don't want to think about that anymore.
+  source: tatoeba:12091480
+  voice: female
+  sentence_accent: ソノコ＼トワ モ＼オ カンガエタ＼クナイ
+
+- id: oku
+  word: 置[お]く
+  type: godan
+  meaning: to put, to place
+  sentence: 好[す]きなところに{置[お]いて}。
+  translation: Put it where you like.
+  source: tatoeba:9811883
+  voice: female
+
+- id: ageru
+  word: あげる
+  type: ichidan
+  meaning: to give (to someone else)
+  sentence: 誰[だれ]に{あげた}の？
+  translation: Who did you give it to?
+  source: tatoeba:10833047
+  voice: mature-male
+  sentence_accent: ダ＼レニ アゲタノ
+
+- id: chanto
+  word: ちゃんと
+  meaning: properly, the way it should be
+  sentence: "{ちゃんと}食[た]べてる？"
+  translation: Are you eating properly?
+  voice: mature-female
+
+- id: etto
+  word: えっと
+  meaning: um, let me see (filler)
+  sentence: "{えっと}、ちょっと待[ま]って。"
+  translation: Um, wait a second.
+  voice: mature-male
+
+- id: kudasai
+  word: ください
+  meaning: please give me; please (do something)
+  sentence: これ{ください}。
+  translation: Can I have this one, please?
+  voice: male
+  note: "After a -て form it is a polite request: 見てください (please look)."
+
+- id: hitotsu
+  word: 一[ひと]つ
+  meaning: one (thing)
+  sentence: それ、{一[ひと]つ}ください。
+  translation: One of those, please.
+  voice: female
+  note: The numbers with つ count things in general, from one to nine.
+
+- id: zutto
+  word: ずっと
+  meaning: for a long time, all the time; much (more)
+  sentence: "{ずっと}ここにいたの？"
+  translation: Were you here the whole time?
+  voice: mature-male
+
+- id: ue
+  word: 上[うえ]
+  meaning: up, above, top
+  sentence: "{上[うえ]}に何[なに]かあるよ。"
+  translation: There's something up there.
+  voice: female

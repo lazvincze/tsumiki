@@ -1,0 +1,385 @@
+- id: ikioi
+  word: 勢[いきお]い
+  meaning: momentum, force; impulse
+  sentence: "{勢[いきお]い}で買[か]っちゃった。"
+  translation: I bought it on impulse.
+  voice: mature-male
+
+- id: okoru-happen
+  word: 起[お]こる
+  type: godan
+  meaning: to happen, to occur
+  sentence: 何[なに]が{起[お]こる}かわからないからね。
+  translation: You never know what might happen.
+  voice: mature-female
+
+- id: oyogu
+  word: 泳[およ]ぐ
+  type: godan
+  meaning: to swim
+  sentence: 海[うみ]で{泳[およ]ぎたい}な。
+  translation: I want to swim in the sea.
+  voice: male
+  sentence_accent: ウ＼ミデ オヨギタ＼イナ
+
+- id: kagiru
+  word: 限[かぎ]る
+  type: godan
+  meaning: to be limited to
+  sentence: そうとは{限[かぎ]らない}よ。
+  translation: That's not always the case.
+  source: tatoeba:178953
+  voice: female
+  sentence_note: …とは限らない means "it is not necessarily …".
+
+- id: gamen
+  word: 画面[がめん]
+  meaning: screen (phone, TV, computer)
+  sentence: "{画面[がめん]}が暗[くら]くて見[み]えない。"
+  translation: The screen's too dark to see.
+  voice: mature-male
+
+- id: kitai
+  word: 期待[きたい]
+  type: suru
+  meaning: expectation, hope
+  sentence: あまり{期待[きたい]}しないで。
+  translation: Don't get your hopes up.
+  voice: female
+
+- id: miokuru
+  word: 見送[みおく]る
+  type: godan
+  meaning: to see (someone) off
+  sentence: "{見送[みおく]らなくて}いいよ。ここで大丈夫[だいじょうぶ]。"
+  translation: You don't have to see me off. Here is fine.
+  voice: male
+
+- id: kenka
+  word: 喧嘩[けんか]
+  type: suru
+  meaning: fight, quarrel
+  sentence: "{喧嘩[けんか]}はやめて！"
+  translation: Stop fighting!
+  source: tatoeba:175417
+  voice: male
+  sentence_accent: ケンカワヤメテ
+
+- id: naguru
+  word: 殴[なぐ]る
+  type: godan
+  meaning: to punch, to hit (a person)
+  sentence: 喧嘩[けんか]しても、{殴[なぐ]っちゃ}ダメだよ。
+  translation: Even if you're having an argument, you mustn't hit anyone.
+  voice: mature-female
+
+- id: koshou
+  word: 胡椒[こしょう]
+  meaning: pepper (spice)
+  sentence: "{胡椒[こしょう]}が効[き]いてて美味[おい]しい！"
+  translation: The pepper gives it a nice kick!
+  voice: female
+
+- id: seikaku
+  word: 性格[せいかく]
+  meaning: personality, character
+  sentence: あの二人[ふたり]、{性格[せいかく]}は全然[ぜんぜん]違[ちが]うね。
+  translation: Those two have completely different personalities.
+  voice: mature-male
+
+- id: haka
+  word: 墓[はか]
+  meaning: grave
+  sentence: おじいちゃんのお{墓[はか]}に行[い]ってきた。
+  translation: I visited Grandpa's grave.
+  voice: female
+
+- id: neage
+  word: 値上[ねあ]げ
+  type: suru
+  meaning: price increase
+  sentence: また{値上[ねあ]げ}？嫌[いや]だなあ。
+  translation: Prices are going up again? Ugh.
+  voice: male
+
+- id: basutei
+  word: バス停[てい]
+  meaning: bus stop
+  sentence: "{バス停[てい]}まで一緒[いっしょ]に行[い]くよ。"
+  translation: I'll walk you to the bus stop.
+  voice: mature-female
+
+- id: hamu
+  word: ハム
+  meaning: ham
+  sentence: "{ハム}、もう一枚[いちまい]食[た]べていい？"
+  translation: Can I have another slice of ham?
+  voice: male
+  sentence_accent: ハ＼ム モオイチ＼マイ タ＼ベテ イ＼イ
+
+- id: tasukeru
+  word: 助[たす]ける
+  type: ichidan
+  meaning: to save, to rescue, to help (someone in trouble)
+  sentence: 誰[だれ]か{助[たす]けて}！
+  translation: Somebody help me!
+  voice: female
+
+- id: tatemono
+  word: 建物[たてもの]
+  meaning: building
+  sentence: かなり古[ふる]い{建物[たてもの]}だね。
+  translation: It's quite an old building.
+  source: tatoeba:11582487
+  voice: mature-male
+
+- id: tateru-build
+  word: 建[た]てる
+  type: ichidan
+  meaning: to build (a house, a building)
+  sentence: 来年[らいねん]、家[いえ]を{建[た]てる}んです。
+  translation: We're building a house next year.
+  voice: mature-female
+
+- id: yokei
+  word: 余計[よけい]
+  type: na
+  meaning: unnecessary, uncalled for; all the more
+  sentence: "{余計[よけい]}なこと言[い]わないでよ。"
+  translation: Don't go saying unnecessary things.
+  voice: mature-female
+
+- id: uketsuke
+  word: 受付[うけつけ]
+  meaning: reception desk; accepting applications
+  sentence: "{受付[うけつけ]}で聞[き]いてみて。"
+  translation: Ask at the reception desk.
+  voice: female
+
+- id: osoroshii
+  word: 恐[おそ]ろしい
+  meaning: terrible, terrifying
+  sentence: 考[かんが]えるだけで{恐[おそ]ろしい}。
+  translation: It's terrifying just to think about.
+  voice: mature-male
+
+- id: kaidan
+  word: 階段[かいだん]
+  meaning: stairs
+  sentence: "{階段[かいだん]}、気[き]をつけてね。"
+  translation: Be careful on the stairs.
+  voice: female
+
+- id: posutaa
+  word: ポスター
+  meaning: poster
+  sentence: この{ポスター}、かっこいいね。
+  translation: This poster is cool.
+  voice: mature-female
+
+- id: kibun
+  word: 気分[きぶん]
+  meaning: mood, how one feels
+  sentence: 今日[きょう]は{気分[きぶん]}がいいな。
+  translation: I feel good today.
+  voice: male
+
+- id: kouhai
+  word: 後輩[こうはい]
+  meaning: junior (younger student or colleague)
+  sentence: あの子[こ]は大学[だいがく]の{後輩[こうはい]}だよ。
+  translation: She was a few years below me in college.
+  voice: male
+
+- id: sanpo
+  word: 散歩[さんぽ]
+  type: suru
+  meaning: walk, stroll
+  sentence: 犬[いぬ]の{散歩[さんぽ]}に行[い]ってくる。
+  translation: I'm going to take the dog for a walk.
+  voice: mature-female
+
+- id: shusshin
+  word: 出身[しゅっしん]
+  meaning: the place one comes from
+  sentence: ご{出身[しゅっしん]}はどちらですか？
+  translation: Where are you from?
+  voice: male
+
+- id: soujiki
+  word: 掃除機[そうじき]
+  meaning: vacuum cleaner
+  sentence: 朝[あさ]から{掃除機[そうじき]}かけないでよ。
+  translation: Don't vacuum first thing in the morning.
+  voice: mature-female
+  sentence_note: 掃除機をかける means "to vacuum".
+
+- id: jiken
+  word: 事件[じけん]
+  meaning: incident, (criminal) case
+  sentence: 昨日[きのう]の{事件[じけん]}、ニュースで見[み]た？
+  translation: Did you see yesterday's incident on the news?
+  voice: female
+
+- id: suupu
+  word: スープ
+  meaning: soup
+  sentence: "{スープ}、温[あたた]めようか？"
+  translation: Shall I heat up the soup?
+  source: tatoeba:11369516
+  voice: mature-female
+  sentence_accent: ス＼ウプ アタタメヨ＼オカ
+
+- id: obake
+  word: お化[ば]け
+  meaning: ghost, monster
+  sentence: "{お化[ば]け}なんていないよ。"
+  translation: There's no such thing as ghosts.
+  voice: male
+  sentence_note: "なんて after a noun plays it down: \"such a thing as\"."
+
+- id: tsukkomu
+  word: 突[つ]っ込[こ]む
+  type: godan
+  meaning: to point out (something odd), to butt in; to thrust into
+  sentence: そこは{突[つ]っ込[こ]まないで}よ。
+  translation: Don't call me out on that.
+  voice: mature-female
+  note: In comedy, ツッコミ is the partner who points out the other one's silly remarks.
+
+- id: kossetsu
+  word: 骨折[こっせつ]
+  type: suru
+  meaning: broken bone
+  sentence: 足[あし]、{骨折[こっせつ]}してるって言[い]われた。
+  translation: They told me my foot is broken.
+  voice: male
+
+- id: tsuneni
+  word: 常[つね]に
+  meaning: always, at all times (more formal than いつも)
+  sentence: スマホは{常[つね]に}持[も]っててね。
+  translation: Keep your phone on you at all times.
+  voice: mature-male
+
+- id: ehon
+  word: 絵本[えほん]
+  meaning: picture book
+  sentence: 寝[ね]る前[まえ]に{絵本[えほん]}読[よ]もうか。
+  translation: Shall we read a picture book before bed?
+  voice: mature-female
+  sentence_accent: ネルマ＼エニ エホ＼ン ヨモ＼オカ
+
+- id: tsumari
+  word: つまり
+  meaning: in other words, so
+  sentence: "{つまり}、どういうこと？"
+  translation: So what does that mean?
+  source: tatoeba:11027663
+  voice: female
+
+- id: tisshu
+  word: ティッシュ
+  meaning: tissue
+  sentence: ごめん、{ティッシュ}持[も]ってない？
+  translation: Sorry, do you have a tissue?
+  source: tatoeba:12101375
+  voice: male
+
+- id: doku-poison
+  word: 毒[どく]
+  meaning: poison
+  sentence: それ、{毒[どく]}あるよ！触[さわ]らないで！
+  translation: That's poisonous! Don't touch it!
+  voice: mature-male
+
+- id: goorudeniiku
+  word: ゴールデンウィーク
+  meaning: Golden Week (holidays from late April to early May)
+  sentence: "{ゴールデンウィーク}はどこも混[こ]んでるよ。"
+  translation: It's crowded everywhere during Golden Week.
+  voice: mature-female
+
+- id: ijimeru
+  word: いじめる
+  type: ichidan
+  meaning: to bully, to pick on
+  sentence: 弟[おとうと]を{いじめない}の！
+  translation: Don't pick on your brother!
+  voice: mature-female
+  sentence_note: ないの！ said firmly is a scolding "don't!", mostly from parents to children.
+
+- id: hahaoya
+  word: 母親[ははおや]
+  meaning: mother (as a role, more objective)
+  sentence: "{母親[ははおや]}って大変[たいへん]だよね。"
+  translation: Being a mother is hard work, isn't it?
+  voice: mature-female
+
+- id: kamigata
+  word: 髪型[かみがた]
+  meaning: hairstyle
+  sentence: "{髪型[かみがた]}変[か]えたの、気付[きづ]いた？"
+  translation: Did you notice I changed my hairstyle?
+  voice: female
+
+- id: sukaato
+  word: スカート
+  meaning: skirt
+  sentence: 今日[きょう]は{スカート}なんだ。珍[めずら]しいね。
+  translation: You're wearing a skirt today. That's unusual.
+  voice: female
+
+- id: piano
+  word: ピアノ
+  meaning: piano
+  sentence: "{ピアノ}、習[なら]ってたの？"
+  translation: Did you take piano lessons?
+  voice: mature-male
+
+- id: moteru
+  word: モテる
+  type: ichidan
+  meaning: to be popular (with possible partners)
+  sentence: 学生[がくせい]の時[とき]、{モテた}でしょ？
+  translation: You must have been popular at school, right?
+  voice: male
+
+- id: fuan
+  word: 不安[ふあん]
+  type: na
+  meaning: anxious, uneasy; anxiety
+  sentence: 一人[ひとり]で大丈夫[だいじょうぶ]かな。ちょっと{不安[ふあん]}。
+  translation: Will I be okay on my own? I'm a bit nervous.
+  voice: female
+
+- id: machiawase
+  word: 待[ま]ち合[あ]わせ
+  type: suru
+  meaning: meeting up (at an agreed place)
+  sentence: "{待[ま]ち合[あ]わせ}、どこにする？"
+  translation: Where should we meet?
+  voice: male
+
+- id: henji
+  word: 返事[へんじ]
+  type: suru
+  meaning: reply, answer (to a message or a call)
+  sentence: "{返事[へんじ]}、まだ来[こ]ないの？"
+  translation: Haven't they replied yet?
+  voice: male
+
+- id: imagoro
+  word: 今頃[いまごろ]
+  meaning: about now, by now; at this late hour
+  sentence: "{今頃[いまごろ]}、みんな海[うみ]かなあ。"
+  translation: Everyone's probably at the beach by now.
+  voice: male
+
+- id: sakebu
+  word: 叫[さけ]ぶ
+  type: godan
+  meaning: to shout, to scream
+  sentence: "{叫[さけ]ばなくて}も聞[き]こえるよ。"
+  translation: You don't have to shout, I can hear you.
+  voice: mature-male

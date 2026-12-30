@@ -1,0 +1,383 @@
+- id: chousen
+  word: 挑戦[ちょうせん]
+  type: suru
+  meaning: trying something difficult, challenge
+  sentence: 何[なに]か新[あたら]しいことに{挑戦[ちょうせん]}したいな。
+  translation: I'd like to try something new.
+  voice: male
+
+- id: imasara
+  word: 今更[いまさら]
+  meaning: now (when it's too late), after all this time
+  sentence: "{今更[いまさら]}遅[おそ]いよ。"
+  translation: It's too late now.
+  source: tatoeba:228551
+  voice: male
+
+- id: irai
+  word: 以来[いらい]
+  meaning: since (a point in time)
+  sentence: 卒業[そつぎょう]{以来[いらい]}、会[あ]ってないね。
+  translation: We haven't seen each other since graduation.
+  voice: female
+
+- id: fuwafuwa
+  word: ふわふわ
+  meaning: fluffy, soft
+  sentence: このパン、{ふわふわ}！
+  translation: This bread is so fluffy!
+  voice: mature-female
+
+- id: ketsuron
+  word: 結論[けつろん]
+  meaning: conclusion
+  sentence: もう{結論[けつろん]}は出[で]た？
+  translation: Have you reached a conclusion yet?
+  voice: mature-male
+
+- id: uketoru
+  word: 受[う]け取[と]る
+  type: godan
+  meaning: to receive, to accept (a delivery)
+  sentence: 代[か]わりに荷物[にもつ]を{受[う]け取[と]って}くれる？
+  translation: Could you accept a package for me?
+  voice: female
+
+- id: nemuru
+  word: 眠[ねむ]る
+  type: godan
+  meaning: to sleep, to be asleep (寝る also means to go to bed)
+  sentence: "{眠[ねむ]れない}の？"
+  translation: Can't you sleep?
+  voice: female
+
+- id: oufuku
+  word: 往復[おうふく]
+  type: suru
+  meaning: round trip, going there and back
+  sentence: "{往復[おうふく]}でいくらですか？"
+  translation: How much is it for a round trip?
+  voice: mature-male
+
+- id: onara
+  word: おなら
+  type: suru
+  meaning: fart
+  sentence: 誰[だれ]か{おなら}した？
+  translation: Did someone fart?
+  voice: mature-male
+  sentence_accent: ダ＼レカ オナラシタ
+
+- id: okamainaku
+  word: お構[かま]いなく
+  meaning: please don't go to any trouble
+  sentence: すぐ帰[かえ]りますから、{お構[かま]いなく}。
+  translation: I'm leaving soon, so please don't go to any trouble.
+  voice: mature-female
+
+- id: zeikin
+  word: 税金[ぜいきん]
+  meaning: tax
+  sentence: "{税金[ぜいきん]}、高[たか]いよね。"
+  translation: Taxes are high, aren't they?
+  voice: mature-female
+
+- id: sokosoko
+  word: そこそこ
+  meaning: reasonably, decent enough (but not great)
+  sentence: "{そこそこ}美味[おい]しかったよ。"
+  translation: It was reasonably good.
+  voice: male
+
+- id: kooru
+  word: 凍[こお]る
+  type: godan
+  meaning: to freeze
+  sentence: 寒[さむ]くて手[て]が{凍[こお]り}そう。
+  translation: It's so cold my hands are about to freeze.
+  voice: female
+
+- id: odoru
+  word: 踊[おど]る
+  type: godan
+  meaning: to dance
+  sentence: 一緒[いっしょ]に{踊[おど]ろう}よ！
+  translation: Let's dance!
+  voice: female
+
+- id: kudaru
+  word: 下[くだ]る
+  type: godan
+  meaning: to go down (a hill, a river)
+  sentence: 坂[さか]を{下[くだ]ったら}すぐそこだよ。
+  translation: It's right there once you go down the hill.
+  voice: male
+
+- id: afureru
+  word: あふれる
+  type: ichidan
+  meaning: to overflow
+  sentence: ゴミ箱[ばこ]が{あふれてる}よ。
+  translation: The trash can is overflowing.
+  voice: female
+
+- id: tsutawaru
+  word: 伝[つた]わる
+  type: godan
+  meaning: to get across (feelings, a message), to be passed on
+  sentence: 気持[きも]ち、{伝[つた]わった}と思[おも]うよ。
+  translation: I think your feelings got across.
+  voice: male
+
+- id: saito
+  word: サイト
+  meaning: website
+  sentence: この{サイト}、使[つか]いやすいよ。
+  translation: This site is easy to use.
+  voice: mature-male
+  sentence_note: やすい after a verb stem means "easy to ...". The opposite is にくい.
+
+- id: shikumi
+  word: 仕組[しく]み
+  meaning: how something works, mechanism, system
+  sentence: これ、どういう{仕組[しく]み}なの？
+  translation: How does this work?
+  source: tatoeba:11557437
+  voice: mature-female
+
+- id: machi-city
+  word: 街[まち]
+  meaning: city, streets (a lively area with shops)
+  sentence: 夜[よる]の{街[まち]}って、きれいだね。
+  translation: The city is beautiful at night.
+  voice: male
+
+- id: shokudou
+  word: 食堂[しょくどう]
+  meaning: cafeteria, dining hall
+  sentence: "{食堂[しょくどう]}で食[た]べる？"
+  translation: Shall we eat in the cafeteria?
+  voice: male
+
+- id: sate
+  word: さて
+  meaning: well then, right (moving on)
+  sentence: "{さて}、そろそろ寝[ね]るか。"
+  translation: All right, time for bed.
+  voice: mature-male
+  sentence_note: 寝るか is not a question here. A plain verb + か said to yourself means "I guess I'll …".
+
+- id: juutai
+  word: 渋滞[じゅうたい]
+  type: suru
+  meaning: traffic jam
+  sentence: 高速[こうそく]、{渋滞[じゅうたい]}してるみたい。
+  translation: Looks like there's a traffic jam on the expressway.
+  voice: mature-female
+
+- id: hanbaagu
+  word: ハンバーグ
+  meaning: hamburger steak (without a bun)
+  sentence: 今日[きょう]の晩[ばん]ご飯[はん]は{ハンバーグ}だよ！
+  translation: We're having hamburger steak for dinner tonight!
+  voice: mature-male
+
+- id: shiiru
+  word: シール
+  meaning: sticker
+  sentence: 好[す]きな{シール}、貼[は]っていいよ。
+  translation: You can put on any sticker you like.
+  voice: mature-male
+
+- id: hagasu
+  word: はがす
+  type: godan
+  meaning: to peel off
+  sentence: このシール、全然[ぜんぜん]{はがせない}。
+  translation: This sticker just won't come off.
+  voice: male
+
+- id: himo
+  word: 紐[ひも]
+  meaning: string, cord, lace
+  sentence: この{紐[ひも]}、引[ひ]っ張[ぱ]ってみて。
+  translation: Try pulling this string.
+  voice: mature-female
+
+- id: doushitemo
+  word: どうしても
+  meaning: no matter what
+  sentence: "{どうしても}思[おも]い出[だ]せない。"
+  translation: I just can't remember it.
+  voice: female
+
+- id: tsukamaeru
+  word: 捕[つか]まえる
+  type: ichidan
+  meaning: to catch (someone, an animal)
+  sentence: あの犬[いぬ]、{捕[つか]まえて}！
+  translation: Catch that dog!
+  voice: male
+
+- id: hakken
+  word: 発見[はっけん]
+  type: suru
+  meaning: discovery
+  sentence: いいカフェ{発見[はっけん]}！
+  translation: Found a great café!
+  voice: female
+  sentence_accent: イ＼イ カ＼フェ ハッケン
+
+- id: toshiue
+  word: 年上[としうえ]
+  meaning: older (than someone)
+  sentence: 彼女[かのじょ]、俺[おれ]より{年上[としうえ]}なんだ。
+  translation: My girlfriend is older than me.
+  voice: male
+  note: The opposite is 年下 (としした).
+
+- id: uwagi
+  word: 上着[うわぎ]
+  meaning: jacket, coat
+  sentence: 外[そと]は寒[さむ]いから{上着[うわぎ]}着[き]て。
+  translation: It's cold out, put a jacket on.
+  voice: male
+  sentence_accent: ソ＼トワ サム＼イカラ ウワギ キテ
+
+- id: hige
+  word: ヒゲ
+  meaning: beard, mustache
+  sentence: "{ヒゲ}、伸[の]ばしてるの？"
+  translation: Are you growing a beard?
+  voice: male
+
+- id: yakiniku
+  word: 焼[や]き肉[にく]
+  meaning: yakiniku (meat grilled at the table)
+  sentence: "{焼[や]き肉[にく]}の匂[にお]い、服[ふく]に付[つ]いちゃった。"
+  translation: My clothes smell of yakiniku now.
+  voice: female
+
+- id: rejibukuro
+  word: レジ袋[ぶくろ]
+  meaning: plastic shopping bag
+  sentence: "{レジ袋[ぶくろ]}は要[い]りますか？"
+  translation: Do you need a bag?
+  voice: female
+
+- id: henshin
+  word: 返信[へんしん]
+  type: suru
+  meaning: written reply (to an email or a text)
+  sentence: "{返信[へんしん]}が遅[おそ]くなってごめん。"
+  translation: Sorry for the late reply.
+  source: tatoeba:10079633
+  voice: male
+
+- id: chounan
+  word: 長男[ちょうなん]
+  meaning: eldest son
+  sentence: え、{長男[ちょうなん]}なの？見[み]えない。
+  translation: You're the eldest son? I'd never have guessed.
+  voice: mature-male
+  note: The eldest daughter is 長女 (ちょうじょ).
+  sentence_note: 見えない here means "you don't look like it", not "I can't see".
+
+- id: muriyari
+  word: 無理[むり]やり
+  meaning: by force, against someone's will
+  sentence: "{無理[むり]やり}食[た]べさせないでよ。"
+  translation: Don't force me to eat it.
+  voice: female
+
+- id: moeru
+  word: 燃[も]える
+  type: ichidan
+  meaning: to burn, to be on fire
+  sentence: 今日[きょう]は{燃[も]える}ゴミの日[ひ]だよ。
+  translation: Today's the day for burnable garbage.
+  voice: mature-male
+  sentence_accent: キョ＼オワ モエル ゴミノヒ＼ダヨ
+
+- id: azukeru
+  word: 預[あず]ける
+  type: ichidan
+  meaning: to leave (in someone's care), to deposit
+  sentence: 荷物[にもつ]、駅[えき]に{預[あず]けて}いこう。
+  translation: Let's leave our bags at the station.
+  voice: mature-female
+
+- id: teiden
+  word: 停電[ていでん]
+  type: suru
+  meaning: power outage, blackout
+  sentence: え、{停電[ていでん]}？真[ま]っ暗[くら]じゃん。
+  translation: A power outage? It's pitch dark.
+  voice: male
+
+- id: raion
+  word: ライオン
+  meaning: lion
+  sentence: "{ライオン}の赤[あか]ちゃんだって。見[み]に行[い]こう！"
+  translation: They say there's a lion cub. Let's go see it!
+  voice: mature-female
+
+- id: risuto
+  word: リスト
+  meaning: list
+  sentence: それ、{リスト}に入[はい]ってないよ。
+  translation: That's not on the list.
+  voice: male
+
+- id: madogawa
+  word: 窓側[まどがわ]
+  meaning: by the window (seat)
+  sentence: "{窓側[まどがわ]}の席[せき]、空[あ]いてますか？"
+  translation: Is there a window seat available?
+  voice: female
+  note: The aisle seat is 通路側 (つうろがわ).
+
+- id: rentakaa
+  word: レンタカー
+  meaning: rental car
+  sentence: 空港[くうこう]で{レンタカー}を借[か]りよう。
+  translation: Let's rent a car at the airport.
+  voice: female
+
+- id: bamen
+  word: 場面[ばめん]
+  meaning: scene, situation
+  sentence: この{場面[ばめん]}、何度[なんど]見[み]ても泣[な]いちゃう。
+  translation: This scene makes me cry every time.
+  voice: mature-male
+
+- id: atsui-thick
+  word: 厚[あつ]い
+  meaning: thick (book, wall, clothes)
+  sentence: この本[ほん]、すごく{厚[あつ]い}ね。
+  translation: This book is really thick.
+  source: tatoeba:1278238
+  voice: mature-male
+
+- id: anzen
+  word: 安全[あんぜん]
+  type: na
+  meaning: safe; safety
+  sentence: ここなら{安全[あんぜん]}だよ。
+  translation: You're safe here.
+  voice: mature-female
+
+- id: maru
+  word: 丸[まる]
+  meaning: circle
+  sentence: 合[あ]ってるところに{丸[まる]}をつけて。
+  translation: Put a circle on the right ones.
+  voice: mature-male
+  note: In Japan a circle means "correct" and a cross (バツ) means "wrong".
+
+- id: i
+  word: 胃[い]
+  meaning: stomach (the organ)
+  sentence: 最近[さいきん]、{胃[い]}の調子[ちょうし]が悪[わる]くて。
+  translation: My stomach hasn't been feeling right lately.
+  voice: mature-male

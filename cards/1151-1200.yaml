@@ -1,0 +1,389 @@
+- id: oshare
+  word: おしゃれ
+  type: na
+  meaning: stylish, fashionable
+  sentence: 今日[きょう]、{おしゃれ}だね。
+  translation: You look stylish today.
+  voice: female
+
+- id: touroku
+  word: 登録[とうろく]
+  type: suru
+  meaning: registration
+  sentence: もう{登録[とうろく]}した？
+  translation: Have you registered yet?
+  voice: male
+
+- id: kangoshi
+  word: 看護師[かんごし]
+  meaning: nurse
+  sentence: "{看護師[かんごし]}さんを呼[よ]んでくれる？"
+  translation: Could you call a nurse?
+  voice: mature-female
+
+- id: gaikoku
+  word: 外国[がいこく]
+  meaning: foreign country
+  sentence: "{外国[がいこく]}の人[ひと]に道[みち]聞[き]かれた。"
+  translation: A foreigner asked me for directions.
+  voice: mature-male
+
+- id: shimeru
+  word: 閉[し]める
+  type: ichidan
+  meaning: to close, to shut (something)
+  sentence: 今日[きょう]は何時[なんじ]に{閉[し]める}んですか？
+  translation: What time do you close today?
+  source: tatoeba:124981
+  voice: female
+
+- id: yome
+  word: 嫁[よめ]
+  meaning: (my) wife (casual); daughter-in-law
+  sentence: "{嫁[よめ]}が待[ま]ってるから、帰[かえ]るね。"
+  translation: My wife's waiting for me, so I'm heading home.
+  source: tatoeba:12037989
+  voice: mature-male
+  note: Used by some husbands. It can sound old-fashioned.
+
+- id: raishuu
+  word: 来週[らいしゅう]
+  meaning: next week
+  sentence: "{来週[らいしゅう]}ならいつでもいいよ。"
+  translation: Any time next week is fine.
+  voice: female
+  sentence_accent: ライシュウナ＼ラ イ＼ツデモ イ＼イヨ
+
+- id: senshuu
+  word: 先週[せんしゅう]
+  meaning: last week
+  sentence: "{先週[せんしゅう]}、どこか行[い]った？"
+  translation: Did you go anywhere last week?
+  voice: mature-female
+
+- id: konshuu
+  word: 今週[こんしゅう]
+  meaning: this week
+  sentence: "{今週[こんしゅう]}はちょっと忙[いそが]しいかな。"
+  translation: I'm a bit busy this week.
+  voice: male
+
+- id: kokoro
+  word: 心[こころ]
+  meaning: heart, mind
+  sentence: "{心[こころ]}からそう思[おも]ってるよ。"
+  translation: I mean it from the bottom of my heart.
+  voice: mature-male
+
+- id: okawari
+  word: おかわり
+  type: suru
+  meaning: second helping, refill
+  sentence: "{おかわり}、いる？"
+  translation: Want seconds?
+  voice: male
+
+- id: shimaru
+  word: 閉[し]まる
+  type: godan
+  meaning: to close, to be closed (shop, door)
+  sentence: え、もう{閉[し]まってる}の？
+  translation: Wait, it's closed already?
+  voice: mature-male
+
+- id: goma
+  word: ごま
+  meaning: sesame
+  sentence: "{ごま}を入[い]れるともっと美味[おい]しくなるよ。"
+  translation: It gets even tastier if you add sesame.
+  voice: mature-female
+
+- id: saizu
+  word: サイズ
+  meaning: size
+  sentence: 他[ほか]の{サイズ}はありますか？
+  translation: Do you have any other sizes?
+  source: tatoeba:10763914
+  voice: male
+
+- id: tanoshimu
+  word: 楽[たの]しむ
+  type: godan
+  meaning: to enjoy, to have fun with
+  sentence: 旅行[りょこう]、{楽[たの]しんで}ね！
+  translation: Enjoy your trip!
+  source: tatoeba:10167259
+  voice: female
+
+- id: hakkiri
+  word: はっきり
+  meaning: clearly
+  sentence: "{はっきり}言[い]ってよ。"
+  translation: Just say it straight.
+  voice: mature-male
+
+- id: kubaru
+  word: 配[くば]る
+  type: godan
+  meaning: to hand out
+  sentence: これ、みんなに{配[くば]って}。
+  translation: Hand these out to everyone.
+  voice: mature-female
+
+- id: henkou
+  word: 変更[へんこう]
+  type: suru
+  meaning: change (of a plan, setting etc.)
+  sentence: 予定[よてい]が{変更[へんこう]}になりました。
+  translation: There's been a change of plans.
+  voice: male
+
+- id: shibaraku
+  word: しばらく
+  meaning: for a while
+  sentence: "{しばらく}ここにいるよ。"
+  translation: I'll be here for a while.
+  source: tatoeba:440739
+  voice: female
+
+- id: juubun
+  word: 十分[じゅうぶん]
+  type: na
+  meaning: enough, plenty
+  sentence: これだけあれば{十分[じゅうぶん]}だよ。
+  translation: This is plenty.
+  voice: male
+  note: Written the same way as 十分 (じゅっぷん), "ten minutes".
+
+- id: chuushajou
+  word: 駐車場[ちゅうしゃじょう]
+  meaning: parking lot
+  sentence: "{駐車場[ちゅうしゃじょう]}は何時[なんじ]まで開[あ]いてますか？"
+  translation: What time is the parking lot open until?
+  source: tatoeba:3116527
+  voice: mature-female
+  sentence_accent: チュウシャジョウワナ＼ンジマデ アイテマ＼スカ
+
+- id: tetsudau
+  word: 手伝[てつだ]う
+  type: godan
+  meaning: to help (with a task)
+  sentence: 何[なに]か{手伝[てつだ]おう}か？
+  translation: Can I help with anything?
+  voice: mature-male
+  sentence_accent: ナ＼ニカ テツダオ＼オカ
+
+- id: tokidoki
+  word: 時々[ときどき]
+  meaning: sometimes
+  sentence: "{時々[ときどき]}連絡[れんらく]は来[く]るよ。"
+  translation: I hear from them now and then.
+  voice: female
+
+- id: kyuujitsu
+  word: 休日[きゅうじつ]
+  meaning: day off, holiday (more formal than 休み)
+  sentence: "{休日[きゅうじつ]}はだいたい家[いえ]にいるよ。"
+  translation: I'm usually at home on my days off.
+  voice: female
+
+- id: hako
+  word: 箱[はこ]
+  meaning: box
+  sentence: その{箱[はこ]}、開[あ]けてみて。
+  translation: Open that box and see.
+  voice: mature-male
+
+- id: itsuka
+  word: いつか
+  meaning: someday
+  sentence: "{いつか}自分[じぶん]の店[みせ]を持[も]ちたいな。"
+  translation: I'd like to have my own shop someday.
+  voice: male
+  sentence_accent: イ＼ツカ ジブンノ ミセ＼オ モチタ＼イナ
+
+- id: daigakusei
+  word: 大学生[だいがくせい]
+  meaning: university student
+  sentence: え、まだ{大学生[だいがくせい]}なの？
+  translation: Wait, you're still in college?
+  voice: female
+
+- id: machigau
+  word: 間違[まちが]う
+  type: godan
+  meaning: to be wrong, to be mistaken
+  sentence: それ、多分[たぶん]{間違[まちが]ってる}よ。
+  translation: I think that's wrong.
+  source: tatoeba:10576452
+  voice: male
+
+- id: memo
+  word: メモ
+  type: suru
+  meaning: note, memo
+  sentence: "{メモ}、取[と]った方[ほう]がいいよ。"
+  translation: You should take notes.
+  voice: mature-female
+
+- id: kuukou
+  word: 空港[くうこう]
+  meaning: airport
+  sentence: "{空港[くうこう]}まではどうやって行[い]くの？"
+  translation: How do we get to the airport?
+  voice: male
+
+- id: maiasa
+  word: 毎朝[まいあさ]
+  meaning: every morning
+  sentence: "{毎朝[まいあさ]}、何時[なんじ]に起[お]きるの？"
+  translation: What time do you get up every morning?
+  voice: mature-male
+
+- id: kensaku
+  word: 検索[けんさく]
+  type: suru
+  meaning: search (online)
+  sentence: ネットで{検索[けんさく]}してみて。
+  translation: Try searching online.
+  source: tatoeba:13115889
+  voice: male
+
+- id: shikatanai
+  word: 仕方[しかた]ない
+  meaning: it can't be helped, there's no other choice (a bit more formal than しょうがない)
+  sentence: まあ、{仕方[しかた]ない}ね。
+  translation: Oh well, it can't be helped.
+  voice: mature-female
+  sentence_accent: マ＼ア シカタナ＼イネ
+
+- id: soitsu
+  word: そいつ
+  meaning: that guy, that one (rough)
+  sentence: "{そいつ}、誰[だれ]だよ？"
+  translation: Who's that guy?
+  voice: mature-male
+  sentence_note: In a question with a word like 誰 or 何, よ sounds rough or annoyed.
+
+- id: chiketto
+  word: チケット
+  meaning: ticket
+  sentence: "{チケット}、まだ残[のこ]ってる？"
+  translation: Are there still any tickets left?
+  source: tatoeba:8734535
+  voice: female
+
+- id: toosu
+  word: 通[とお]す
+  type: godan
+  meaning: to let through; to put through
+  sentence: すみません、ちょっと{通[とお]して}ください。
+  translation: Excuse me, could you let me through?
+  voice: mature-male
+
+- id: gussuri
+  word: ぐっすり
+  meaning: soundly (asleep)
+  sentence: 子供[こども]たち、{ぐっすり}寝[ね]てるね。
+  translation: The kids are fast asleep.
+  voice: mature-male
+  sentence_accent: コドモ＼タチ グッス＼リ ネテルネ
+
+- id: naoru
+  word: 直[なお]る
+  type: godan
+  meaning: to be fixed, to get repaired
+  sentence: スマホ、もう{直[なお]った}よ。
+  translation: My phone's fixed now.
+  voice: female
+  note: For an illness or injury it is written 治る.
+
+- id: biru
+  word: ビル
+  meaning: (tall) building, office building
+  sentence: あの高[たか]い{ビル}は何[なに]？
+  translation: What's that tall building?
+  voice: mature-male
+  sentence_accent: アノ タカ＼イ ビ＼ルワ ナ＼ニ
+
+- id: poteto
+  word: ポテト
+  meaning: fries; potato (in dish names)
+  sentence: "{ポテト}も一[ひと]つください。"
+  translation: And one order of fries, please.
+  voice: female
+
+- id: youchien
+  word: 幼稚園[ようちえん]
+  meaning: kindergarten
+  sentence: この子[こ]は来年[らいねん]から{幼稚園[ようちえん]}です。
+  translation: This one starts kindergarten next year.
+  voice: mature-male
+
+- id: reitou
+  word: 冷凍[れいとう]
+  type: suru
+  meaning: freezing, frozen
+  sentence: チーズは{冷凍[れいとう]}しても大丈夫[だいじょうぶ]？
+  translation: Is it okay to freeze cheese?
+  source: tatoeba:8810235
+  voice: female
+
+- id: ebi
+  word: エビ
+  meaning: shrimp
+  sentence: その{エビ}、まだ動[うご]いてるよ！
+  translation: That shrimp's still moving!
+  voice: male
+
+- id: ochitsuku
+  word: 落[お]ち着[つ]く
+  type: godan
+  meaning: to calm down, to settle down
+  sentence: ちょっと{落[お]ち着[つ]いて}！
+  translation: Calm down a second!
+  voice: mature-female
+
+- id: kita
+  word: 北[きた]
+  meaning: north
+  sentence: "{北[きた]}って、どっち？"
+  translation: Which direction is north?
+  source: tatoeba:11589034
+  voice: male
+
+- id: kyoudai
+  word: 兄弟[きょうだい]
+  meaning: brothers and sisters, siblings
+  sentence: "{兄弟[きょうだい]}はいますか？"
+  translation: Do you have any brothers or sisters?
+  voice: mature-female
+
+- id: kurabu
+  word: クラブ
+  meaning: club (for a hobby or sport; also a nightclub)
+  sentence: 何[なに]か{クラブ}に入[はい]ってる？
+  translation: Are you in any clubs?
+  voice: male
+
+- id: supuun
+  word: スプーン
+  meaning: spoon
+  sentence: "{スプーン}をもらえますか？"
+  translation: Could I have a spoon?
+  source: tatoeba:214525
+  voice: mature-male
+
+- id: puro
+  word: プロ
+  meaning: pro, professional
+  sentence: やっぱり{プロ}は違[ちが]うね。
+  translation: Pros really are on another level.
+  voice: male
+
+- id: higashi
+  word: 東[ひがし]
+  meaning: east
+  sentence: 東京[とうきょう]の{東[ひがし]}の方[ほう]にあるよ。
+  translation: It's on the east side of Tokyo.
+  voice: mature-male

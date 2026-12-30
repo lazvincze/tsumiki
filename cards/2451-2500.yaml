@@ -1,0 +1,391 @@
+- id: utagau
+  word: 疑[うたが]う
+  type: godan
+  meaning: to doubt, to suspect
+  sentence: 俺[おれ]を{疑[うたが]ってる}の？
+  translation: You suspect me?
+  voice: male
+
+- id: budou
+  word: ブドウ
+  meaning: grape
+  sentence: この{ブドウ}は種[たね]がないよ。
+  translation: These grapes are seedless.
+  source: tatoeba:10687287
+  voice: female
+
+- id: kouyou
+  word: 紅葉[こうよう]
+  meaning: autumn leaves
+  sentence: "{紅葉[こうよう]}、今[いま]が一番[いちばん]きれいだって。"
+  translation: They say the autumn leaves are at their best right now.
+  voice: mature-male
+
+- id: kimuchi
+  word: キムチ
+  meaning: kimchi
+  sentence: "{キムチ}、辛[から]いけど好[す]きなんだ。"
+  translation: Kimchi is spicy, but I like it.
+  voice: mature-female
+
+- id: hokori
+  word: 埃[ほこり]
+  meaning: dust
+  sentence: 棚[たな]の上[うえ]、{埃[ほこり]}がすごいよ。
+  translation: There's so much dust on top of the shelf.
+  voice: male
+
+- id: gakkari
+  word: がっかり
+  type: suru
+  meaning: disappointed
+  sentence: 行[い]けなくて{がっかり}した。
+  translation: I was disappointed that I couldn't go.
+  voice: mature-female
+
+- id: hone
+  word: 骨[ほね]
+  meaning: bone
+  sentence: 魚[さかな]の{骨[ほね]}が喉[のど]に引[ひ]っかかった。
+  translation: A fish bone got stuck in my throat.
+  source: tatoeba:172959
+  voice: female
+
+- id: maitsuki
+  word: 毎月[まいつき]
+  meaning: every month
+  sentence: "{毎月[まいつき]}、美容院[びよういん]行[い]ってるの？"
+  translation: Do you go to the hair salon every month?
+  voice: male
+
+- id: chokin
+  word: 貯金[ちょきん]
+  type: suru
+  meaning: savings, saving money
+  sentence: 毎月[まいつき]少[すこ]しずつ{貯金[ちょきん]}してる。
+  translation: I save a little every month.
+  voice: female
+  sentence_note: "ずつ means \"at a time\": 少しずつ, \"a little at a time\"."
+
+- id: nusumu
+  word: 盗[ぬす]む
+  type: godan
+  meaning: to steal
+  sentence: 自転車[じてんしゃ]{盗[ぬす]まれた}！
+  translation: My bike got stolen.
+  voice: mature-female
+
+- id: yayakoshii
+  word: ややこしい
+  meaning: complicated, confusing (casual)
+  sentence: 話[はなし]が{ややこしく}なってきた。
+  translation: This is getting complicated.
+  voice: female
+
+- id: reitouko
+  word: 冷凍庫[れいとうこ]
+  meaning: freezer
+  sentence: アイスは{冷凍庫[れいとうこ]}だよ。
+  translation: The ice cream is in the freezer.
+  voice: mature-male
+
+- id: risou
+  word: 理想[りそう]
+  meaning: ideal
+  sentence: "{理想[りそう]}が高[たか]すぎるんじゃない？"
+  translation: Aren't your standards a bit too high?
+  voice: male
+  sentence_accent: リソオガ タカスギ＼ルンジャナイ
+
+- id: ryoukin
+  word: 料金[りょうきん]
+  meaning: fee, charge, fare
+  sentence: "{料金[りょうきん]}、また上[あ]がるらしいよ。"
+  translation: I hear the fees are going up again.
+  voice: female
+
+- id: purin
+  word: プリン
+  meaning: custard pudding
+  sentence: 冷蔵庫[れいぞうこ]の{プリン}、食[た]べたでしょ！
+  translation: You ate my pudding from the fridge, didn't you!
+  voice: female
+
+- id: awateru
+  word: 慌[あわ]てる
+  type: ichidan
+  meaning: to panic, to be in a fluster
+  sentence: "{慌[あわ]てなくて}いいよ。"
+  translation: There's no need to panic.
+  source: tatoeba:9101661
+  voice: female
+
+- id: esa
+  word: 餌[えさ]
+  meaning: animal food, feed; bait
+  sentence: 今朝[けさ]、犬[いぬ]に{餌[えさ]}あげた？
+  translation: Did you feed the dog this morning?
+  source: tatoeba:9023391
+  voice: mature-male
+  sentence_accent: ケ＼サ イヌ＼ニ エサ アゲタ
+
+- id: bijin
+  word: 美人[びじん]
+  meaning: beautiful woman
+  sentence: お母[かあ]さん、{美人[びじん]}だね。
+  translation: Your mom is beautiful.
+  voice: male
+  sentence_accent: オカ＼アサン ビ＼ジンダネ
+
+- id: tensuu
+  word: 点数[てんすう]
+  meaning: score, marks
+  sentence: テストの{点数[てんすう]}、どうだった？
+  translation: How was your test score?
+  voice: female
+
+- id: pekopeko
+  word: ペコペコ
+  meaning: starving
+  sentence: もうお腹[なか]{ペコペコ}！
+  translation: I'm starving!
+  voice: male
+
+- id: omoikiri
+  word: 思[おも]い切[き]り
+  meaning: as much as one can, with all one's might
+  sentence: "{思[おも]い切[き]り}楽[たの]しんできてね。"
+  translation: Go and have as much fun as you can.
+  voice: mature-female
+  note: Often said 思いっきり.
+
+- id: ka
+  word: 蚊[か]
+  meaning: mosquito
+  sentence: "{蚊[か]}にいっぱい刺[さ]された。"
+  translation: I got a lot of mosquito bites.
+  source: tatoeba:12035971
+  voice: male
+
+- id: wakuwaku
+  word: ワクワク
+  type: suru
+  meaning: excited (looking forward to something)
+  sentence: 明日[あした]のこと考[かんが]えると{ワクワク}する！
+  translation: I get so excited thinking about tomorrow!
+  voice: mature-female
+
+- id: fukumu
+  word: 含[ふく]む
+  type: godan
+  meaning: to include, to contain
+  sentence: 送料[そうりょう]は{含[ふく]まれてます}か？
+  translation: Is shipping included?
+  voice: mature-female
+
+- id: kanban
+  word: 看板[かんばん]
+  meaning: sign, signboard
+  sentence: あの{看板[かんばん]}、何[なん]て書[か]いてあるの？
+  translation: What does that sign say?
+  source: tatoeba:9483104
+  voice: male
+  sentence_accent: アノ カンバン ナ＼ンテ カ＼イテアルノ
+
+- id: shikashi
+  word: しかし
+  meaning: however; wow, really (starting a remark)
+  sentence: "{しかし}、今日[きょう]は暑[あつ]いな。"
+  translation: Boy, it's hot today.
+  voice: mature-male
+  note: As "however" it is formal. Friends say でも or だけど.
+
+- id: kippu
+  word: 切符[きっぷ]
+  meaning: ticket (for a train, a bus)
+  sentence: "{切符[きっぷ]}はどこで買[か]えますか？"
+  translation: Where can I buy a ticket?
+  voice: male
+
+- id: guchagucha
+  word: ぐちゃぐちゃ
+  type: na
+  meaning: messy, all mixed up
+  sentence: 部屋[へや]が{ぐちゃぐちゃ}で見[み]せられない。
+  translation: My room is such a mess I can't show you.
+  voice: mature-male
+  accent: 0
+
+- id: ketsuatsu
+  word: 血圧[けつあつ]
+  meaning: blood pressure
+  sentence: "{血圧[けつあつ]}が高[たか]いって言[い]われた。"
+  translation: I was told my blood pressure is high.
+  voice: mature-male
+
+- id: komento
+  word: コメント
+  type: suru
+  meaning: comment
+  sentence: "{コメント}残[のこ]しといてね。"
+  translation: Leave a comment, okay?
+  source: tatoeba:12295395
+  voice: female
+  sentence_accent: コメント ノコ＼シトイテネ
+
+- id: kyara
+  word: キャラ
+  meaning: character (in a story); personality
+  sentence: どの{キャラ}が好[す]き？
+  translation: Which character do you like?
+  voice: mature-female
+  note: Short for キャラクター.
+
+- id: shuppatsu
+  word: 出発[しゅっぱつ]
+  type: suru
+  meaning: departure, setting off
+  sentence: 朝[あさ]六時[ろくじ]に{出発[しゅっぱつ]}します。
+  translation: We're leaving at six in the morning.
+  voice: male
+
+- id: sofa
+  word: ソファ
+  meaning: sofa
+  sentence: この{ソファ}、ちょっと座[すわ]ってみて。
+  translation: Try sitting on this sofa.
+  voice: male
+
+- id: tsukamu
+  word: 掴[つか]む
+  type: godan
+  meaning: to grab, to grip, to get hold of
+  sentence: ここをしっかり{掴[つか]んでて}。
+  translation: Hold on tight here.
+  voice: mature-male
+
+- id: takarakuji
+  word: 宝[たから]くじ
+  meaning: lottery (ticket)
+  sentence: "{宝[たから]くじ}当[あ]たったらどうする？"
+  translation: What would you do if you won the lottery?
+  voice: male
+
+- id: enryo
+  word: 遠慮[えんりょ]
+  type: suru
+  meaning: holding back (out of politeness)
+  sentence: "{遠慮[えんりょ]}しないで、たくさん食[た]べてね。"
+  translation: Don't be shy. Eat as much as you like.
+  voice: mature-female
+
+- id: namida
+  word: 涙[なみだ]
+  meaning: tear (when crying)
+  sentence: "{涙[なみだ]}が止[と]まらない。"
+  translation: I can't stop crying.
+  voice: mature-male
+
+- id: tsuujiru
+  word: 通[つう]じる
+  type: ichidan
+  meaning: to get through, to be understood
+  sentence: 英語[えいご]、全然[ぜんぜん]{通[つう]じなかった}。
+  translation: They didn't understand my English at all.
+  voice: female
+
+- id: shinsetsu
+  word: 親切[しんせつ]
+  type: na
+  meaning: kind, helpful (to others)
+  sentence: みんな{親切[しんせつ]}にしてくれたよ。
+  translation: Everyone was kind to me.
+  voice: mature-female
+
+- id: mettani
+  word: 滅多[めった]に
+  meaning: rarely, hardly ever
+  sentence: あの人[ひと]は{滅多[めった]に}怒[おこ]らないよ。
+  translation: He hardly ever gets angry.
+  voice: mature-male
+  note: Always used with a negative.
+
+- id: waruguchi
+  word: 悪口[わるぐち]
+  meaning: speaking ill of someone
+  sentence: 人[ひと]の{悪口[わるぐち]}はやめようよ。
+  translation: Let's not talk behind people's backs.
+  voice: male
+  sentence_accent: ヒトノ ワル＼グチワ ヤメヨ＼オヨ
+
+- id: zeitaku
+  word: 贅沢[ぜいたく]
+  type: na
+  meaning: luxury, treating oneself; luxurious
+  sentence: たまには{贅沢[ぜいたく]}してもいいよね。
+  translation: It's okay to treat yourself once in a while, right?
+  voice: female
+
+- id: kumori
+  word: 曇[くも]り
+  meaning: cloudy weather
+  sentence: 明日[あした]はずっと{曇[くも]り}だって。
+  translation: They say it'll be cloudy all day tomorrow.
+  voice: female
+
+- id: zurui
+  word: ずるい
+  meaning: unfair, sly
+  sentence: "{ずるい}よ！私[わたし]も食[た]べたい。"
+  translation: That's not fair! I want some too.
+  voice: female
+  sentence_accent: ズル＼イヨ ワタシモタベタ＼イ
+
+- id: nigiru
+  word: 握[にぎ]る
+  type: godan
+  meaning: to grip, to hold (in one's hand)
+  sentence: 手[て]{握[にぎ]ってて}くれる？
+  translation: Will you hold my hand?
+  voice: mature-female
+
+- id: sankaku
+  word: 三角[さんかく]
+  meaning: triangle
+  sentence: おにぎりは{三角[さんかく]}に握[にぎ]ってね。
+  translation: Shape the rice balls into triangles.
+  voice: mature-female
+
+- id: haburashi
+  word: 歯[は]ブラシ
+  meaning: toothbrush
+  sentence: "{歯[は]ブラシ}、ホテルにあるかな。"
+  translation: I wonder if the hotel has toothbrushes.
+  voice: female
+
+- id: shawaa
+  word: シャワー
+  meaning: shower
+  sentence: 今日[きょう]は{シャワー}だけでいいや。
+  translation: I'll just take a shower today.
+  voice: mature-male
+  note: To take a shower is シャワーを浴びる (あびる).
+  sentence_note: 〜でいいや means "that will do". や makes it sound like you are settling for less.
+
+- id: fukuzatsu
+  word: 複雑[ふくざつ]
+  type: na
+  meaning: complicated, complex; mixed (feelings)
+  sentence: ちょっと{複雑[ふくざつ]}な気持[きも]ち。
+  translation: I have mixed feelings about it.
+  source: tatoeba:218724
+  voice: female
+
+- id: kechi
+  word: ケチ
+  type: na
+  meaning: stingy
+  sentence: 少[すこ]しぐらいいいでしょ。{ケチ}！
+  translation: Just a little won't hurt. You're so stingy!
+  voice: female
+  sentence_accent: スコ＼シグライ イ＼イデショ ケ＼チ

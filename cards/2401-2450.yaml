@@ -1,0 +1,381 @@
+- id: yamanobori
+  word: 山登[やまのぼ]り
+  type: suru
+  meaning: mountain climbing, hiking
+  sentence: "{山登[やまのぼ]り}、思[おも]ったよりきつい。"
+  translation: Climbing mountains is harder than I thought.
+  voice: mature-female
+
+- id: angai
+  word: 案外[あんがい]
+  meaning: unexpectedly, more than one would think
+  sentence: "{案外[あんがい]}簡単[かんたん]だったよ。"
+  translation: It was easier than I expected.
+  voice: mature-male
+
+- id: maigo
+  word: 迷子[まいご]
+  meaning: lost child; being lost
+  sentence: 駅[えき]で{迷子[まいご]}になっちゃった。
+  translation: I got lost at the station.
+  voice: male
+  sentence_note: 迷子になる means "to get lost".
+
+- id: peesu
+  word: ペース
+  meaning: pace
+  sentence: 自分[じぶん]の{ペース}でやればいいよ。
+  translation: Just do it at your own pace.
+  source: tatoeba:10032547
+  voice: mature-male
+
+- id: iwakan
+  word: 違和感[いわかん]
+  meaning: a feeling that something is off
+  sentence: なんか{違和感[いわかん]}があるんだよね。
+  translation: Something feels a bit off.
+  voice: mature-male
+
+- id: ijiwaru
+  word: 意地悪[いじわる]
+  type: na
+  meaning: mean, nasty
+  sentence: なんでそんな{意地悪[いじわる]}言[い]うの？
+  translation: Why do you say such mean things?
+  voice: female
+
+- id: mane
+  word: 真似[まね]
+  type: suru
+  meaning: imitating, copying
+  sentence: 私[わたし]の{真似[まね]}しないでよ。
+  translation: Stop copying me.
+  voice: female
+
+- id: kasanaru
+  word: 重[かさ]なる
+  type: godan
+  meaning: to coincide, to overlap; to pile up
+  sentence: 休[やす]みが{重[かさ]なる}といいね。
+  translation: I hope our days off fall on the same day.
+  voice: mature-male
+  sentence_accent: ヤスミ＼ガ カサナル＼ト イ＼イネ
+
+- id: nori
+  word: 海苔[のり]
+  meaning: dried seaweed
+  sentence: おにぎりは{海苔[のり]}がないとね。
+  translation: Rice balls just aren't the same without seaweed.
+  voice: male
+
+- id: mensetsu
+  word: 面接[めんせつ]
+  type: suru
+  meaning: (job) interview
+  sentence: 明日[あした]、{面接[めんせつ]}なんです。
+  translation: I have a job interview tomorrow.
+  voice: female
+
+- id: patokaa
+  word: パトカー
+  meaning: police car
+  sentence: さっき{パトカー}が来[き]てたよ。
+  translation: There was a police car here earlier.
+  voice: male
+
+- id: ryou-dormitory
+  word: 寮[りょう]
+  meaning: dormitory
+  sentence: "{寮[りょう]}のご飯[はん]、美味[おい]しい？"
+  translation: Is the food at the dorm good?
+  voice: male
+
+- id: ittai
+  word: 一体[いったい]
+  meaning: (what, who …) on earth
+  sentence: "{一体[いったい]}何[なに]があったの？"
+  translation: What on earth happened?
+  voice: mature-female
+
+- id: kokuhaku
+  word: 告白[こくはく]
+  type: suru
+  meaning: telling someone you like them
+  sentence: 好[す]きなら{告白[こくはく]}すれば？
+  translation: If you like them, why not tell them?
+  voice: male
+
+- id: onaidoshi
+  word: 同[おな]い年[どし]
+  meaning: the same age
+  sentence: え、{同[おな]い年[どし]}なの？
+  translation: Oh, we're the same age?
+  voice: mature-male
+
+- id: omoitsuku
+  word: 思[おも]いつく
+  type: godan
+  meaning: to think of, to come up with
+  sentence: いいこと{思[おも]いついた}！
+  translation: I just had a great idea!
+  source: tatoeba:10068160
+  voice: female
+
+- id: yuzuru
+  word: 譲[ゆず]る
+  type: godan
+  meaning: to give up (a seat), to let someone have
+  sentence: あの人[ひと]に席[せき]{譲[ゆず]ろう}よ。
+  translation: Let's give up a seat for that person.
+  voice: male
+
+- id: kikkake
+  word: きっかけ
+  meaning: what gets something started, trigger, occasion
+  sentence: 日本語[にほんご]を始[はじ]めた{きっかけ}は？
+  translation: What got you started with Japanese?
+  voice: female
+
+- id: kaette
+  word: かえって
+  meaning: on the contrary, if anything
+  sentence: 手伝[てつだ]うと{かえって}邪魔[じゃま]かな。
+  translation: Would I just get in the way if I helped?
+  voice: male
+
+- id: kinshi
+  word: 禁止[きんし]
+  type: suru
+  meaning: prohibition, not allowed
+  sentence: ここ、撮影[さつえい]{禁止[きんし]}だって。
+  translation: It says no photos here.
+  voice: mature-male
+
+- id: kutsushita
+  word: 靴下[くつした]
+  meaning: socks
+  sentence: この{靴下[くつした]}、暖[あたた]かくて好[す]き。
+  translation: I like these socks, they're so warm.
+  voice: female
+
+- id: katahou
+  word: 片方[かたほう]
+  meaning: one of a pair, one side
+  sentence: 靴下[くつした]が{片方[かたほう]}ないんだけど。
+  translation: One of my socks is missing.
+  voice: male
+  accent: 2
+  sentence_accent: クツ＼シタガ カタ＼ホオ ナ＼インダケド
+
+- id: undoukai
+  word: 運動会[うんどうかい]
+  meaning: sports day
+  sentence: "{運動会[うんどうかい]}、晴[は]れるといいね。"
+  translation: I hope it's sunny for the sports day.
+  voice: mature-male
+
+- id: koutai
+  word: 交代[こうたい]
+  type: suru
+  meaning: taking turns, switching over
+  sentence: 運転[うんてん]、{交代[こうたい]}しようか？
+  translation: Shall I take over the driving?
+  voice: male
+
+- id: kobosu
+  word: こぼす
+  type: godan
+  meaning: to spill
+  sentence: シャツにコーヒー{こぼしちゃった}。
+  translation: I spilled coffee on my shirt.
+  source: tatoeba:12068191
+  voice: mature-female
+
+- id: shuuri
+  word: 修理[しゅうり]
+  type: suru
+  meaning: repair
+  sentence: これ、{修理[しゅうり]}できますか？
+  translation: Can this be repaired?
+  voice: mature-male
+
+- id: kooto
+  word: コート
+  meaning: coat
+  sentence: "{コート}、ここにかけていい？"
+  translation: Can I hang my coat here?
+  voice: mature-female
+
+- id: hangaa
+  word: ハンガー
+  meaning: (clothes) hanger
+  sentence: コート、この{ハンガー}使[つか]って。
+  translation: Use this hanger for your coat.
+  voice: female
+
+- id: sakihodo
+  word: 先[さき]ほど
+  meaning: a little while ago (polite for さっき)
+  sentence: "{先[さき]ほど}お電話[でんわ]した田中[たなか]です。"
+  translation: This is Tanaka, I called a little while ago.
+  voice: mature-female
+
+- id: sashimi
+  word: 刺身[さしみ]
+  meaning: sashimi (sliced raw fish)
+  sentence: "{刺身[さしみ]}、食[た]べられる？"
+  translation: Can you eat sashimi?
+  voice: female
+
+- id: saraishuu
+  word: 再来週[さらいしゅう]
+  meaning: the week after next
+  sentence: "{再来週[さらいしゅう]}の木曜日[もくようび]はどう？"
+  translation: How about Thursday the week after next?
+  source: tatoeba:170804
+  voice: male
+
+- id: kemuri
+  word: 煙[けむり]
+  meaning: smoke
+  sentence: "{煙[けむり]}で何[なに]も見[み]えない！"
+  translation: I can't see anything through the smoke!
+  voice: mature-male
+
+- id: daidokoro
+  word: 台所[だいどころ]
+  meaning: kitchen (the traditional word)
+  sentence: "{台所[だいどころ]}を使[つか]ってもいいですか？"
+  translation: May I use the kitchen?
+  voice: mature-female
+
+- id: sutairu
+  word: スタイル
+  meaning: figure, body shape; style
+  sentence: "{スタイル}いいね。"
+  translation: You have a great figure.
+  source: tatoeba:92717
+  voice: female
+  sentence_note: A compliment on someone's body shape, so only say it to people you know well.
+
+- id: kimazui
+  word: 気[き]まずい
+  meaning: awkward
+  sentence: 誰[だれ]も話[はな]さなくて{気[き]まずかった}。
+  translation: Nobody talked, it was so awkward.
+  voice: mature-female
+
+- id: taishite
+  word: 大[たい]して
+  meaning: (not) very, (not) particularly (plays something down)
+  sentence: "{大[たい]して}難[むずか]しくないよ。"
+  translation: It's not very difficult.
+  source: tatoeba:11660439
+  voice: mature-male
+  sentence_accent: タ＼イシテ ムズカシ＼クナイヨ
+
+- id: pasuwaado
+  word: パスワード
+  meaning: password
+  sentence: "{パスワード}、何[なん]だったっけ？"
+  translation: What was the password again?
+  voice: mature-female
+
+- id: tabi
+  word: 旅[たび]
+  meaning: journey, trip (more poetic than 旅行)
+  sentence: 長[なが]い{旅[たび]}だったね。
+  translation: That was a long journey.
+  voice: male
+
+- id: mayoneezu
+  word: マヨネーズ
+  meaning: mayonnaise
+  sentence: "{マヨネーズ}かけすぎだよ。"
+  translation: You're putting on way too much mayonnaise.
+  voice: female
+  sentence_accent: マヨネ＼エズ カケスギダ＼ヨ
+
+- id: hitomishiri
+  word: 人見知[ひとみし]り
+  type: suru
+  meaning: shyness with strangers
+  sentence: この子[こ]、{人[ひと]見知[みし]り}なんです。
+  translation: This little one is shy with strangers.
+  voice: mature-female
+
+- id: tenshon
+  word: テンション
+  meaning: energy level, excitement (of a person)
+  sentence: 今日[きょう]は{テンション}高[たか]いね。
+  translation: You're full of energy today.
+  voice: mature-male
+  note: It does not mean "tension".
+
+- id: yakitori
+  word: 焼[や]き鳥[とり]
+  meaning: yakitori (grilled chicken skewers)
+  sentence: "{焼[や]き鳥[とり]}とビール、最高[さいこう]だね。"
+  translation: "Yakitori and beer: nothing better."
+  voice: female
+
+- id: surippa
+  word: スリッパ
+  meaning: slippers
+  sentence: "{スリッパ}、どうぞ。"
+  translation: Here, some slippers for you.
+  voice: mature-female
+
+- id: tojiru
+  word: 閉[と]じる
+  type: ichidan
+  meaning: to close (eyes, a book, an umbrella)
+  sentence: 目[め]を{閉[と]じて}。
+  translation: Close your eyes.
+  source: tatoeba:10780382
+  voice: male
+
+- id: dorobou
+  word: 泥棒[どろぼう]
+  meaning: thief, burglar
+  sentence: 隣[となり]の家[いえ]に{泥棒[どろぼう]}が入[はい]ったって。
+  translation: I heard the house next door got broken into.
+  voice: female
+
+- id: nigai
+  word: 苦[にが]い
+  meaning: bitter
+  sentence: このコーヒー、{苦[にが]}すぎる。
+  translation: This coffee is too bitter.
+  source: tatoeba:1063564
+  voice: female
+  sentence_accent: コノ コオヒ＼イ ニガスギ＼ル
+
+- id: enerugii
+  word: エネルギー
+  meaning: energy
+  sentence: 子供[こども]って{エネルギー}がすごいよね。
+  translation: Kids have so much energy, don't they?
+  voice: mature-male
+
+- id: danbooru
+  word: 段[だん]ボール
+  meaning: cardboard, cardboard box
+  sentence: "{段[だん]ボール}、まだ捨[す]てないで。"
+  translation: Don't throw out the cardboard boxes yet.
+  voice: mature-female
+
+- id: hageshii
+  word: 激[はげ]しい
+  meaning: intense, violent, heavy (rain)
+  sentence: 雨[あめ]、{激[はげ]しく}なってきたね。
+  translation: The rain's getting heavier.
+  voice: mature-female
+
+- id: bando
+  word: バンド
+  meaning: (music) band
+  sentence: 好[す]きな{バンド}は？
+  translation: What bands do you like?
+  source: tatoeba:11582518
+  voice: male

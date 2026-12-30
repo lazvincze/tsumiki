@@ -1,0 +1,402 @@
+- id: namae
+  word: 名前[なまえ]
+  meaning: name
+  sentence: ごめん、{名前[なまえ]}何[なん]だっけ？
+  translation: Sorry, what was your name again?
+  source: tatoeba:3179527
+  voice: mature-male
+  sentence_accent: ゴメン ナマエ ナ＼ンダッケ
+  sentence_note: っけ asks about something you have forgotten.
+
+- id: nanmai
+  word: 何枚[なんまい]
+  meaning: how many (flat things)
+  sentence: 写真[しゃしん]、{何枚[なんまい]}撮[と]ったの？
+  translation: How many photos did you take?
+  voice: male
+  note: 枚 counts flat things such as paper, plates, shirts and tickets.
+
+- id: shimau
+  word: しまう
+  type: godan
+  meaning: to put away
+  sentence: それ、もう{しまって}いいよ。
+  translation: You can put that away now.
+  voice: female
+  sentence_accent: ソレ モ＼オ シマッテイ＼イヨ
+  note: After a て-form it means "to do completely" or "to end up doing".
+
+- id: me
+  word: 目[め]
+  meaning: eye
+  sentence: この子[こ]、{目[め]}が大[おお]きいね。
+  translation: This kid has big eyes.
+  voice: male
+
+- id: kitto
+  word: きっと
+  meaning: surely, I'm sure
+  sentence: "{きっと}大丈夫[だいじょうぶ]だよ。"
+  translation: I'm sure it'll be fine.
+  voice: mature-female
+  accent: 0
+
+- id: douiu
+  word: どういう
+  meaning: what kind of; how, in what way
+  sentence: それ、{どういう}意味[いみ]？
+  translation: What does that mean?
+  source: tatoeba:342144
+  voice: male
+
+- id: saki
+  word: 先[さき]
+  meaning: ahead, first; tip, end
+  sentence: "{先[さき]}に行[い]ってて。"
+  translation: Go on ahead without me.
+  voice: female
+
+- id: neru
+  word: 寝[ね]る
+  type: ichidan
+  meaning: to sleep, to go to bed
+  sentence: まだ{寝[ね]ない}の？
+  translation: Aren't you going to bed yet?
+  voice: mature-male
+  sentence_accent: マ＼ダ ネナイノ
+
+- id: nagai
+  word: 長[なが]い
+  meaning: long
+  sentence: これ、{長[なが]く}なりそう？
+  translation: Is this going to take long?
+  voice: male
+  sentence_note: "〜そう after a verb without its ます means \"looks like it will …\": なりそう, \"looks like it will become\"."
+
+- id: anata
+  word: あなた
+  meaning: you (neutral, often left out)
+  sentence: これ、{あなた}のですか？
+  translation: Is this yours?
+  voice: mature-male
+  note: Not used to teachers, bosses or other superiors. Say the name with さん or a title such as 先生 instead.
+
+- id: kotoshi
+  word: 今年[ことし]
+  meaning: this year
+  sentence: "{今年[ことし]}はいろいろあったね。"
+  translation: A lot happened this year, didn't it?
+  voice: male
+
+- id: ohayou
+  word: おはよう
+  meaning: good morning
+  sentence: "{おはよう}。早[はや]いね。"
+  translation: Good morning. You're up early.
+  voice: mature-female
+  note: The polite form is おはようございます.
+
+- id: konoaida
+  word: この間[あいだ]
+  meaning: the other day, recently (like この前)
+  sentence: "{この間[あいだ]}はありがとう。"
+  translation: Thanks for the other day.
+  source: tatoeba:9518237
+  voice: mature-female
+  accent: 0
+  note: Often こないだ when speaking.
+
+- id: kao
+  word: 顔[かお]
+  meaning: face
+  sentence: どうしたの、その{顔[かお]}？
+  translation: What's with that face?
+  voice: mature-male
+
+- id: ganbaru
+  word: 頑張[がんば]る
+  type: godan
+  meaning: to do one's best, to try hard, to hang in there
+  sentence: 次[つぎ]はもっと{頑張[がんば]ります}。
+  translation: I'll try harder next time.
+  source: tatoeba:10056891
+  voice: female
+
+- id: odaijini
+  word: お大事[だいじ]に
+  meaning: get well soon, take care
+  sentence: "{お大事[だいじ]に}。ちゃんと寝[ね]てね。"
+  translation: Get well soon. Make sure you get some sleep.
+  voice: male
+  sentence_accent: オダイジニ チャントネテネ
+  note: Said to someone who is ill or hurt.
+
+- id: koro
+  word: 頃[ころ]
+  meaning: time, around (when)
+  sentence: 子供[こども]の{頃[ころ]}、よくここに来[き]てたんだ。
+  translation: I used to come here a lot when I was a kid.
+  voice: mature-male
+  note: Often read ごろ after a time, as in 三時頃, "around three".
+
+- id: kankei
+  word: 関係[かんけい]
+  type: suru
+  meaning: relationship, connection
+  sentence: 仕事[しごと]とは{関係[かんけい]}ない話[はなし]だよ。
+  translation: It has nothing to do with work.
+  voice: female
+
+- id: nihongo
+  word: 日本語[にほんご]
+  meaning: Japanese (language)
+  sentence: "{日本語[にほんご]}、ちょっとだけわかります。"
+  translation: I understand a little Japanese.
+  voice: male
+
+- id: nannen
+  word: 何年[なんねん]
+  meaning: how many years; what year
+  sentence: 日本[にほん]に来[き]て{何年[なんねん]}ですか？
+  translation: How many years have you been in Japan?
+  voice: mature-female
+  note: Years are number + 年. Four years is 四年 (よねん).
+
+- id: tanoshii
+  word: 楽[たの]しい
+  meaning: fun, enjoyable
+  sentence: 一緒[いっしょ]にいると{楽[たの]しい}よ。
+  translation: It's fun being with you.
+  source: tatoeba:13201555
+  voice: female
+  sentence_note: "と after a plain verb can mean \"when\" or \"whenever\": 一緒にいると, \"when we are together\"."
+
+- id: hen-strange
+  word: 変[へん]
+  type: na
+  meaning: strange, weird
+  sentence: "{変[へん]}なこと聞[き]いてもいい？"
+  translation: Can I ask you something strange?
+  source: tatoeba:3559173
+  voice: male
+
+- id: gyaku
+  word: 逆[ぎゃく]
+  meaning: the opposite, the other way around
+  sentence: え、それ{逆[ぎゃく]}じゃない？
+  translation: Wait, isn't that the other way around?
+  voice: mature-female
+
+- id: wasureru
+  word: 忘[わす]れる
+  type: ichidan
+  meaning: to forget
+  sentence: ごめん、{忘[わす]れてた}！
+  translation: Sorry, I forgot!
+  voice: mature-male
+
+- id: ocha
+  word: お茶[ちゃ]
+  meaning: tea
+  sentence: "{お茶[ちゃ]}でも飲[の]む？"
+  translation: Do you want some tea or something?
+  voice: female
+  sentence_note: お茶でも means "tea or something". It makes an offer less direct.
+
+- id: tame
+  word: ため
+  meaning: for (the sake of), in order to
+  sentence: みんなの{ため}に作[つく]ったんだよ。
+  translation: I made it for everyone.
+  voice: male
+
+- id: okkee
+  word: オッケー
+  meaning: OK
+  sentence: それで{オッケー}です。
+  translation: That's OK with me.
+  source: tatoeba:4919256
+  voice: mature-male
+
+- id: daigaku
+  word: 大学[だいがく]
+  meaning: university, college
+  sentence: "{大学[だいがく]}はどこに行[い]ったの？"
+  translation: Where did you go to college?
+  voice: male
+
+- id: ashita
+  word: 明日[あした]
+  meaning: tomorrow
+  sentence: "{明日[あした]}また来[く]るね。"
+  translation: I'll come again tomorrow.
+  voice: mature-female
+
+- id: hirugohan
+  word: 昼[ひる]ご飯[はん]
+  meaning: lunch
+  sentence: もう{昼[ひる]ご飯[はん]}食[た]べた？
+  translation: Have you had lunch yet?
+  voice: mature-male
+  note: Also just お昼.
+
+- id: hanasu
+  word: 話[はな]す
+  type: godan
+  meaning: to speak, to talk
+  sentence: 誰[だれ]と{話[はな]してた}の？
+  translation: Who were you talking to?
+  voice: male
+
+- id: oyasumi
+  word: おやすみ
+  meaning: good night
+  sentence: "{おやすみ}、また明日[あした]ね。"
+  translation: Good night, see you tomorrow.
+  voice: mature-male
+  note: Said when going to bed or parting late at night. The polite form is おやすみなさい.
+
+- id: mondai
+  word: 問題[もんだい]
+  meaning: problem, question
+  sentence: それで{問題[もんだい]}ないよ。
+  translation: That's no problem.
+  voice: female
+  sentence_accent: ソレデ モンダイナ＼イヨ
+
+- id: oshieru
+  word: 教[おし]える
+  type: ichidan
+  meaning: to tell, to show; to teach
+  sentence: どこにいるか{教[おし]えて}。
+  translation: Tell me where you are.
+  voice: mature-male
+
+- id: shaberu
+  word: 喋[しゃべ]る
+  type: godan
+  meaning: to talk, to chat (more casual than 話す)
+  sentence: 今日[きょう]はよく{喋[しゃべ]る}ね。
+  translation: You're talkative today.
+  voice: mature-female
+
+- id: agaru
+  word: 上[あ]がる
+  type: godan
+  meaning: to go up, to rise; to come in (to a home)
+  sentence: "{上[あ]がって}お茶[ちゃ]でもどうですか？"
+  translation: Won't you come in and have some tea?
+  source: tatoeba:9550202
+  voice: mature-male
+
+- id: choudo
+  word: ちょうど
+  meaning: just, exactly
+  sentence: 私[わたし]も{ちょうど}同[おな]じこと考[かんが]えてた！
+  translation: I was just thinking the same thing!
+  source: tatoeba:10786744
+  voice: mature-female
+
+- id: byou
+  word: 秒[びょう]
+  meaning: second (unit of time)
+  sentence: あと{十秒[じゅうびょう]}！
+  translation: Ten more seconds!
+  voice: male
+
+- id: tsuyoi
+  word: 強[つよ]い
+  meaning: strong; good (at a game or sport)
+  sentence: "{強[つよ]い}ね！またやろう。"
+  translation: You're good! Let's play again.
+  voice: mature-male
+
+- id: mizu
+  word: 水[みず]
+  meaning: water
+  sentence: お{水[みず]}もらえますか？
+  translation: Could I have some water?
+  voice: mature-female
+
+- id: hitsuyou
+  word: 必要[ひつよう]
+  type: na
+  meaning: necessary; need
+  sentence: 無理[むり]して行[い]く{必要[ひつよう]}ないよ。
+  translation: You don't need to force yourself to go.
+  source: tatoeba:232076
+  voice: male
+
+- id: otsukaresama
+  word: お疲[つか]れ様[さま]
+  meaning: good work, thanks for your hard work
+  sentence: "{お疲[つか]れ様[さま]}でした！また明日[あした]。"
+  translation: Good work today! See you tomorrow.
+  voice: female
+  note: Said to colleagues when finishing work, and as a greeting at work. お疲れ is the casual version.
+
+- id: okuru
+  word: 送[おく]る
+  type: godan
+  meaning: to send; to take (someone somewhere)
+  sentence: 家[いえ]まで車[くるま]で{送[おく]ろう}か？
+  translation: Shall I drive you home?
+  source: tatoeba:12072809
+  voice: mature-female
+
+- id: uso
+  word: 嘘[うそ]
+  meaning: lie; no way!
+  sentence: え、{嘘[うそ]}でしょ？
+  translation: What? You're kidding, right?
+  voice: male
+
+- id: pan
+  word: パン
+  meaning: bread
+  sentence: そこの{パン}、食[た]べるの？
+  translation: Are you going to eat that bread?
+  source: tatoeba:8737198
+  voice: female
+
+- id: koukou
+  word: 高校[こうこう]
+  meaning: high school
+  sentence: どこの{高校[こうこう]}に行[い]ってるの？
+  translation: Which high school do you go to?
+  source: tatoeba:11700289
+  voice: male
+
+- id: baai
+  word: 場合[ばあい]
+  meaning: case, situation
+  sentence: その{場合[ばあい]}はどうすればいいの？
+  translation: What should I do in that case?
+  source: tatoeba:2349428
+  voice: mature-female
+  accent: 0
+
+- id: tteiuka
+  word: っていうか
+  meaning: or rather, I mean (casual)
+  sentence: "{っていうか}、もう終[お]わったよ。"
+  translation: I mean, it's already over.
+  voice: male
+  accent: [0, 2]
+  note: Also shortened to ていうか or てか.
+
+- id: denwa
+  word: 電話[でんわ]
+  type: suru
+  meaning: phone; phone call
+  sentence: 明日[あした]の朝[あさ]、{電話[でんわ]}するよ。
+  translation: I'll call you tomorrow morning.
+  source: tatoeba:80276
+  voice: female
+
+- id: atama
+  word: 頭[あたま]
+  meaning: head; mind, brain
+  sentence: お前[まえ]、{頭[あたま]}いいな。
+  translation: Man, you're smart.
+  voice: mature-male

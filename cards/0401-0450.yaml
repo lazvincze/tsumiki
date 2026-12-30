@@ -1,0 +1,394 @@
+- id: nihonjin
+  word: 日本人[にほんじん]
+  meaning: Japanese person
+  sentence: "{日本人[にほんじん]}の友達[ともだち]がいるんです。"
+  translation: I have a Japanese friend.
+  voice: female
+  note: "人 (じん) after a country means a person from there: アメリカ人 (American)."
+
+- id: sake
+  word: 酒[さけ]
+  meaning: alcohol; sake
+  sentence: お{酒[さけ]}は飲[の]みますか？
+  translation: Do you drink alcohol?
+  source: tatoeba:2876127
+  voice: mature-female
+  note: Usually お酒.
+
+- id: igai-unexpected
+  word: 意外[いがい]
+  type: na
+  meaning: unexpected, surprising
+  sentence: "{意外[いがい]}と美味[おい]しいね。"
+  translation: It's surprisingly good.
+  voice: male
+
+- id: yobu
+  word: 呼[よ]ぶ
+  type: godan
+  meaning: to call, to invite
+  sentence: 下[した]の名前[なまえ]で{呼[よ]んで}いい？
+  translation: Can I call you by your first name?
+  source: tatoeba:11635293
+  voice: female
+  sentence_accent: シタノ ナマエデ ヨンデイ＼イ
+  sentence_note: 下の名前 means "first name".
+
+- id: oya
+  word: 親[おや]
+  meaning: parent
+  sentence: 今日[きょう]、{親[おや]}が来[く]るんだ。
+  translation: My parents are coming today.
+  voice: male
+
+- id: asagohan
+  word: 朝[あさ]ご飯[はん]
+  meaning: breakfast
+  sentence: "{朝[あさ]ご飯[はん]}、いつも食[た]べないんだよね。"
+  translation: I never eat breakfast.
+  voice: mature-female
+  accent: 3
+  sentence_accent: アサゴ＼ハン イ＼ツモ タベ＼ナインダヨネ
+
+- id: aida
+  word: 間[あいだ]
+  meaning: between; while, during
+  sentence: 俺[おれ]がいない{間[あいだ]}に何[なに]かあった？
+  translation: Did anything happen while I was away?
+  voice: mature-male
+
+- id: hajimete
+  word: 初[はじ]めて
+  meaning: for the first time
+  sentence: ここは{初[はじ]めて}ですか？
+  translation: Is this your first time here?
+  source: tatoeba:224150
+  voice: mature-female
+
+- id: mendou
+  word: 面倒[めんどう]
+  type: na
+  meaning: trouble, hassle; care
+  sentence: "{面倒[めんどう]}なことになったね。"
+  translation: This has turned into a hassle.
+  voice: female
+  note: 面倒を見る means "to take care of".
+
+- id: basho
+  word: 場所[ばしょ]
+  meaning: place, location
+  sentence: "{場所[ばしょ]}、どこだっけ？"
+  translation: Where was the place again?
+  voice: mature-male
+
+- id: heya
+  word: 部屋[へや]
+  meaning: room
+  sentence: "{部屋[へや]}、きれいだね。"
+  translation: Your room is nice and tidy.
+  voice: mature-female
+
+- id: niku
+  word: 肉[にく]
+  meaning: meat
+  sentence: もっと{肉[にく]}が食[た]べたい。
+  translation: I want to eat more meat.
+  voice: male
+  sentence_accent: モ＼ット ニク＼ガ タベタ＼イ
+
+- id: mendokusai
+  word: めんどくさい
+  meaning: a pain, too much trouble (casual)
+  sentence: ご飯[はん]作[つく]るの、{めんどくさい}な。
+  translation: Cooking is such a pain.
+  voice: mature-male
+  note: Short for 面倒くさい.
+
+- id: miseru
+  word: 見[み]せる
+  type: ichidan
+  meaning: to show
+  sentence: 手[て]に持[も]ってるの、{見[み]せて}。
+  translation: Show me what's in your hand.
+  voice: mature-female
+
+- id: ochiru
+  word: 落[お]ちる
+  type: ichidan
+  meaning: to fall, to drop; to fail (a test)
+  sentence: これ、下[した]に{落[お]ちてた}よ。
+  translation: This was on the floor.
+  voice: male
+
+- id: hajimeru
+  word: 始[はじ]める
+  type: ichidan
+  meaning: to start (something)
+  sentence: じゃあ、{始[はじ]めましょう}。
+  translation: All right, let's begin.
+  voice: mature-female
+
+- id: zero
+  word: ゼロ
+  meaning: zero
+  sentence: "{ゼロ}が一[ひと]つ多[おお]くない？"
+  translation: Isn't there one zero too many?
+  voice: female
+  sentence_accent: ゼ＼ロガ ヒト＼ツ オ＼オクナイ
+
+- id: amai
+  word: 甘[あま]い
+  meaning: sweet; too easy on someone
+  sentence: 何[なに]か{甘[あま]い}物[もの]食[た]べたいな。
+  translation: I feel like eating something sweet.
+  voice: male
+  sentence_accent: ナ＼ニカ アマイモノ タベタ＼イナ
+
+- id: ojiichan
+  word: おじいちゃん
+  meaning: grandpa
+  sentence: "{おじいちゃん}の話[はなし]は長[なが]いよ。"
+  translation: Grandpa's stories are long.
+  voice: female
+  note: The more polite word is おじいさん, also used for any old man. 祖父 (そふ) is the formal word for your own grandfather.
+
+- id: mawaru
+  word: 回[まわ]る
+  type: godan
+  meaning: to turn, to go around
+  sentence: 今日[きょう]はいろんな店[みせ]を{回[まわ]った}よ。
+  translation: I went around to a lot of shops today.
+  voice: mature-male
+  note: 頭が回らない means "I can't think straight".
+
+- id: jugyou
+  word: 授業[じゅぎょう]
+  meaning: class, lesson
+  sentence: では、{授業[じゅぎょう]}を始[はじ]めます。
+  translation: Now, let's start the class.
+  source: tatoeba:10954030
+  voice: mature-female
+  sentence_note: では is the formal form of じゃあ.
+
+- id: ijou
+  word: 以上[いじょう]
+  meaning: more than, or more
+  sentence: これ{以上[いじょう]}食[た]べられない。
+  translation: I can't eat any more than this.
+  voice: male
+  sentence_note: "食べられない is \"can't eat\". Verbs like 食べる take られる for \"can\", others change their last sound: 会える."
+
+- id: konkai
+  word: 今回[こんかい]
+  meaning: this time
+  sentence: "{今回[こんかい]}は僕[ぼく]が出[だ]すよ。"
+  translation: I'll pay this time.
+  voice: mature-male
+  sentence_note: 出す here means "to pay" (お金を出す).
+
+- id: katachi
+  word: 形[かたち]
+  meaning: shape, form
+  sentence: 変[へん]な{形[かたち]}だね。
+  translation: What a strange shape.
+  voice: female
+
+- id: nokoru
+  word: 残[のこ]る
+  type: godan
+  meaning: to remain, to be left
+  sentence: ご飯[はん]、{残[のこ]ってる}？
+  translation: Is there any rice left?
+  voice: mature-female
+
+- id: akeru
+  word: 開[あ]ける
+  type: ichidan
+  meaning: to open (something)
+  sentence: 目[め]を{開[あ]けて}ください。
+  translation: Open your eyes, please.
+  source: tatoeba:79946
+  voice: mature-male
+
+- id: benkyou
+  word: 勉強[べんきょう]
+  type: suru
+  meaning: study
+  sentence: 今日[きょう]はちゃんと{勉強[べんきょう]}した？
+  translation: Did you study properly today?
+  voice: mature-female
+
+- id: koe
+  word: 声[こえ]
+  meaning: voice
+  sentence: 俺[おれ]、{声[こえ]}大[おお]きかった？
+  translation: Was I too loud?
+  voice: male
+
+- id: yoshi
+  word: よし
+  meaning: all right!, OK! (when starting or finishing something)
+  sentence: "{よし}、できた！"
+  translation: All right, done!
+  voice: mature-male
+
+- id: ashi
+  word: 足[あし]
+  meaning: foot, leg
+  sentence: "{足[あし]}が痛[いた]くなってきた。"
+  translation: My feet are starting to hurt.
+  voice: mature-female
+  sentence_note: "〜てくる can also show a change that has begun: 痛くなってきた, \"it has started to hurt\"."
+
+- id: doa
+  word: ドア
+  meaning: door
+  sentence: "{ドア}、開[あ]けておいて。"
+  translation: Leave the door open.
+  voice: female
+  sentence_note: 〜ておく means to do something and leave it that way, or to do it ahead of time.
+
+- id: atarashii
+  word: 新[あたら]しい
+  meaning: new
+  sentence: "{新[あたら]しい}仕事[しごと]はどう？"
+  translation: How's the new job?
+  voice: mature-female
+
+- id: soto
+  word: 外[そと]
+  meaning: outside
+  sentence: "{外[そと]}で食[た]べようよ。"
+  translation: Let's eat outside.
+  voice: male
+  sentence_accent: ソ＼トデ タベヨ＼オヨ
+
+- id: okyakusan
+  word: お客[きゃく]さん
+  meaning: customer, guest
+  sentence: 今日[きょう]は{お客[きゃく]さん}が少[すく]ないね。
+  translation: There aren't many customers today.
+  voice: female
+
+- id: ryouri
+  word: 料理[りょうり]
+  type: suru
+  meaning: cooking; dish, food
+  sentence: やっぱりお母[かあ]さんの{料理[りょうり]}が一番[いちばん]だね。
+  translation: Mom's cooking really is the best.
+  voice: male
+  sentence_accent: ヤッパ＼リ オカ＼アサンノ リョ＼オリガ イチ＼バンダネ
+
+- id: modoru
+  word: 戻[もど]る
+  type: godan
+  meaning: to go back, to return
+  sentence: すぐ{戻[もど]る}から待[ま]ってて。
+  translation: I'll be right back, so wait here.
+  voice: female
+
+- id: bangohan
+  word: 晩[ばん]ご飯[はん]
+  meaning: dinner (literally "night meal")
+  sentence: "{晩[ばん]ご飯[はん]}、もうできたよ。"
+  translation: Dinner's ready.
+  voice: mature-female
+  note: 夕飯 (ゆうはん) means the same. 晩 is evening or night, but on its own 夜 is more common.
+
+- id: sumu
+  word: 住[す]む
+  type: godan
+  meaning: to live, to reside
+  sentence: どこに{住[す]んでる}んですか？
+  translation: Where do you live?
+  voice: mature-male
+
+- id: nenkan
+  word: 年間[ねんかん]
+  meaning: for ... years
+  sentence: 日本[にほん]に{三年間[さんねんかん]}住[す]んでました。
+  translation: I lived in Japan for three years.
+  voice: mature-female
+  note: 間 (かん) marks a length of time, as in 一週間 (いっしゅうかん, one week) and 三日間 (みっかかん, three days).
+
+- id: sorekara
+  word: それから
+  meaning: after that, and then; also
+  sentence: "{それから}ずっと会[あ]ってない。"
+  translation: I haven't seen them since then.
+  voice: mature-male
+
+- id: korekara
+  word: これから
+  meaning: from now on; after this, now (about to do something)
+  sentence: "{これから}どうするの？"
+  translation: What are you going to do now?
+  voice: female
+
+- id: aaiu
+  word: ああいう
+  meaning: that kind of (we both know or see it)
+  sentence: "{ああいう}店[みせ]、好[す]きなんだよね。"
+  translation: I like that kind of place, you know.
+  voice: male
+
+- id: ano
+  word: あの
+  meaning: that (over there, or known to both)
+  sentence: "{あの}店[みせ]に入[はい]ろうよ。"
+  translation: Let's go into that shop over there.
+  voice: female
+  sentence_accent: アノ ミセ＼ニ ハイロ＼オヨ
+
+- id: kigasuru
+  word: 気[き]がする
+  type: irregular
+  meaning: to have a feeling, to feel like
+  sentence: なんか忘[わす]れた{気[き]がする}。
+  translation: I feel like I've forgotten something.
+  source: tatoeba:12508764
+  voice: male
+  sentence_accent: ナ＼ンカ ワスレタキガスル
+
+- id: dareka
+  word: 誰[だれ]か
+  meaning: someone, anyone
+  sentence: 車[くるま]の中[なか]に{誰[だれ]か}いたの？
+  translation: Was there anybody in the car?
+  source: tatoeba:8729256
+  voice: female
+
+- id: tokuni
+  word: 特[とく]に
+  meaning: particularly, especially
+  sentence: ううん、{特[とく]に}ないよ。
+  translation: No, nothing in particular.
+  voice: mature-male
+
+- id: isogashii
+  word: 忙[いそが]しい
+  meaning: busy
+  sentence: ごめん、今[いま]ちょっと{忙[いそが]しい}。
+  translation: Sorry, I'm a bit busy right now.
+  voice: female
+
+- id: dondon
+  word: どんどん
+  meaning: rapidly, more and more
+  sentence: "{どんどん}大[おお]きくなるね。"
+  translation: They just keep getting bigger, don't they?
+  voice: mature-male
+
+- id: ichigatsu
+  word: 一月[いちがつ]
+  meaning: January
+  sentence: "{一月[いちがつ]}に日本[にほん]に行[い]くんだ。"
+  translation: I'm going to Japan in January.
+  voice: mature-female
+
+- id: onaka
+  word: お腹[なか]
+  meaning: stomach, belly
+  sentence: もう{お腹[なか]}いっぱい。
+  translation: I'm full.
+  voice: mature-female

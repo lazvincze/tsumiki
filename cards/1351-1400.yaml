@@ -1,0 +1,384 @@
+- id: seiri
+  word: 整理[せいり]
+  type: suru
+  meaning: sorting out, putting in order
+  sentence: ちょっと頭[あたま]を{整理[せいり]}させて。
+  translation: Let me get my thoughts in order.
+  source: tatoeba:2700228
+  voice: male
+  sentence_note: "〜させて is a casual way to ask \"let me …\": 整理する (to sort out), 整理させて (let me sort out)."
+
+- id: teeburu
+  word: テーブル
+  meaning: table
+  sentence: "{テーブル}の上[うえ]に置[お]いといて。"
+  translation: Leave it on the table.
+  voice: mature-female
+
+- id: doukyuusei
+  word: 同級生[どうきゅうせい]
+  meaning: classmate, someone in the same year at school
+  sentence: あの二人[ふたり]は{同級生[どうきゅうせい]}なんです。
+  translation: Those two were in the same year at school.
+  source: tatoeba:11569776
+  voice: male
+
+- id: hashikko
+  word: 端[はし]っこ
+  meaning: the edge, the end, the corner
+  sentence: "{端[はし]っこ}に座[すわ]ろうよ。"
+  translation: Let's sit at the end.
+  voice: mature-male
+
+- id: hyouka
+  word: 評価[ひょうか]
+  type: suru
+  meaning: rating, evaluation
+  sentence: この店[みせ]は{評価[ひょうか]}が高[たか]いよ。
+  translation: This place has good ratings.
+  voice: male
+
+- id: maiku
+  word: マイク
+  meaning: microphone
+  sentence: "{マイク}、入[はい]ってないよ。"
+  translation: Your mic's not on.
+  voice: female
+
+- id: doubutsuen
+  word: 動物園[どうぶつえん]
+  meaning: zoo
+  sentence: "{動物園[どうぶつえん]}行[い]くの、久[ひさ]しぶりだね。"
+  translation: It's been a while since we went to a zoo, hasn't it?
+  voice: mature-female
+
+- id: motomeru
+  word: 求[もと]める
+  type: ichidan
+  meaning: to seek, to want, to ask for
+  sentence: そこまで{求[もと]めてない}よ。
+  translation: I'm not asking for that much.
+  voice: female
+
+- id: chika
+  word: 地下[ちか]
+  meaning: underground, basement
+  sentence: 駐車場[ちゅうしゃじょう]は{地下[ちか]}にあります。
+  translation: The parking lot is underground.
+  voice: female
+
+- id: yononaka
+  word: 世[よ]の中[なか]
+  meaning: the world, society
+  sentence: "{世[よ]の中[なか]}、狭[せま]いね。"
+  translation: It's a small world.
+  source: tatoeba:143474
+  voice: mature-male
+
+- id: resutoran
+  word: レストラン
+  meaning: restaurant
+  sentence: この辺[へん]にいい{レストラン}ある？
+  translation: Are there any good restaurants around here?
+  source: tatoeba:8997670
+  voice: mature-female
+  sentence_accent: コノヘンニ イ＼イ レ＼ストラン ア＼ル
+
+- id: iikagen
+  word: いい加減[かげん]
+  type: na
+  meaning: enough (of that); careless, sloppy
+  sentence: もう{いい加減[かげん]}にして！
+  translation: That's enough already!
+  voice: mature-female
+
+- id: koppu
+  word: コップ
+  meaning: glass, cup (for water, juice …)
+  sentence: この{コップ}、きれい？
+  translation: Is this glass clean?
+  source: tatoeba:11505801
+  voice: mature-female
+
+- id: shuugakuryokou
+  word: 修学旅行[しゅうがくりょこう]
+  meaning: school trip
+  sentence: "{修学[しゅうがく]旅行[りょこう]}、楽[たの]しかった？"
+  translation: Did you have fun on your school trip?
+  voice: mature-male
+
+- id: taiken
+  word: 体験[たいけん]
+  type: suru
+  meaning: (first-hand) experience, trying something out
+  sentence: 一度[いちど]{体験[たいけん]}してみたいな。
+  translation: I'd like to try it for myself once.
+  voice: female
+  sentence_accent: イチド タイケンシテミタ＼イナ
+
+- id: hara
+  word: 腹[はら]
+  meaning: belly, stomach (rough)
+  sentence: "{腹[はら]}減[へ]ったな。"
+  translation: Man, I'm hungry.
+  voice: male
+
+- id: fan
+  word: ファン
+  meaning: fan (of a team, a singer …)
+  sentence: どのチームの{ファン}なの？
+  translation: Which team are you a fan of?
+  source: tatoeba:200385
+  voice: female
+
+- id: masani
+  word: まさに
+  meaning: exactly, precisely
+  sentence: そう、{まさに}それ！
+  translation: Yes, exactly that!
+  voice: male
+
+- id: koujou
+  word: 工場[こうじょう]
+  meaning: factory
+  sentence: "{工場[こうじょう]}で働[はたら]いてます。"
+  translation: I work in a factory.
+  source: tatoeba:10098195
+  voice: mature-female
+
+- id: kissaten
+  word: 喫茶店[きっさてん]
+  meaning: café (old-style)
+  sentence: あの{喫茶店[きっさてん]}のケーキ、美味[おい]しいよ。
+  translation: The cake at that café is good.
+  voice: mature-male
+
+- id: chizu
+  word: 地図[ちず]
+  meaning: map
+  sentence: ちょっと{地図[ちず]}を見[み]せてくれる？
+  translation: Could you show me the map for a second?
+  voice: mature-male
+
+- id: maamaa
+  word: まあまあ
+  meaning: okay, so-so; now, now
+  sentence: うん、{まあまあ}かな。
+  translation: Yeah, so-so, I guess.
+  voice: male
+  accent: 1
+
+- id: machigai
+  word: 間違[まちが]い
+  meaning: mistake, error
+  sentence: "{間違[まちが]い}があったら教[おし]えてね。"
+  translation: Let me know if there are any mistakes.
+  voice: mature-male
+
+- id: annai
+  word: 案内[あんない]
+  type: suru
+  meaning: showing around, guiding
+  sentence: 町[まち]を{案内[あんない]}しましょうか？
+  translation: Shall I show you around town?
+  source: tatoeba:1256368
+  voice: mature-female
+
+- id: kaburu
+  word: かぶる
+  type: godan
+  meaning: to overlap, to clash; to wear (on the head)
+  sentence: その日[ひ]、他[ほか]の予定[よてい]と{かぶってて}。
+  translation: I already have other plans that day.
+  voice: male
+  sentence_accent: ソノヒ ホカノ ヨテエト カブ＼ッテテ
+
+- id: katamaru
+  word: 固[かた]まる
+  type: godan
+  meaning: to freeze (computer); to harden, to set
+  sentence: あ、またパソコン{固[かた]まった}。
+  translation: Ugh, my computer froze again.
+  voice: female
+
+- id: tsuika
+  word: 追加[ついか]
+  type: suru
+  meaning: addition, ordering more
+  sentence: すみません、{追加[ついか]}いいですか？
+  translation: Excuse me, can we order some more?
+  voice: male
+
+- id: kyuuryou
+  word: 給料[きゅうりょう]
+  meaning: salary, pay
+  sentence: "{給料[きゅうりょう]}、もう入[はい]った？"
+  translation: Has your pay come in yet?
+  voice: mature-male
+
+- id: sedai
+  word: 世代[せだい]
+  meaning: generation
+  sentence: "{世代[せだい]}が違[ちが]うからね。"
+  translation: Well, we're from different generations.
+  voice: mature-female
+
+- id: settei
+  word: 設定[せってい]
+  type: suru
+  meaning: settings, setting up
+  sentence: "{設定[せってい]}、どこで変[か]えるの？"
+  translation: Where do I change the settings?
+  voice: mature-male
+
+- id: boushi
+  word: 帽子[ぼうし]
+  meaning: hat, cap
+  sentence: "{帽子[ぼうし]}、忘[わす]れてるよ。"
+  translation: You're forgetting your hat.
+  voice: female
+
+- id: keikaku
+  word: 計画[けいかく]
+  type: suru
+  meaning: plan, planning
+  sentence: 旅行[りょこう]の{計画[けいかく]}を立[た]てようよ。
+  translation: Let's plan our trip.
+  voice: female
+  sentence_accent: リョコオノ ケエカクオ タテヨ＼オヨ
+
+- id: koshi
+  word: 腰[こし]
+  meaning: lower back, waist, hips
+  sentence: 母[はは]は{腰[こし]}が悪[わる]いんです。
+  translation: My mother has a bad back.
+  voice: mature-male
+
+- id: gorufu
+  word: ゴルフ
+  meaning: golf
+  sentence: "{ゴルフ}はいつ始[はじ]めたんですか？"
+  translation: When did you start playing golf?
+  voice: male
+
+- id: poketto
+  word: ポケット
+  meaning: pocket
+  sentence: 鍵[かぎ]なら{ポケット}に入[はい]ってるよ。
+  translation: The keys are in my pocket.
+  voice: mature-female
+
+- id: shorui
+  word: 書類[しょるい]
+  meaning: documents, papers
+  sentence: "{書類[しょるい]}はもう出[だ]した？"
+  translation: Have you handed in the documents yet?
+  voice: male
+
+- id: tachiba
+  word: 立場[たちば]
+  meaning: position, standpoint
+  sentence: 私[わたし]の{立場[たちば]}も考[かんが]えてよ。
+  translation: Think about my position too.
+  voice: mature-female
+
+- id: dansei
+  word: 男性[だんせい]
+  meaning: man, male (polite)
+  sentence: あの{男性[だんせい]}、お知[し]り合[あ]いですか？
+  translation: Do you know that man?
+  voice: male
+  sentence_accent: アノダンセエ オシリアイデ＼スカ
+
+- id: tsui
+  word: つい
+  meaning: (do something) without meaning to; just (a moment ago, yesterday …)
+  sentence: "{つい}たくさん買[か]っちゃった。"
+  translation: I ended up buying a lot.
+  voice: mature-female
+
+- id: rekishi
+  word: 歴史[れきし]
+  meaning: history
+  sentence: この店[みせ]、結構[けっこう]{歴史[れきし]}があるんだよ。
+  translation: This place has quite a history.
+  voice: mature-male
+
+- id: anshin
+  word: 安心[あんしん]
+  type: suru
+  meaning: relief, peace of mind
+  sentence: それ聞[き]いて{安心[あんしん]}したよ。
+  translation: I'm relieved to hear that.
+  source: tatoeba:2955235
+  voice: female
+
+- id: ikaga
+  word: いかが
+  meaning: how about (some …)?, how is …? (polite)
+  sentence: お茶[ちゃ]は{いかが}ですか？
+  translation: Would you like some tea?
+  voice: mature-male
+
+- id: ikkini
+  word: 一気[いっき]に
+  meaning: in one go, all at once
+  sentence: "{一気[いっき]に}飲[の]んじゃった。"
+  translation: I drank it all in one go.
+  voice: female
+  sentence_accent: イ＼ッキニ ノ＼ンジャッタ
+
+- id: ukaru
+  word: 受[う]かる
+  type: godan
+  meaning: to pass (an exam)
+  sentence: 試験[しけん]、{受[う]かった}よ！
+  translation: I passed the exam!
+  voice: male
+  note: "Do not confuse it with 受ける: 試験を受ける only means \"to take an exam\"."
+
+- id: gomu
+  word: ゴム
+  meaning: rubber; rubber band
+  sentence: これ、{ゴム}でできてるの？
+  translation: Is this made of rubber?
+  voice: mature-female
+
+- id: katei
+  word: 家庭[かてい]
+  meaning: home, household, family life
+  sentence: うちは普通[ふつう]の{家庭[かてい]}だよ。
+  translation: We're just an ordinary family.
+  voice: male
+
+- id: shujutsu
+  word: 手術[しゅじゅつ]
+  type: suru
+  meaning: surgery, operation
+  sentence: 来週[らいしゅう]、{手術[しゅじゅつ]}を受[う]けるんです。
+  translation: I'm having surgery next week.
+  voice: mature-female
+
+- id: kanchigai
+  word: 勘違[かんちが]い
+  type: suru
+  meaning: misunderstanding, getting it wrong
+  sentence: ごめん、{勘違[かんちが]い}してた。
+  translation: Sorry, I got it wrong.
+  voice: male
+
+- id: nakama
+  word: 仲間[なかま]
+  meaning: companion, one's group, fellow
+  sentence: いい{仲間[なかま]}ができてよかったね。
+  translation: I'm glad you've found a good group of friends.
+  voice: mature-male
+  sentence_accent: イ＼イ ナカマ＼ガ デ＼キテ ヨ＼カッタネ
+
+- id: nabe
+  word: 鍋[なべ]
+  meaning: hot pot (dish); pot, pan
+  sentence: 今度[こんど]うちで{鍋[なべ]}しない？
+  translation: Want to have hot pot at my place sometime?
+  voice: female
+  sentence_accent: コ＼ンド ウチデ ナ＼ベ シナイ

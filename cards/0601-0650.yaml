@@ -1,0 +1,382 @@
+- id: aku
+  word: 空[あ]く
+  type: godan
+  meaning: to become empty, to be free (time, seat)
+  sentence: 明日[あした]の夜[よる]って{空[あ]いてる}？
+  translation: Are you free tomorrow night?
+  source: tatoeba:8814342
+  voice: female
+
+- id: osoi
+  word: 遅[おそ]い
+  meaning: late; slow
+  sentence: ごめん、{遅[おそ]く}なった！
+  translation: Sorry I'm late!
+  voice: male
+
+- id: yokka
+  word: 四日[よっか]
+  meaning: the fourth (of the month); four days
+  sentence: "{四日[よっか]}の夜[よる]なら空[あ]いてるよ。"
+  translation: I'm free on the evening of the fourth.
+  voice: female
+
+- id: jiki
+  word: 時期[じき]
+  meaning: period, time of year
+  sentence: この{時期[じき]}はいつもこんなに暑[あつ]いの？
+  translation: Is it always this hot at this time of year?
+  voice: mature-female
+
+- id: tomeru
+  word: 止[と]める
+  type: ichidan
+  meaning: to stop (something), to park
+  sentence: ここに車[くるま]を{止[と]めて}もいいですか？
+  translation: May I park my car here?
+  voice: male
+  note: やめる, "to quit", is sometimes written the same way.
+
+- id: mairu
+  word: 参[まい]る
+  type: godan
+  meaning: to come, to go (humble)
+  sentence: はい、すぐ{参[まい]ります}！
+  translation: Yes, I'll be right there!
+  voice: mature-male
+  note: "Station announcements use it for trains: 電車が参ります."
+
+- id: itsuka-fifth
+  word: 五日[いつか]
+  meaning: the fifth (of the month); five days
+  sentence: "{五日[いつか]}までに決[き]めてね。"
+  translation: Decide by the fifth, OK?
+  voice: male
+
+- id: kuchi
+  word: 口[くち]
+  meaning: mouth
+  sentence: "{口[くち]}を大[おお]きく開[あ]けて。"
+  translation: Open your mouth wide.
+  voice: mature-female
+
+- id: kyuuni
+  word: 急[きゅう]に
+  meaning: suddenly
+  sentence: "{急[きゅう]に}寒[さむ]くなったよね？"
+  translation: It suddenly got cold, didn't it?
+  source: tatoeba:9159146
+  voice: mature-male
+
+- id: kirai
+  word: 嫌[きら]い
+  type: na
+  meaning: disliked; to dislike, to hate
+  sentence: ううん、{嫌[きら]い}じゃないよ。
+  translation: No, I don't dislike it.
+  voice: mature-female
+
+- id: muika
+  word: 六日[むいか]
+  meaning: the sixth (of the month); six days
+  sentence: "{六日[むいか]}は仕事[しごと]だから無理[むり]。"
+  translation: I can't on the sixth, I have work.
+  voice: mature-female
+
+- id: zenin
+  word: 全員[ぜんいん]
+  meaning: everyone, all members (of a group)
+  sentence: "{全員[ぜんいん]}来[く]るの？"
+  translation: Is everyone coming?
+  voice: male
+  accent: 0
+  sentence_accent: ゼンイン ク＼ルノ
+
+- id: wain
+  word: ワイン
+  meaning: wine
+  sentence: この{ワイン}、いくらだったの？
+  translation: How much was this wine?
+  voice: female
+
+- id: takusan
+  word: たくさん
+  meaning: many, a lot
+  sentence: "{たくさん}あるから大丈夫[だいじょうぶ]だよ。"
+  translation: There's plenty, so don't worry.
+  voice: mature-male
+  accent: 3
+
+- id: honnin
+  word: 本人[ほんにん]
+  meaning: the person in question
+  sentence: "{本人[ほんにん]}に聞[き]いてみたら？"
+  translation: Why don't you ask the person themselves?
+  voice: mature-female
+
+- id: kekkonshiki
+  word: 結婚式[けっこんしき]
+  meaning: wedding
+  sentence: 友達[ともだち]の{結婚式[けっこんしき]}に行[い]ってきた。
+  translation: I went to a friend's wedding.
+  voice: male
+
+- id: nebou
+  word: 寝坊[ねぼう]
+  type: suru
+  meaning: oversleeping
+  sentence: ごめん、{寝坊[ねぼう]}した！今[いま]から行[い]く！
+  translation: Sorry, I overslept! I'm on my way!
+  voice: male
+
+- id: nanoka
+  word: 七日[なのか]
+  meaning: the seventh (of the month); seven days
+  sentence: "{七日[なのか]}に電話[でんわ]しますね。"
+  translation: I'll call you on the seventh.
+  voice: mature-male
+
+- id: hajimaru
+  word: 始[はじ]まる
+  type: godan
+  meaning: to start, to begin (by itself)
+  sentence: 授業[じゅぎょう]は何時[なんじ]に{始[はじ]まる}の？
+  translation: What time does class start?
+  voice: female
+
+- id: hazu
+  word: はず
+  meaning: should be, supposed to be (expectation)
+  sentence: もう終[お]わってる{はず}だよ。
+  translation: It should be over by now.
+  voice: mature-male
+
+- id: warau
+  word: 笑[わら]う
+  type: godan
+  meaning: to laugh, to smile
+  sentence: そんなに{笑[わら]わないで}よ。
+  translation: Don't laugh at me like that.
+  voice: female
+
+- id: michi
+  word: 道[みち]
+  meaning: road, way
+  sentence: この{道[みち]}で合[あ]ってる？
+  translation: Is this the right way?
+  voice: male
+
+- id: youka
+  word: 八日[ようか]
+  meaning: the eighth (of the month); eight days
+  sentence: "{八日[ようか]}はどう？空[あ]いてる？"
+  translation: How about the eighth? Are you free?
+  voice: mature-female
+
+- id: chikaku
+  word: 近[ちか]く
+  meaning: nearby, close by
+  sentence: 今[いま]、{近[ちか]く}にいるんだけど、会[あ]える？
+  translation: I'm nearby right now. Can we meet?
+  voice: female
+
+- id: byouin
+  word: 病院[びょういん]
+  meaning: hospital, clinic
+  sentence: "{病院[びょういん]}には行[い]ったの？"
+  translation: Did you go to the hospital?
+  voice: male
+
+- id: tochuu
+  word: 途中[とちゅう]
+  meaning: on the way, in the middle of
+  sentence: 今[いま]、帰[かえ]る{途中[とちゅう]}です。
+  translation: I'm on my way home now.
+  voice: female
+
+- id: nashi
+  word: なし
+  meaning: without; none
+  sentence: テレビ{なし}じゃ生[い]きていけない。
+  translation: I can't live without TV.
+  voice: mature-male
+  sentence_note: じゃ is a casual では. 生きていけない means "can't go on living".
+
+- id: kokonoka
+  word: 九日[ここのか]
+  meaning: the ninth (of the month); nine days
+  sentence: "{九日[ここのか]}に帰[かえ]ってくるよ。"
+  translation: I'll be back on the ninth.
+  voice: male
+
+- id: anna
+  word: あんな
+  meaning: that kind of, like that (often critical)
+  sentence: "{あんな}男[おとこ]、嫌[きら]い。"
+  translation: I don't like men like that.
+  source: tatoeba:10635049
+  voice: mature-female
+
+- id: obasan
+  word: おばさん
+  meaning: aunt; middle-aged woman
+  sentence: 隣[となり]の{おばさん}にもらったの。
+  translation: I got it from the lady next door.
+  voice: female
+  sentence_note: の at the end of a statement is a softer んだ, often heard from women and children.
+
+- id: urusai
+  word: うるさい
+  meaning: noisy, loud; annoying
+  sentence: 外[そと]、{うるさい}ね。
+  translation: It's noisy outside, isn't it?
+  voice: mature-male
+  note: On its own, うるさい！ means "Shut up!".
+
+- id: hobo
+  word: ほぼ
+  meaning: almost, nearly (a bit more matter-of-fact than ほとんど)
+  sentence: "{ほぼ}毎日[まいにち]会[あ]ってるよ。"
+  translation: We see each other almost every day.
+  voice: male
+
+- id: tariru
+  word: 足[た]りる
+  type: ichidan
+  meaning: to be enough
+  sentence: うん、これで{足[た]りる}よ。
+  translation: Yeah, this is enough.
+  voice: female
+
+- id: utau
+  word: 歌[うた]う
+  type: godan
+  meaning: to sing
+  sentence: 何[なに]か{歌[うた]って}よ。
+  translation: Sing something for us.
+  voice: mature-male
+
+- id: shizuka
+  word: 静[しず]か
+  type: na
+  meaning: quiet
+  sentence: "{静[しず]か}にしてください。"
+  translation: Please be quiet.
+  voice: male
+
+- id: tooi
+  word: 遠[とお]い
+  meaning: far
+  sentence: 駅[えき]からちょっと{遠[とお]い}んだよね。
+  translation: It's a bit far from the station.
+  voice: mature-female
+
+- id: tooka
+  word: 十日[とおか]
+  meaning: the tenth (of the month); ten days
+  sentence: あと{十日[とおか]}しかないよ。
+  translation: There are only ten days left.
+  voice: mature-male
+  note: "From the eleventh, days are number + 日 (にち): 十一日 (じゅういちにち), 十七日 (じゅうしちにち), 十九日 (じゅうくにち). Exceptions: 十四日 (じゅうよっか), 二十日 (はつか), 二十四日 (にじゅうよっか)."
+
+- id: atsui-hot
+  word: 熱[あつ]い
+  meaning: hot (to the touch)
+  sentence: まだ{熱[あつ]い}から、ちょっと待[ま]って。
+  translation: It's still hot, so wait a bit.
+  voice: male
+  note: For the weather, it is written 暑い.
+
+- id: denwabangou
+  word: 電話番号[でんわばんごう]
+  meaning: phone number
+  sentence: "{電話[でんわ]番号[ばんごう]}、変[か]わった？"
+  translation: Has your phone number changed?
+  voice: mature-female
+
+- id: kawaisou
+  word: かわいそう
+  type: na
+  meaning: poor (thing), pitiful
+  sentence: "{かわいそう}に。"
+  translation: Oh, the poor thing.
+  source: tatoeba:12957270
+  voice: mature-female
+  note: Does not mean "looks cute", although it looks like 可愛い + そう.
+
+- id: ki-tree
+  word: 木[き]
+  meaning: tree; wood
+  sentence: あの{木[き]}、でかいな。
+  translation: That tree is huge.
+  source: tatoeba:11891604
+  voice: mature-male
+  sentence_accent: アノキ デカ＼イナ
+
+- id: kitsui
+  word: きつい
+  meaning: tough, intense; tight
+  sentence: その仕事[しごと]、{きつくない}？
+  translation: Isn't that job tough?
+  voice: mature-female
+
+- id: kantan
+  word: 簡単[かんたん]
+  type: na
+  meaning: easy, simple
+  sentence: これ、{簡単[かんたん]}に作[つく]れるよ。
+  translation: This is easy to make.
+  voice: male
+
+- id: furu
+  word: 降[ふ]る
+  type: godan
+  meaning: to fall (rain, snow)
+  sentence: ここはまだ{降[ふ]ってる}よ。
+  translation: It's still raining here.
+  source: tatoeba:12593235
+  voice: female
+
+- id: hatsuka
+  word: 二十日[はつか]
+  meaning: the twentieth (of the month); twenty days
+  sentence: "{二十日[はつか]}まで待[ま]ってくれる？"
+  translation: Can you wait until the twentieth?
+  voice: male
+
+- id: kudasaru
+  word: くださる
+  type: godan
+  meaning: to give (respectful form of くれる)
+  sentence: これ、先生[せんせい]が{くださった}んです。
+  translation: The teacher gave me this.
+  voice: female
+  note: ください comes from this verb. 〜てくださる is the respectful form of 〜てくれる.
+
+- id: peeji
+  word: ページ
+  meaning: page
+  sentence: あと何[なん]{ページ}あるの？
+  translation: How many pages are left?
+  voice: male
+
+- id: senpai
+  word: 先輩[せんぱい]
+  meaning: senior (at school or work)
+  sentence: 大学[だいがく]の{先輩[せんぱい]}に教[おし]えてもらった。
+  translation: Someone ahead of me at my university told me about it.
+  voice: female
+
+- id: moshikashite
+  word: もしかして
+  meaning: by any chance, could it be that
+  sentence: "{もしかして}、怒[おこ]ってる？"
+  translation: Are you angry, by any chance?
+  voice: mature-male
+
+- id: mannaka
+  word: 真[ま]ん中[なか]
+  meaning: middle, center
+  sentence: "{真[ま]ん中[なか]}に座[すわ]って。"
+  translation: Sit in the middle.
+  voice: mature-female

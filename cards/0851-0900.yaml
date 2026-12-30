@@ -1,0 +1,382 @@
+- id: somosomo
+  word: そもそも
+  meaning: in the first place, to begin with
+  sentence: "{そもそも}、なんでここに来[き]たの？"
+  translation: Why did you come here in the first place?
+  voice: female
+
+- id: tabako
+  word: タバコ
+  meaning: cigarette, tobacco
+  sentence: いえ、{タバコ}は吸[す]いません。
+  translation: No, I don't smoke.
+  voice: mature-male
+
+- id: kankaku
+  word: 感覚[かんかく]
+  meaning: sensation, feeling, sense
+  sentence: もう足[あし]の{感覚[かんかく]}がない。
+  translation: I can't feel my feet anymore.
+  voice: mature-female
+
+- id: chiimu
+  word: チーム
+  meaning: team
+  sentence: 同[おな]じ{チーム}になりたいな。
+  translation: I hope we end up on the same team.
+  voice: male
+
+- id: heru
+  word: 減[へ]る
+  type: godan
+  meaning: to decrease
+  sentence: 最近[さいきん]、お客[きゃく]さんが{減[へ]って}きた。
+  translation: We've been getting fewer customers lately.
+  voice: mature-female
+  note: お腹が減った means "I'm hungry".
+
+- id: monosugoi
+  word: ものすごい
+  meaning: incredible, tremendous
+  sentence: 外[そと]、{ものすごい}雨[あめ]だよ。
+  translation: It's raining incredibly hard outside.
+  voice: mature-male
+
+- id: kyanpu
+  word: キャンプ
+  type: suru
+  meaning: camping
+  sentence: 夏[なつ]になったら{キャンプ}に行[い]こうよ。
+  translation: Let's go camping when summer comes.
+  voice: female
+
+- id: satou
+  word: 砂糖[さとう]
+  meaning: sugar
+  sentence: ううん、{砂糖[さとう]}は要[い]らない。
+  translation: No, I don't need sugar.
+  voice: male
+
+- id: shitsumon
+  word: 質問[しつもん]
+  type: suru
+  meaning: question
+  sentence: 一[ひと]つ{質問[しつもん]}してもいいですか？
+  translation: May I ask a question?
+  voice: mature-female
+
+- id: kotaeru
+  word: 答[こた]える
+  type: ichidan
+  meaning: to answer
+  sentence: 質問[しつもん]に{答[こた]えて}よ。
+  translation: Answer the question.
+  source: tatoeba:8733012
+  voice: mature-male
+
+- id: nagare
+  word: 流[なが]れ
+  meaning: flow, course (of events)
+  sentence: だいたいの{流[なが]れ}はわかった？
+  translation: Did you get the general flow of it?
+  voice: mature-male
+
+- id: sen
+  word: 線[せん]
+  meaning: line
+  sentence: ここに{線[せん]}を引[ひ]いて。
+  translation: Draw a line here.
+  voice: female
+  sentence_accent: ココニセ＼ンオ ヒイテ
+
+- id: tantou
+  word: 担当[たんとう]
+  type: suru
+  meaning: being in charge; person in charge
+  sentence: "{担当[たんとう]}は私[わたし]です。"
+  translation: I'm in charge.
+  source: tatoeba:3496677
+  voice: male
+
+- id: chekku
+  word: チェック
+  type: suru
+  meaning: check
+  sentence: メールはもう{チェック}した？
+  translation: Have you checked your email yet?
+  voice: mature-female
+
+- id: tomato
+  word: トマト
+  meaning: tomato
+  sentence: "{トマト}、嫌[きら]いなの？"
+  translation: Don't you like tomatoes?
+  voice: mature-male
+
+- id: kyouiku
+  word: 教育[きょういく]
+  meaning: education
+  sentence: 子供[こども]の{教育[きょういく]}ってお金[かね]かかるよね。
+  translation: Children's education costs a lot, doesn't it?
+  voice: mature-female
+
+- id: tsuki
+  word: 月[つき]
+  meaning: moon; month
+  sentence: "{月[つき]}がきれいだね。"
+  translation: The moon's beautiful, isn't it?
+  voice: mature-male
+
+- id: noboru
+  word: 登[のぼ]る
+  type: godan
+  meaning: to climb
+  sentence: うん、去年[きょねん]みんなで{登[のぼ]った}よ。
+  translation: Yeah, we all climbed it last year.
+  voice: mature-male
+
+- id: haisha
+  word: 歯医者[はいしゃ]
+  meaning: dentist
+  sentence: 明日[あした]、{歯医者[はいしゃ]}に行[い]かなきゃ。
+  translation: I have to go to the dentist tomorrow.
+  voice: male
+  sentence_note: なきゃ is short for なければ and means "have to". なくちゃ is used the same way.
+
+- id: mushiba
+  word: 虫歯[むしば]
+  meaning: cavity, tooth decay
+  sentence: "{虫歯[むしば]}、二本[にほん]もあったよ。"
+  translation: I had two cavities!
+  voice: female
+
+- id: haku
+  word: 吐[は]く
+  type: godan
+  meaning: to throw up; to breathe out
+  sentence: 飲[の]みすぎて{吐[は]いちゃった}。
+  translation: I drank too much and threw up.
+  voice: male
+
+- id: yasashii
+  word: 優[やさ]しい
+  meaning: kind, gentle
+  sentence: "{優[やさ]しい}ね。ありがとう。"
+  translation: That's kind of you. Thanks.
+  voice: female
+
+- id: oi
+  word: おい
+  meaning: hey! (rough)
+  sentence: "{おい}、ちょっと待[ま]てよ。"
+  translation: Hey, wait a second.
+  voice: mature-male
+  sentence_note: 待て is the command form of 待つ. It is blunt and mostly used by men.
+
+- id: sawaru
+  word: 触[さわ]る
+  type: godan
+  meaning: to touch
+  sentence: "{触[さわ]らないで}ください。"
+  translation: Please don't touch.
+  voice: mature-female
+
+- id: moji
+  word: 文字[もじ]
+  meaning: letter, character, text
+  sentence: "{文字[もじ]}が小[ちい]さくて見[み]えない。"
+  translation: The letters are so small I can't read them.
+  voice: mature-male
+
+- id: tamago
+  word: 卵[たまご]
+  meaning: egg
+  sentence: "{卵[たまご]}は一[ひと]つでいい？"
+  translation: Is one egg enough?
+  voice: mature-female
+
+- id: umi
+  word: 海[うみ]
+  meaning: sea, ocean
+  sentence: 夏[なつ]はやっぱり{海[うみ]}だよね。
+  translation: Summer's all about the sea, isn't it?
+  voice: male
+
+- id: kawa
+  word: 川[かわ]
+  meaning: river
+  sentence: 昔[むかし]はこの{川[かわ]}でよく遊[あそ]んだなあ。
+  translation: I used to play in this river a lot.
+  voice: mature-female
+
+- id: josei
+  word: 女性[じょせい]
+  meaning: woman, female (polite)
+  sentence: "{女性[じょせい]}のお客[きゃく]さんが多[おお]いですね。"
+  translation: There are a lot of female customers, aren't there?
+  voice: mature-male
+
+- id: seito
+  word: 生徒[せいと]
+  meaning: pupil, student (up to high school)
+  sentence: うちの学校[がっこう]の{生徒[せいと]}じゃないね。
+  translation: They're not a student at our school.
+  voice: mature-female
+
+- id: doyoubi
+  word: 土曜日[どようび]
+  meaning: Saturday
+  sentence: "{土曜日[どようび]}も仕事[しごと]なの？"
+  translation: You work on Saturdays too?
+  voice: male
+
+- id: omoidasu
+  word: 思[おも]い出[だ]す
+  type: godan
+  meaning: to remember, to recall
+  sentence: 今[いま]、{思[おも]い出[だ]した}！
+  translation: I just remembered!
+  voice: female
+
+- id: kitanai
+  word: 汚[きたな]い
+  meaning: dirty, messy
+  sentence: 字[じ]が{汚[きたな]くて}ごめんね。
+  translation: Sorry for my messy handwriting.
+  source: tatoeba:11093564
+  voice: mature-male
+
+- id: tsumaru
+  word: 詰[つ]まる
+  type: godan
+  meaning: to be clogged, to be stuck; to be packed
+  sentence: トイレが{詰[つ]まった}みたい。
+  translation: It looks like the toilet's clogged.
+  voice: female
+
+- id: nakunaru-die
+  word: 亡[な]くなる
+  type: godan
+  meaning: to pass away
+  sentence: おじいちゃんは去年[きょねん]{亡[な]くなりました}。
+  translation: My grandpa passed away last year.
+  voice: male
+
+- id: sekkaku
+  word: せっかく
+  meaning: since we went to the trouble, having the rare chance
+  sentence: "{せっかく}来[き]たんだから、ゆっくりしていって。"
+  translation: You came all this way, so stay a while.
+  voice: mature-male
+  sentence_note: "ゆっくりしていって is said to guests: \"stay and relax for a while before you go\"."
+
+- id: umareru
+  word: 生[う]まれる
+  type: ichidan
+  meaning: to be born
+  sentence: 息子[むすこ]は去年[きょねん]の夏[なつ]に{生[う]まれました}。
+  translation: My son was born last summer.
+  voice: male
+
+- id: keiken
+  word: 経験[けいけん]
+  type: suru
+  meaning: experience
+  sentence: はい、いい{経験[けいけん]}になりました。
+  translation: Yes, it was a good experience.
+  voice: male
+
+- id: suku
+  word: すく
+  type: godan
+  meaning: to become empty, to get less crowded
+  sentence: お腹[なか]{すいた}！
+  translation: I'm hungry!
+  voice: male
+  accent: 0
+  note: Also written 空く, which can be read あく ("to become free") as well.
+  sentence_note: お腹がすく means "to get hungry".
+
+- id: seki
+  word: 席[せき]
+  meaning: seat
+  sentence: あそこの{席[せき]}、空[あ]いてるよ。
+  translation: That seat over there is free.
+  source: tatoeba:12735991
+  voice: female
+
+- id: aku-open
+  word: 開[あ]く
+  type: godan
+  meaning: to open (by itself)
+  sentence: まだ{開[あ]いてない}みたいだよ。
+  translation: It looks like it's not open yet.
+  voice: female
+  sentence_accent: マ＼ダ アイテナイミ＼タイダヨ
+
+- id: jama
+  word: 邪魔[じゃま]
+  type: na
+  meaning: in the way; disturbance
+  sentence: 勉強[べんきょう]の{邪魔[じゃま]}しないで。
+  translation: Don't disturb me while I'm studying.
+  voice: female
+  sentence_accent: ベンキョオノ ジャマシナ＼イデ
+
+- id: tsumori
+  word: つもり
+  meaning: intention, plan
+  sentence: 明日[あした]は行[い]く{つもり}だよ。
+  translation: I'm planning to go tomorrow.
+  voice: mature-male
+
+- id: yoroshiku
+  word: よろしく
+  meaning: nice to meet you; thanks in advance; say hi to
+  sentence: お母[かあ]さんに{よろしく}ね。
+  translation: Say hi to your mom for me.
+  source: tatoeba:168930
+  voice: mature-female
+  sentence_accent: オカ＼アサンニ ヨロシクネ
+
+- id: karui
+  word: 軽[かる]い
+  meaning: light (not heavy)
+  sentence: これ、思[おも]ったより{軽[かる]い}ね。
+  translation: This is lighter than I thought.
+  voice: mature-male
+
+- id: setto
+  word: セット
+  meaning: set
+  sentence: "{セット}で買[か]うと安[やす]いよ。"
+  translation: It's cheaper if you buy it as a set.
+  voice: mature-female
+
+- id: zuibun
+  word: ずいぶん
+  meaning: very, quite, awfully
+  sentence: "{ずいぶん}早[はや]かったね。"
+  translation: That was awfully quick.
+  voice: mature-male
+
+- id: bataa
+  word: バター
+  meaning: butter
+  sentence: "{バター}は入[い]れないでください。"
+  translation: Please don't put any butter in it.
+  voice: female
+
+- id: kuriimu
+  word: クリーム
+  meaning: cream
+  sentence: "{クリーム}は少[すこ]しだけでいいよ。"
+  translation: Just a little cream is fine.
+  voice: male
+
+- id: kekka
+  word: 結果[けっか]
+  meaning: result
+  sentence: "{結果[けっか]}はどうだった？"
+  translation: How were the results?
+  voice: female

@@ -1,0 +1,386 @@
+- id: sodateru
+  word: 育[そだ]てる
+  type: ichidan
+  meaning: to raise, to bring up, to grow (plants)
+  sentence: うちでトマト{育[そだ]ててる}んだ。
+  translation: I'm growing tomatoes at home.
+  voice: female
+
+- id: tsume
+  word: 爪[つめ]
+  meaning: nail (finger, toe), claw
+  sentence: "{爪[つめ]}、切[き]った方[ほう]がいいよ。"
+  translation: You should cut your nails.
+  voice: mature-male
+
+- id: nattou
+  word: 納豆[なっとう]
+  meaning: natto (fermented soybeans)
+  sentence: "{納豆[なっとう]}ですか？大好[だいす]きです！"
+  translation: Natto? I love it!
+  voice: mature-female
+
+- id: natsuyasumi
+  word: 夏休[なつやす]み
+  meaning: summer vacation
+  sentence: "{夏休[なつやす]み}は何[なに]するの？"
+  translation: What are you doing for summer vacation?
+  voice: male
+
+- id: fuyuyasumi
+  word: 冬休[ふゆやす]み
+  meaning: winter vacation
+  sentence: "{冬休[ふゆやす]み}、実家[じっか]に帰[かえ]るの？"
+  translation: Are you going back to your parents' for winter vacation?
+  voice: female
+  note: The break in spring is 春休み (はるやすみ).
+
+- id: attoiuma
+  word: あっという間[ま]
+  meaning: in no time, in the blink of an eye
+  sentence: 夏休[なつやす]み、{あっという間[ま]}だったね。
+  translation: Summer vacation was over in no time, wasn't it?
+  voice: female
+  note: Literally "the time it takes to say あっ". Before a verb it is あっという間に.
+
+- id: hazukashii
+  word: 恥[は]ずかしい
+  meaning: embarrassed, embarrassing; shy
+  sentence: すごく{恥[は]ずかしかった}。
+  translation: I was so embarrassed.
+  voice: mature-female
+
+- id: juuden
+  word: 充電[じゅうでん]
+  type: suru
+  meaning: charging (a battery)
+  sentence: スマホ、{充電[じゅうでん]}し忘[わす]れた。
+  translation: I forgot to charge my phone.
+  source: tatoeba:10585543
+  voice: female
+
+- id: juudenki
+  word: 充電器[じゅうでんき]
+  meaning: charger
+  sentence: 誰[だれ]か{充電器[じゅうでんき]}持[も]ってない？
+  translation: Does anyone have a charger?
+  voice: male
+  sentence_accent: ダ＼レカ ジュウデ＼ンキ モ＼ッテナイ
+
+- id: shouga
+  word: 生姜[しょうが]
+  meaning: ginger
+  sentence: "{生姜[しょうが]}は少[すこ]しだけ入[い]れて。"
+  translation: Add just a little ginger.
+  voice: mature-male
+
+- id: hamaru
+  word: はまる
+  type: godan
+  meaning: to be hooked on, to be really into; to fit into
+  sentence: 最近[さいきん]、何[なに]に{はまってる}の？
+  translation: What are you into these days?
+  source: tatoeba:10769633
+  voice: mature-female
+  note: Often written ハマる in this casual sense.
+
+- id: bideo
+  word: ビデオ
+  meaning: video (a recording, older word than 動画)
+  sentence: 結婚式[けっこんしき]の{ビデオ}、見[み]る？
+  translation: Want to watch the wedding video?
+  voice: mature-female
+
+- id: houhou
+  word: 方法[ほうほう]
+  meaning: method, way (of doing something)
+  sentence: 何[なに]か他[ほか]の{方法[ほうほう]}はないの？
+  translation: Isn't there any other way?
+  source: tatoeba:8838488
+  voice: female
+
+- id: chikoku
+  word: 遅刻[ちこく]
+  type: suru
+  meaning: being late
+  sentence: また{遅刻[ちこく]}？今度[こんど]は何[なに]？
+  translation: Late again? What is it this time?
+  voice: female
+
+- id: machi
+  word: 町[まち]
+  meaning: town
+  sentence: 静[しず]かでいい{町[まち]}ですね。
+  translation: This is a nice, quiet town, isn't it?
+  voice: male
+
+- id: menbaa
+  word: メンバー
+  meaning: member
+  sentence: 今日[きょう]の{メンバー}は誰[だれ]？
+  translation: Who's in the group today?
+  voice: female
+
+- id: yubi
+  word: 指[ゆび]
+  meaning: finger (also toe)
+  sentence: "{指[ゆび]}、切[き]っちゃった。"
+  translation: I cut my finger.
+  voice: mature-male
+
+- id: rikai
+  word: 理解[りかい]
+  type: suru
+  meaning: understanding, comprehension
+  sentence: 全然[ぜんぜん]{理解[りかい]}できない。
+  translation: I can't understand it at all.
+  voice: female
+
+- id: atsumeru
+  word: 集[あつ]める
+  type: ichidan
+  meaning: to collect, to gather
+  sentence: 何[なに]か{集[あつ]めてる}物[もの]ある？
+  translation: Is there anything you collect?
+  source: tatoeba:10661662
+  voice: male
+
+- id: kaimono
+  word: 買[か]い物[もの]
+  type: suru
+  meaning: shopping
+  sentence: "{買[か]い物[もの]}に付[つ]き合[あ]ってくれない？"
+  translation: Will you go shopping with me?
+  source: tatoeba:9489089
+  voice: mature-female
+
+- id: kieru
+  word: 消[き]える
+  type: ichidan
+  meaning: to disappear, to go out (light, fire)
+  sentence: データが全部[ぜんぶ]{消[き]えちゃった}！
+  translation: All my data is gone!
+  voice: mature-male
+
+- id: moushikomu
+  word: 申[もう]し込[こ]む
+  type: godan
+  meaning: to apply, to sign up
+  sentence: もう{申[もう]し込[こ]んだ}？
+  translation: Have you signed up yet?
+  voice: female
+
+- id: zutsuu
+  word: 頭痛[ずつう]
+  meaning: headache
+  sentence: "{頭痛[ずつう]}がひどいから、今日[きょう]は休[やす]むね。"
+  translation: I have a terrible headache, so I'm taking today off.
+  voice: male
+
+- id: aoi
+  word: 青[あお]い
+  meaning: blue
+  sentence: 海[うみ]、{青[あお]くて}きれいだね。
+  translation: The sea is so blue and beautiful.
+  voice: mature-male
+  sentence_accent: ウ＼ミ アオ＼クテ キ＼レイダネ
+  note: Green traffic lights are also called 青.
+
+- id: shunkan
+  word: 瞬間[しゅんかん]
+  meaning: the moment (something happens), instant
+  sentence: 見[み]た{瞬間[しゅんかん]}、好[す]きになった。
+  translation: I fell in love with it the moment I saw it.
+  source: tatoeba:157274
+  voice: mature-female
+
+- id: hasami
+  word: はさみ
+  meaning: scissors
+  sentence: "{はさみ}、貸[か]してくれる？"
+  translation: Can I borrow the scissors?
+  voice: female
+
+- id: hayame
+  word: 早[はや]め
+  meaning: a little early, ahead of time
+  sentence: 今日[きょう]は{早[はや]め}に帰[かえ]るね。
+  translation: I'm going to head home a bit early today.
+  voice: male
+
+- id: menyuu
+  word: メニュー
+  meaning: menu
+  sentence: 英語[えいご]の{メニュー}はありますか？
+  translation: Do you have a menu in English?
+  source: tatoeba:3549484
+  voice: mature-female
+
+- id: yatto
+  word: やっと
+  meaning: finally, at last (after effort or waiting)
+  sentence: "{やっと}金曜日[きんようび]だ！"
+  translation: It's finally Friday!
+  source: tatoeba:738372
+  voice: mature-male
+
+- id: iki
+  word: 息[いき]
+  meaning: breath
+  sentence: 大[おお]きく{息[いき]}を吸[す]ってください。
+  translation: Take a deep breath, please.
+  voice: mature-female
+
+- id: medetai
+  word: めでたい
+  meaning: happy, worth celebrating
+  sentence: それは{めでたい}ね！
+  translation: That calls for a celebration!
+  voice: mature-male
+
+- id: kodawaru
+  word: こだわる
+  type: godan
+  meaning: to be particular about, to be fussy about
+  sentence: そんなに{こだわらなくて}いいよ。
+  translation: You don't have to be so particular about it.
+  voice: female
+
+- id: sei
+  word: せい
+  meaning: fault, because of (something bad)
+  sentence: 私[わたし]の{せい}じゃないよ。
+  translation: It's not my fault.
+  voice: female
+
+- id: kuttsuku
+  word: くっつく
+  type: godan
+  meaning: to stick to, to cling to
+  sentence: これ、手[て]に{くっついちゃった}。
+  translation: This got stuck to my hand.
+  voice: mature-female
+
+- id: tsumetai
+  word: 冷[つめ]たい
+  meaning: cold (to the touch); cold-hearted
+  sentence: 今日[きょう]は風[かぜ]が{冷[つめ]たい}ね。
+  translation: The wind's cold today.
+  source: tatoeba:171503
+  voice: mature-male
+
+- id: dekakeru
+  word: 出[で]かける
+  type: ichidan
+  meaning: to go out, to leave the house
+  sentence: 今[いま]から{出[で]かける}ところ。
+  translation: I'm just about to go out.
+  voice: female
+
+- id: kigen-mood
+  word: 機嫌[きげん]
+  meaning: mood
+  sentence: 今日[きょう]、{機嫌[きげん]}いいね。
+  translation: You're in a good mood today.
+  voice: mature-male
+
+- id: nayamu
+  word: 悩[なや]む
+  type: godan
+  meaning: to worry, to be torn over (a problem)
+  sentence: 何[なに]そんなに{悩[なや]んでる}の？
+  translation: What's bothering you so much?
+  voice: male
+
+- id: wadai
+  word: 話題[わだい]
+  meaning: topic (of conversation)
+  sentence: そろそろ{話題[わだい]}を変[か]えない？
+  translation: How about we change the subject?
+  source: tatoeba:2944088
+  voice: mature-male
+
+- id: akiru
+  word: 飽[あ]きる
+  type: ichidan
+  meaning: to get tired of, to get bored of
+  sentence: このゲーム、もう{飽[あ]きた}よ。
+  translation: I'm already bored of this game.
+  source: tatoeba:10172588
+  voice: male
+
+- id: erebeetaa
+  word: エレベーター
+  meaning: elevator
+  sentence: "{エレベーター}で行[い]こうよ、疲[つか]れたし。"
+  translation: Let's take the elevator. I'm tired.
+  voice: mature-female
+
+- id: kumu
+  word: 組[く]む
+  type: godan
+  meaning: to cross (legs, arms); to put together; to team up
+  sentence: 誰[だれ]と{組[く]む}の？
+  translation: Who are you pairing up with?
+  voice: male
+
+- id: kega
+  word: 怪我[けが]
+  type: suru
+  meaning: injury
+  sentence: "{怪我[けが]}、もう大丈夫[だいじょうぶ]？"
+  translation: Is your injury OK now?
+  voice: mature-female
+
+- id: shotchuu
+  word: しょっちゅう
+  meaning: all the time, very often
+  sentence: こんなこと、{しょっちゅう}だよ。
+  translation: This happens all the time.
+  source: tatoeba:12957375
+  voice: mature-male
+
+- id: choko
+  word: チョコ
+  meaning: chocolate
+  sentence: "{チョコ}、一[ひと]つちょうだい。"
+  translation: Can I have a chocolate?
+  voice: female
+  note: Short for チョコレート.
+
+- id: nakami
+  word: 中身[なかみ]
+  meaning: contents, what's inside
+  sentence: "{中身[なかみ]}は何[なに]？"
+  translation: What's inside?
+  source: tatoeba:8553922
+  voice: mature-male
+
+- id: manga
+  word: 漫画[まんが]
+  meaning: manga, comics
+  sentence: この{漫画[まんが]}、もう全部[ぜんぶ]読[よ]んだ？
+  translation: Have you read all of this manga yet?
+  voice: female
+
+- id: mushi
+  word: 虫[むし]
+  meaning: insect, bug
+  sentence: あ、{虫[むし]}がいる！
+  translation: Oh, there's a bug!
+  voice: mature-male
+
+- id: waru
+  word: 割[わ]る
+  type: godan
+  meaning: to break (glass, dishes); to divide
+  sentence: お皿[さら]{割[わ]っちゃった}。
+  translation: I broke a plate.
+  voice: male
+
+- id: reji
+  word: レジ
+  meaning: checkout, (cash) register
+  sentence: "{レジ}、すごく混[こ]んでる。"
+  translation: The checkout is really crowded.
+  voice: female

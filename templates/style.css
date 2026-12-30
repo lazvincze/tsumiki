@@ -1,0 +1,35 @@
+.card {
+  --accent: #b3261e;
+  --muted: #5f6368;
+  font-family: "Hiragino Sans", "Noto Sans CJK JP", "Noto Sans JP", "Yu Gothic", Meiryo, system-ui, sans-serif;
+  font-size: 20px;
+  line-height: 1.5;
+  text-align: center;
+  color: #1f2328;
+  background: #ffffff;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.card.nightMode {
+  --accent: #ff8a80;
+  --muted: #a8adb3;
+  color: #e6e6e6;
+  background: #1e1e1e;
+}
+
+.word { font-size: 52px; line-height: 1.6; }
+.forms { color: var(--muted); line-height: 1.9; margin-bottom: 12px; }
+.meaning { font-size: 24px; font-weight: 600; }
+.sentence { font-size: 28px; line-height: 1.9; margin-top: 20px; }
+.sentence b { color: var(--accent); font-weight: 600; }
+.translation { color: var(--muted); }
+.listen { font-size: 24px; color: var(--muted); margin-top: 20px; }
+.note { margin-top: 12px; font-size: 16px; text-wrap: balance; word-break: keep-all; }
+
+.replay-button { margin: 0 0 0 8px; vertical-align: middle; }
+.replay-button svg { width: 26px; height: 26px; }
+.listen .replay-button svg { width: 44px; height: 44px; }
+rt { font-size: 0.45em; font-weight: 400; }
+hr { border: 0; border-top: 1px solid var(--muted); opacity: 0.4; margin: 20px 0; }

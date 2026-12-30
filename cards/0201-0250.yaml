@@ -1,0 +1,409 @@
+- id: warui
+  word: 悪[わる]い
+  meaning: bad; at fault
+  sentence: 何[なに]も{悪[わる]い}ことしてないよ。
+  translation: I haven't done anything wrong.
+  voice: mature-male
+
+- id: kowai
+  word: 怖[こわ]い
+  meaning: scary; afraid
+  sentence: "{怖[こわ]い}から見[み]たくない。"
+  translation: It's scary, so I don't want to watch.
+  voice: female
+  sentence_accent: コワ＼イカラ ミタ＼クナイ
+
+- id: ookii
+  word: 大[おお]きい
+  meaning: big, large
+  sentence: これ、ちょっと{大[おお]きくない}？
+  translation: Isn't this a bit big?
+  voice: male
+  sentence_accent: コレ チョ＼ット オオキ＼クナイ
+  note: Before a noun, 大きな is also common.
+
+- id: en
+  word: 円[えん]
+  meaning: yen
+  sentence: え、これ{十円[じゅうえん]}なの？
+  translation: Wait, this is ten yen?
+  voice: mature-female
+
+- id: shigoto
+  word: 仕事[しごと]
+  type: suru
+  meaning: work, job
+  sentence: お{仕事[しごと]}は何[なに]をしてるんですか？
+  translation: What do you do for a living?
+  voice: female
+  note: "お before a noun is polite: お仕事 is used for other people's work, not your own."
+
+- id: moshimoshi
+  word: もしもし
+  meaning: hello (on the phone)
+  sentence: "{もしもし}、今[いま]どこ？"
+  translation: Hello? Where are you now?
+  voice: male
+
+- id: hyaku
+  word: 百[ひゃく]
+  meaning: hundred
+  sentence: "{百円[ひゃくえん]}、持[も]ってる？"
+  translation: Do you have a hundred yen?
+  voice: male
+  note: The sound changes in 三百 (さんびゃく), 六百 (ろっぴゃく) and 八百 (はっぴゃく).
+
+- id: kawaii
+  word: 可愛[かわい]い
+  meaning: cute
+  sentence: この子[こ]、すごく{可愛[かわい]い}ね。
+  translation: This kid is so cute.
+  voice: mature-male
+  note: Also written かわいい.
+
+- id: metcha
+  word: めっちゃ
+  meaning: really, super (very casual)
+  sentence: それ、{めっちゃ}いいね！
+  translation: That's super nice!
+  voice: female
+  accent: 1
+
+- id: itterasshai
+  word: 行[い]ってらっしゃい
+  meaning: have a good day; see you later (to someone leaving home)
+  sentence: "{行[い]ってらっしゃい}。早[はや]く帰[かえ]ってきてね。"
+  translation: See you later. Come home soon, OK?
+  voice: mature-female
+  note: The answer to 行ってきます.
+
+- id: kekkyoku
+  word: 結局[けっきょく]
+  meaning: in the end, after all
+  sentence: "{結局[けっきょく]}、来[こ]なかったよ。"
+  translation: They didn't come in the end.
+  source: tatoeba:11075451
+  voice: mature-male
+
+- id: onaji
+  word: 同[おな]じ
+  meaning: the same
+  sentence: 私[わたし]も{同[おな]じ}の持[も]ってるよ。
+  translation: I have the same one too.
+  voice: mature-female
+  note: "Goes directly before a noun, without の or な: 同じ人 (the same person). 同じの means \"the same one\"."
+
+- id: sen-thousand
+  word: 千[せん]
+  meaning: thousand
+  sentence: "{千円[せんえん]}でいいよ。"
+  translation: A thousand yen is fine.
+  voice: female
+  note: The sound changes in 三千 (さんぜん) and 八千 (はっせん).
+
+- id: kakaru
+  word: かかる
+  type: godan
+  meaning: to take (time or money); to hang
+  sentence: ちょっと時間[じかん]{かかる}かも。
+  translation: It might take a little while.
+  source: tatoeba:8594628
+  voice: male
+  note: Also written 掛かる.
+  sentence_note: かも is short for かもしれない, "might".
+
+- id: motto
+  word: もっと
+  meaning: more
+  sentence: "{もっと}早[はや]く言[い]ってよ！"
+  translation: You should have told me sooner!
+  voice: mature-female
+  sentence_note: よ after a request or suggestion pushes the listener. Here it sounds annoyed.
+
+- id: imi
+  word: 意味[いみ]
+  meaning: meaning
+  sentence: そういう{意味[いみ]}じゃないよ。
+  translation: I didn't mean it that way.
+  source: tatoeba:10976963
+  voice: male
+
+- id: sakki
+  word: さっき
+  meaning: a little while ago, earlier, just now
+  sentence: "{さっき}何[なに]かあった？"
+  translation: Did something happen earlier?
+  source: tatoeba:10914902
+  voice: mature-female
+  note: The polite form is 先ほど (さきほど).
+
+- id: ironna
+  word: いろんな
+  meaning: various, all kinds of (+ noun)
+  sentence: 今日[きょう]は、{いろんな}ことがあったなあ。
+  translation: A lot of things happened today.
+  source: tatoeba:11859309
+  voice: mature-male
+  note: Casual form of いろいろな.
+
+- id: man
+  word: 万[まん]
+  meaning: ten thousand
+  sentence: "{一万円[いちまんえん]}も使[つか]ったの？"
+  translation: You spent ten thousand yen?
+  voice: mature-male
+  note: "Always with a number in front: 10,000 is 一万 (いちまん). Large numbers are counted in units of 万: 十万 is 100,000 and 百万 is a million."
+
+- id: chiisai
+  word: 小[ちい]さい
+  meaning: small, little
+  sentence: もっと{小[ちい]さく}して。
+  translation: Make it smaller.
+  source: tatoeba:193268
+  voice: mature-female
+  note: Before a noun, 小さな is also common.
+
+- id: kiru
+  word: 切[き]る
+  type: godan
+  meaning: to cut; to turn off, to hang up
+  sentence: これ、小[ちい]さく{切[き]って}。
+  translation: Cut this into small pieces.
+  voice: mature-male
+
+- id: tsugi
+  word: 次[つぎ]
+  meaning: next
+  sentence: "{次[つぎ]}、何[なに]する？"
+  translation: What shall we do next?
+  voice: female
+
+- id: yattsu
+  word: 八[やっ]つ
+  meaning: eight (things)
+  sentence: "{八[やっ]つ}に切[き]ってくれる？"
+  translation: Can you cut it into eight?
+  voice: mature-male
+
+- id: saikin
+  word: 最近[さいきん]
+  meaning: recently, lately
+  sentence: "{最近[さいきん]}何[なに]か面白[おもしろ]いことあった？"
+  translation: Has anything interesting happened lately?
+  source: tatoeba:3662073
+  voice: male
+
+- id: omae
+  word: お前[まえ]
+  meaning: you (rough, male)
+  sentence: "{お前[まえ]}も絶対[ぜったい]好[す]きだと思[おも]うよ。"
+  translation: I'm sure you'll like it too.
+  voice: mature-male
+  sentence_accent: オマエモ ゼッタイ スキ＼ダト オモ＼ウヨ
+  note: Used with close friends or juniors. It can sound rude.
+
+- id: ie
+  word: 家[いえ]
+  meaning: house, home
+  sentence: もう{家[いえ]}に帰[かえ]りたい。
+  translation: I want to go home now.
+  voice: mature-female
+  sentence_accent: モ＼オ イエ＼ニ カエリタ＼イ
+
+- id: sugu
+  word: すぐ
+  meaning: right away, soon
+  sentence: 家[いえ]に帰[かえ]ったら{すぐ}やるよ。
+  translation: I'll do that as soon as I get home.
+  source: tatoeba:11703167
+  voice: female
+  sentence_note: 帰ったら is "when I get home". The past form + ら means "when" or "if".
+
+- id: kokonotsu
+  word: 九[ここの]つ
+  meaning: nine (things)
+  sentence: 全部[ぜんぶ]で{九[ここの]つ}あったよ。
+  translation: There were nine in total.
+  voice: mature-female
+  note: Ten things is 十 (とお). From eleven on, plain numbers are used.
+
+- id: oboeru
+  word: 覚[おぼ]える
+  type: ichidan
+  meaning: to remember, to learn, to memorize
+  sentence: 本当[ほんとう]に全部[ぜんぶ]{覚[おぼ]えてる}の？
+  translation: Do you really remember everything?
+  source: tatoeba:8751831
+  voice: male
+
+- id: okane
+  word: お金[かね]
+  meaning: money
+  sentence: "{お金[かね]}全部[ぜんぶ]使[つか]っちゃったの？"
+  translation: Did you spend all your money?
+  source: tatoeba:9964410
+  voice: female
+  sentence_note: 使っちゃった is short for 使ってしまった, "ended up using" or "used up".
+
+- id: futari
+  word: 二人[ふたり]
+  meaning: two people
+  sentence: "{二人[ふたり]}とも、ここで何[なに]してるの？"
+  translation: What are you two doing here?
+  voice: mature-male
+  sentence_note: 二人とも means "both (of you)".
+
+- id: baibai
+  word: バイバイ
+  meaning: bye-bye (casual)
+  sentence: "{バイバイ}、またね！"
+  translation: Bye-bye, see you!
+  voice: female
+
+- id: mieru
+  word: 見[み]える
+  type: ichidan
+  meaning: to be visible, can see; to look like
+  sentence: ここならもっとよく{見[み]える}よ。
+  translation: You can see better from here.
+  source: tatoeba:224519
+  voice: mature-female
+
+- id: kakeru
+  word: かける
+  type: ichidan
+  meaning: to spend (time); to hang; to pour
+  sentence: もっと時間[じかん]を{かけたい}です。
+  translation: I'd like to spend more time on it.
+  voice: male
+  accent: 2
+  sentence_accent: モ＼ット ジカンオカケタ＼イデス
+  note: Has many uses, such as 電話 (でんわ) をかける, "to make a phone call".
+
+- id: daitai
+  word: だいたい
+  meaning: mostly, roughly, about
+  sentence: 仕事[しごと]は{だいたい}終[お]わったよ。
+  translation: The work is mostly finished.
+  source: tatoeba:9705586
+  voice: mature-female
+
+- id: sugiru
+  word: 過[す]ぎる
+  type: ichidan
+  meaning: to pass, to go past
+  sentence: もう三時[さんじ]{過[す]ぎてる}よ。
+  translation: It's already past three.
+  voice: male
+  note: After another word it means "too much", as in 高すぎる.
+
+- id: ichiou
+  word: 一応[いちおう]
+  meaning: just in case; more or less, for now
+  sentence: "{一応[いちおう]}、聞[き]いてみるね。"
+  translation: I'll ask, just in case.
+  voice: female
+  sentence_note: "〜てみる means \"to do something and see how it goes\": 聞いてみる, \"to try asking\"."
+
+- id: hoka
+  word: 他[ほか]
+  meaning: other, another, else
+  sentence: "{他[ほか]}に何[なに]か要[い]る？"
+  translation: Do you need anything else?
+  voice: male
+  sentence_accent: ホカニ ナ＼ニカ イル
+
+- id: mama-mom
+  word: ママ
+  meaning: mommy, mom
+  sentence: "{ママ}に聞[き]いてみて。"
+  translation: Ask Mommy.
+  voice: mature-male
+
+- id: hoshii
+  word: 欲[ほ]しい
+  meaning: wanted; to want (a thing)
+  sentence: もっと大[おお]きい家[いえ]が{欲[ほ]しい}な。
+  translation: I want a bigger house.
+  source: tatoeba:10466989
+  voice: mature-male
+
+- id: otousan
+  word: お父[とう]さん
+  meaning: father, dad
+  sentence: いい{お父[とう]さん}になると思[おも]うよ。
+  translation: I think you'll be a great father.
+  source: tatoeba:11052296
+  voice: female
+  accent: 2
+
+- id: nansai
+  word: 何歳[なんさい]
+  meaning: how old
+  sentence: "{何歳[なんさい]}になったの？"
+  translation: How old are you now?
+  voice: mature-female
+  note: "Ages are number + 歳: 一歳 (いっさい), 八歳 (はっさい), 十歳 (じゅっさい). Twenty years old is 二十歳 (はたち)."
+
+- id: kondo
+  word: 今度[こんど]
+  meaning: next time, sometime soon; this time
+  sentence: "{今度[こんど]}、一緒[いっしょ]に行[い]こうよ。"
+  translation: Let's go together sometime.
+  voice: male
+
+- id: sokka
+  word: そっか
+  meaning: I see, oh right (casual)
+  sentence: "{そっか}。じゃあ、また今度[こんど]。"
+  translation: I see. Another time, then.
+  voice: mature-male
+  note: Casual form of そうか.
+
+- id: ikutsu
+  word: いくつ
+  meaning: how many; how old
+  sentence: "{いくつ}欲[ほ]しい？"
+  translation: How many do you want?
+  voice: male
+  note: Asks about things counted with 一つ, 二つ. おいくつですか is a polite way to ask someone's age.
+
+- id: muri
+  word: 無理[むり]
+  type: na
+  meaning: impossible, too much to ask
+  sentence: その仕事[しごと]は私[わたし]には{無理[むり]}だよ。
+  translation: That job is too much for me.
+  source: tatoeba:210364
+  voice: mature-female
+
+- id: paasento
+  word: パーセント
+  meaning: percent
+  sentence: "{百[ひゃく]パーセント}無理[むり]だよ。"
+  translation: It's a hundred percent impossible.
+  voice: male
+  note: Also written %.
+
+- id: datte
+  word: だって
+  meaning: but, because (giving an excuse)
+  sentence: "{だって}、時間[じかん]がなかったんだもん。"
+  translation: But I didn't have time!
+  voice: female
+  sentence_note: もん at the end gives an excuse, too. It sounds a little childish.
+
+- id: sumimasen
+  word: すみません
+  meaning: excuse me; I'm sorry; thank you (polite)
+  sentence: "{すみません}、これください。"
+  translation: Excuse me, I'll take this one, please.
+  voice: mature-female
+  note: Often すいません when speaking.
+
+- id: onegaishimasu
+  word: お願[ねが]いします
+  meaning: please (asking for something politely)
+  sentence: じゃあ、それで{お願[ねが]いします}。
+  translation: OK, let's go with that, please.
+  voice: mature-male

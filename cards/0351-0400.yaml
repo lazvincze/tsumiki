@@ -1,0 +1,407 @@
+- id: shinu
+  word: 死[し]ぬ
+  type: godan
+  meaning: to die
+  sentence: "{死[し]んだら}どうなるんだろう？"
+  translation: What happens when we die?
+  source: tatoeba:8584542
+  voice: female
+  sentence_note: だろう with a question word means "I wonder …".
+
+- id: basu
+  word: バス
+  meaning: bus
+  sentence: あ、{バス}来[き]たよ。
+  translation: Oh, the bus is here.
+  voice: male
+
+- id: isogu
+  word: 急[いそ]ぐ
+  type: godan
+  meaning: to hurry
+  sentence: "{急[いそ]いで}！もう時間[じかん]ないよ。"
+  translation: Hurry! We're out of time.
+  voice: mature-female
+
+- id: atchi
+  word: あっち
+  meaning: that way, over there (a direction, like こっち)
+  sentence: "{あっち}で待[ま]ってていいよ。"
+  translation: You can wait over there.
+  source: tatoeba:12701013
+  voice: female
+
+- id: mochiron
+  word: もちろん
+  meaning: of course
+  sentence: "{もちろん}行[い]くよ。"
+  translation: Of course I'm going.
+  voice: mature-male
+
+- id: asatte
+  word: あさって
+  meaning: the day after tomorrow
+  sentence: "{あさって}、時間[じかん]ある？"
+  translation: Do you have time the day after tomorrow?
+  source: tatoeba:234494
+  voice: male
+  accent: 2
+  sentence_accent: アサ＼ッテ ジカンア＼ル
+
+- id: nakunaru
+  word: なくなる
+  type: godan
+  meaning: to run out, to be gone, to disappear
+  sentence: お金[かね]、全部[ぜんぶ]{なくなっちゃった}。
+  translation: All the money is gone.
+  voice: mature-female
+
+- id: nakanaka
+  word: なかなか
+  meaning: quite, pretty; (with negative) not easily
+  sentence: それは、{なかなか}面白[おもしろ]いね。
+  translation: That's quite interesting.
+  source: tatoeba:11545489
+  voice: mature-male
+
+- id: bikkuri
+  word: びっくり
+  type: suru
+  meaning: surprised
+  sentence: めっちゃ{びっくり}した。
+  translation: I was so surprised.
+  source: tatoeba:10079743
+  voice: female
+
+- id: mise
+  word: 店[みせ]
+  meaning: shop, store; restaurant
+  sentence: この{店[みせ]}、美味[おい]しいよね。
+  translation: The food here is good, isn't it?
+  voice: male
+  note: Often お店.
+
+- id: tanomu
+  word: 頼[たの]む
+  type: godan
+  meaning: to ask (a favor), to order (food)
+  sentence: とりあえず、何[なに]か{頼[たの]もう}か。
+  translation: Shall we order something for now?
+  voice: mature-female
+  sentence_accent: トリア＼エズ ナ＼ニカ タノモ＼オカ
+
+- id: irasshaimase
+  word: いらっしゃいませ
+  meaning: welcome (said by staff in shops and restaurants)
+  sentence: "{いらっしゃいませ}、どうぞ！"
+  translation: Welcome, come on in!
+  voice: mature-male
+  note: Customers do not need to answer.
+
+- id: nanmeisama
+  word: 何名様[なんめいさま]
+  meaning: how many people (polite, asked by staff)
+  sentence: いらっしゃいませ。{何名様[なんめいさま]}ですか？
+  translation: Welcome. How many people?
+  voice: female
+  note: 名 (めい) is the polite counter for people. You can simply answer with 一人, 二人 or 三人.
+
+- id: kyonen
+  word: 去年[きょねん]
+  meaning: last year
+  sentence: "{去年[きょねん]}もここ来[き]たよね？"
+  translation: We came here last year too, didn't we?
+  voice: male
+
+- id: ikkagetsu
+  word: 一[いっ]か月[げつ]
+  meaning: one month (length of time)
+  sentence: もう{一[いっ]か月[げつ]}会[あ]ってないね。
+  translation: We haven't seen each other for a month now.
+  voice: mature-male
+  note: "か月 counts months: 二か月 (にかげつ), 六か月 (ろっかげつ), 十か月 (じゅっかげつ). Also written 一ヶ月."
+
+- id: ototoi
+  word: おととい
+  meaning: the day before yesterday
+  sentence: "{おととい}電話[でんわ]したよ。"
+  translation: I called you the day before yesterday.
+  voice: mature-female
+
+- id: jidai
+  word: 時代[じだい]
+  meaning: era, age, period
+  sentence: 今[いま]の{時代[じだい]}、何[なん]でもありだからね。
+  translation: These days, anything goes.
+  source: tatoeba:10317380
+  voice: mature-female
+  sentence_note: 何でもあり is a set phrase meaning "anything goes".
+
+- id: shikamo
+  word: しかも
+  meaning: and on top of that, moreover
+  sentence: 美味[おい]しいし、{しかも}安[やす]い！
+  translation: It's tasty, and on top of that, it's cheap!
+  voice: mature-male
+
+- id: ukeru
+  word: 受[う]ける
+  type: ichidan
+  meaning: to receive; to take (a test, a job)
+  sentence: その仕事[しごと]、{受[う]ける}の？
+  translation: Are you going to take that job?
+  source: tatoeba:11205063
+  voice: female
+  note: ウケる is slang for "that's hilarious".
+
+- id: sukunai
+  word: 少[すく]ない
+  meaning: few, little, not many
+  sentence: 僕[ぼく]、友達[ともだち]{少[すく]ない}んだよね。
+  translation: I don't have many friends.
+  voice: male
+
+- id: shouganai
+  word: しょうがない
+  meaning: it can't be helped, there's no choice
+  sentence: もう終[お]わったことだし、{しょうがない}よ。
+  translation: It's over and done with, so it can't be helped.
+  voice: mature-female
+  sentence_accent: モ＼オ オワッタコト＼ダシ ショオガナ＼イヨ
+
+- id: yakusoku
+  word: 約束[やくそく]
+  type: suru
+  meaning: promise; appointment, plans with someone
+  sentence: "{約束[やくそく]}だよ！"
+  translation: It's a promise!
+  voice: female
+
+- id: au-fit
+  word: 合[あ]う
+  type: godan
+  meaning: to fit, to match; to be right
+  sentence: 多分[たぶん]、{合[あ]ってる}と思[おも]うよ。
+  translation: I think that's probably right.
+  source: tatoeba:2353992
+  voice: mature-male
+
+- id: nangatsu
+  word: 何月[なんがつ]
+  meaning: what month
+  sentence: "{何月[なんがつ]}に行[い]くの？"
+  translation: What month are you going?
+  voice: female
+  note: The months are number + 月 (がつ).
+
+- id: chikai
+  word: 近[ちか]い
+  meaning: near, close
+  sentence: ここから{近[ちか]い}ですか？
+  translation: Is it close to here?
+  voice: female
+
+- id: aji
+  word: 味[あじ]
+  meaning: taste, flavor
+  sentence: この水[みず]、変[へん]な{味[あじ]}しない？
+  translation: Doesn't this water taste strange?
+  voice: mature-male
+  sentence_accent: コノ ミズ ヘ＼ンナ アジシナイ
+  sentence_note: 味がする means "to taste (a certain way)". する is used like this with smells and sounds, too.
+
+- id: bun
+  word: 分[ぶん]
+  meaning: portion, share
+  sentence: これ、お母[かあ]さんの{分[ぶん]}ね。
+  translation: This is Mom's share.
+  voice: male
+  sentence_accent: コレ オカ＼アサンノ ブ＼ンネ
+
+- id: sukoshi
+  word: 少[すこ]し
+  meaning: a little, a bit (more polite than ちょっと)
+  sentence: もう{少[すこ]し}待[ま]ってください。
+  translation: Please wait a little longer.
+  voice: mature-male
+
+- id: kaeru-change
+  word: 変[か]える
+  type: ichidan
+  meaning: to change (something)
+  sentence: 話[はなし]{変[か]えて}もいい？
+  translation: Can I change the subject?
+  source: tatoeba:3558978
+  voice: mature-female
+
+- id: iro
+  word: 色[いろ]
+  meaning: color
+  sentence: この{色[いろ]}、気[き]に入[い]った？
+  translation: Do you like this color?
+  voice: male
+  sentence_accent: コノ イロ キニイッタ
+  sentence_note: 気に入る means "to like, to take a liking to".
+
+- id: wakai
+  word: 若[わか]い
+  meaning: young
+  sentence: いえいえ、もう{若[わか]くない}ですよ。
+  translation: Oh no, I'm not that young anymore.
+  voice: mature-female
+  sentence_accent: イ＼エ イ＼エ モ＼オ ワカ＼クナイデスヨ
+  sentence_note: いえいえ is a modest answer to a compliment.
+
+- id: douitashimashite
+  word: どういたしまして
+  meaning: you're welcome
+  sentence: いえいえ、{どういたしまして}。
+  translation: Not at all, you're welcome.
+  voice: female
+  accent: [1, 4]
+  note: Between friends, いえいえ or 全然 is more common.
+
+- id: kotoba
+  word: 言葉[ことば]
+  meaning: word, language
+  sentence: 知[し]らない{言葉[ことば]}が多[おお]いね。
+  translation: There are a lot of words I don't know.
+  voice: mature-male
+
+- id: daiji
+  word: 大事[だいじ]
+  type: na
+  meaning: important
+  sentence: それ、{大事[だいじ]}にしてね。
+  translation: Take good care of it, okay?
+  voice: mature-female
+  sentence_note: 大事にする means "to take good care of".
+
+- id: ichinichi
+  word: 一日[いちにち]
+  meaning: one day, all day
+  sentence: 今日[きょう]は{一日[いちにち]}家[いえ]にいたよ。
+  translation: I was at home all day today.
+  voice: mature-female
+  note: Read ついたち when it is the first of the month.
+
+- id: okashii
+  word: おかしい
+  meaning: strange, odd; funny
+  sentence: なんか{おかしくない}？
+  translation: Isn't something a bit off?
+  voice: male
+  sentence_accent: ナ＼ンカ オカシ＼クナイ
+
+- id: yoru
+  word: 夜[よる]
+  meaning: night, evening
+  sentence: "{夜[よる]}、何時[なんじ]に帰[かえ]る？"
+  translation: What time will you be home tonight?
+  voice: female
+
+- id: saifu
+  word: 財布[さいふ]
+  meaning: wallet, purse
+  sentence: あ、{財布[さいふ]}忘[わす]れた！
+  translation: Oh no, I forgot my wallet!
+  voice: mature-male
+
+- id: kimaru
+  word: 決[き]まる
+  type: godan
+  meaning: to be decided
+  sentence: いつ来[く]るか{決[き]まったら}教[おし]えて。
+  translation: Let me know once it's decided when you're coming.
+  source: tatoeba:3685593
+  voice: male
+
+- id: nannichi
+  word: 何日[なんにち]
+  meaning: what day (of the month); how many days
+  sentence: 今日[きょう]、{何日[なんにち]}だっけ？
+  translation: What's the date today again?
+  voice: mature-male
+
+- id: toreru
+  word: 取[と]れる
+  type: ichidan
+  meaning: to be obtained, can get; to come off
+  sentence: 時間[じかん]が{取[と]れたら}行[い]くね。
+  translation: I'll go if I can find the time.
+  voice: mature-female
+
+- id: biiru
+  word: ビール
+  meaning: beer
+  sentence: "{ビール}もう一杯[いっぱい]ください。"
+  translation: Another beer, please.
+  voice: female
+  sentence_accent: ビ＼イル モオイ＼ッパイ クダサ＼イ
+
+- id: nanbon
+  word: 何本[なんぼん]
+  meaning: how many (long things)
+  sentence: ビール、{何本[なんぼん]}飲[の]んだの？
+  translation: How many beers did you drink?
+  voice: male
+  note: "本 counts long things such as bottles, pens and trees: 一本 (いっぽん), 二本 (にほん), 三本 (さんぼん)."
+
+- id: kakkoii
+  word: かっこいい
+  meaning: cool, good-looking
+  sentence: その車[くるま]、{かっこいい}ね。
+  translation: That car's cool.
+  voice: mature-male
+
+- id: ugoku
+  word: 動[うご]く
+  type: godan
+  meaning: to move, to work (of a machine)
+  sentence: ちょっと、{動[うご]かないで}。
+  translation: Hey, don't move.
+  voice: mature-female
+  sentence_note: 〜ないで is a casual "don't …", short for 〜ないでください.
+
+- id: eki
+  word: 駅[えき]
+  meaning: station
+  sentence: 一番[いちばん]近[ちか]い{駅[えき]}はどこですか？
+  translation: Where's the nearest station?
+  source: tatoeba:499933
+  voice: male
+
+- id: kihon
+  word: 基本[きほん]
+  meaning: basics, foundation; basically
+  sentence: まずは{基本[きほん]}から。
+  translation: Let's start from the basics.
+  source: tatoeba:10650598
+  voice: mature-female
+
+- id: kimeru
+  word: 決[き]める
+  type: ichidan
+  meaning: to decide
+  sentence: 誰[だれ]がそんなこと{決[き]めた}の？
+  translation: Who decided that?
+  source: tatoeba:10893353
+  voice: mature-male
+
+- id: shitsurei
+  word: 失礼[しつれい]
+  type: na
+  meaning: rude; excuse me (when leaving or entering)
+  sentence: じゃあ、お先[さき]に{失礼[しつれい]}します。
+  translation: Well then, I'll be heading off.
+  source: tatoeba:205818
+  voice: female
+  sentence_note: お先に失礼します is the usual phrase when you leave work before others.
+
+- id: kimochi
+  word: 気持[きも]ち
+  meaning: feeling, mood
+  sentence: "{気持[きも]ち}はよくわかるよ。"
+  translation: I understand how you feel.
+  source: tatoeba:183196
+  voice: mature-male

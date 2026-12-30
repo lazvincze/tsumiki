@@ -1,0 +1,375 @@
+- id: uku
+  word: 浮[う]く
+  type: godan
+  meaning: to float; to stand out (not fit in)
+  sentence: これ、水[みず]に{浮[う]く}んだよ。
+  translation: This floats on water, you know.
+  voice: male
+
+- id: airon
+  word: アイロン
+  meaning: iron (for clothes)
+  sentence: "{アイロン}、まだ熱[あつ]いよ。触[さわ]らないで。"
+  translation: The iron's still hot. Don't touch it.
+  voice: mature-female
+
+- id: sutoobu
+  word: ストーブ
+  meaning: heater
+  sentence: "{ストーブ}の近[ちか]くに置[お]かないで。"
+  translation: Don't put it near the heater.
+  voice: mature-male
+
+- id: kakureru
+  word: 隠[かく]れる
+  type: ichidan
+  meaning: to hide (oneself)
+  sentence: どこに{隠[かく]れてる}の？
+  translation: Where are you hiding?
+  voice: female
+
+- id: fuben
+  word: 不便[ふべん]
+  type: na
+  meaning: inconvenient
+  sentence: 駅[えき]から遠[とお]くて{不便[ふべん]}じゃない？
+  translation: Isn't it inconvenient, being so far from the station?
+  voice: male
+
+- id: kyuukyuusha
+  word: 救急車[きゅうきゅうしゃ]
+  meaning: ambulance
+  sentence: "{救急車[きゅうきゅうしゃ]}呼[よ]びましょうか？"
+  translation: Should I call an ambulance?
+  source: tatoeba:2838455
+  voice: mature-male
+
+- id: shirouto
+  word: 素人[しろうと]
+  meaning: amateur, layperson
+  sentence: "{素人[しろうと]}だからよくわかんないけど。"
+  translation: I'm no expert, so I'm not really sure.
+  voice: female
+  sentence_note: わかんない is a casual form of わからない.
+
+- id: chikamichi
+  word: 近道[ちかみち]
+  type: suru
+  meaning: shortcut
+  sentence: "{近道[ちかみち]}したら迷[まよ]っちゃった。"
+  translation: I took a shortcut and got lost.
+  voice: male
+
+- id: keshiki
+  word: 景色[けしき]
+  meaning: scenery, view
+  sentence: 上[うえ]から見[み]る{景色[けしき]}は最高[さいこう]だよ。
+  translation: The view from the top is the best.
+  voice: male
+
+- id: komugiko
+  word: 小麦粉[こむぎこ]
+  meaning: (wheat) flour
+  sentence: "{小麦粉[こむぎこ]}、もうなかったっけ？"
+  translation: Are we out of flour?
+  voice: female
+
+- id: shinzou
+  word: 心臓[しんぞう]
+  meaning: heart (the organ)
+  sentence: びっくりした！{心臓[しんぞう]}が止[と]まるかと思[おも]った。
+  translation: You scared me! I thought my heart would stop.
+  voice: mature-male
+
+- id: otoshidama
+  word: お年玉[としだま]
+  meaning: New Year's money (for children)
+  sentence: "{お年玉[としだま]}、いくらもらった？"
+  translation: How much New Year's money did you get?
+  voice: male
+
+- id: taifuu
+  word: 台風[たいふう]
+  meaning: typhoon
+  sentence: 明日[あした]、{台風[たいふう]}が来[く]るらしいよ。
+  translation: I hear a typhoon's coming tomorrow.
+  voice: mature-male
+
+- id: oogesa
+  word: 大[おお]げさ
+  type: na
+  meaning: exaggerated, over the top
+  sentence: "{大[おお]げさ}だなあ。大丈夫[だいじょうぶ]だよ。"
+  translation: You're overreacting. I'm fine.
+  voice: male
+
+- id: tana
+  word: 棚[たな]
+  meaning: shelf, cupboard
+  sentence: 一番[いちばん]上[うえ]の{棚[たな]}に入[はい]ってるよ。
+  translation: It's on the top shelf.
+  source: tatoeba:10837236
+  voice: mature-female
+
+- id: tamanegi
+  word: 玉[たま]ねぎ
+  meaning: onion
+  sentence: "{玉[たま]ねぎ}は薄[うす]く切[き]ってください。"
+  translation: Slice the onions thinly, please.
+  voice: mature-male
+
+- id: iyoiyo
+  word: いよいよ
+  meaning: at last (something is about to start)
+  sentence: "{いよいよ}明日[あした]だね。"
+  translation: Tomorrow's the big day!
+  voice: male
+
+- id: takkyuu
+  word: 卓球[たっきゅう]
+  type: suru
+  meaning: table tennis
+  sentence: 温泉[おんせん]で{卓球[たっきゅう]}しようよ。
+  translation: Let's play table tennis at the hot spring.
+  voice: mature-female
+
+- id: chokusetsu
+  word: 直接[ちょくせつ]
+  meaning: directly, in person
+  sentence: "{直接[ちょくせつ]}聞[き]いた方[ほう]がいいよ。"
+  translation: You'd better ask them directly.
+  voice: mature-male
+
+- id: basuke
+  word: バスケ
+  meaning: basketball
+  sentence: 高校[こうこう]の時[とき]、{バスケ}やってたんだ。
+  translation: I used to play basketball in high school.
+  voice: mature-male
+  note: Short for バスケットボール.
+
+- id: tsumeru
+  word: 詰[つ]める
+  type: ichidan
+  meaning: to move closer together, to fill up; to pack
+  sentence: もう少[すこ]し前[まえ]に{詰[つ]めて}ください。
+  translation: Please move up a little.
+  source: tatoeba:140977
+  voice: female
+
+- id: marude
+  word: まるで
+  meaning: just like, as if
+  sentence: "{まるで}夢[ゆめ]みたい。"
+  translation: It's just like a dream.
+  voice: female
+
+- id: deau
+  word: 出会[であ]う
+  type: godan
+  meaning: to meet (for the first time, often by chance), to come across
+  sentence: 二人[ふたり]はどこで{出会[であ]った}の？
+  translation: Where did you two meet?
+  voice: male
+
+- id: hiza
+  word: 膝[ひざ]
+  meaning: knee, lap
+  sentence: "{膝[ひざ]}の上[うえ]に猫[ねこ]がいて動[うご]けない。"
+  translation: There's a cat on my lap, so I can't move.
+  voice: mature-female
+
+- id: shimeru-fasten
+  word: 締[し]める
+  type: ichidan
+  meaning: to fasten, to tighten
+  sentence: ネクタイ、ちゃんと{締[し]めて}。
+  translation: Tie your tie properly.
+  voice: mature-female
+
+- id: henka
+  word: 変化[へんか]
+  type: suru
+  meaning: change (that happens)
+  sentence: 何[なに]か{変化[へんか]}はありましたか？
+  translation: Has there been any change?
+  voice: mature-male
+
+- id: yachin
+  word: 家賃[やちん]
+  meaning: rent (for a home)
+  sentence: "{家賃[やちん]}は月[つき]いくらですか？"
+  translation: How much is the rent per month?
+  source: tatoeba:186913
+  voice: female
+
+- id: ribingu
+  word: リビング
+  meaning: living room
+  sentence: "{リビング}で寝[ね]ないでよ。"
+  translation: Don't sleep in the living room.
+  voice: mature-female
+  sentence_accent: リ＼ビングデ ネナ＼イデヨ
+
+- id: yuka
+  word: 床[ゆか]
+  meaning: floor (that one stands on)
+  sentence: "{床[ゆか]}に座[すわ]るの？椅子[いす]あるよ。"
+  translation: You're sitting on the floor? There's a chair.
+  voice: female
+
+- id: nakayoshi
+  word: 仲良[なかよ]し
+  meaning: good friends, close
+  sentence: "{仲良[なかよ]し}だね、二人[ふたり]とも。"
+  translation: You two are really close, aren't you?
+  voice: male
+
+- id: youji
+  word: 用事[ようじ]
+  meaning: something to do, an errand
+  sentence: 今日[きょう]はちょっと{用事[ようじ]}があって。
+  translation: I've got something to take care of today.
+  voice: female
+
+- id: atsukau
+  word: 扱[あつか]う
+  type: godan
+  meaning: to handle, to treat, to deal with
+  sentence: 大事[だいじ]に{扱[あつか]って}ね。
+  translation: Handle it with care.
+  voice: mature-male
+
+- id: meishi
+  word: 名刺[めいし]
+  meaning: business card
+  sentence: すみません、{名刺[めいし]}いただけますか？
+  translation: Excuse me, could I have your business card?
+  voice: male
+
+- id: itoko
+  word: いとこ
+  meaning: cousin
+  sentence: え、二人[ふたり]って{いとこ}なの？
+  translation: Wait, you two are cousins?
+  voice: female
+
+- id: kagami
+  word: 鏡[かがみ]
+  meaning: mirror
+  sentence: "{鏡[かがみ]}見[み]た？顔[かお]に何[なに]か付[つ]いてるよ。"
+  translation: Have you looked in the mirror? There's something on your face.
+  voice: mature-male
+
+- id: pajama
+  word: パジャマ
+  meaning: pajamas
+  sentence: もう昼[ひる]なのに、まだ{パジャマ}？
+  translation: It's already noon and you're still in your pajamas?
+  voice: mature-female
+
+- id: kareshi
+  word: 彼氏[かれし]
+  meaning: boyfriend
+  sentence: "{彼氏[かれし]}と喧嘩[けんか]しちゃった。"
+  translation: I had a fight with my boyfriend.
+  voice: female
+
+- id: mamonaku
+  word: まもなく
+  meaning: soon, shortly (formal)
+  sentence: "{まもなく}東京[とうきょう]です。"
+  translation: We will soon be arriving in Tokyo.
+  voice: female
+  speaker: female-announcer
+  note: Used in station and train announcements.
+
+- id: kyuushoku
+  word: 給食[きゅうしょく]
+  meaning: school lunch (served to everyone)
+  sentence: "{給食[きゅうしょく]}は何[なに]が好[す]きだった？"
+  translation: What was your favorite school lunch?
+  voice: male
+
+- id: ototoshi
+  word: おととし
+  meaning: the year before last
+  sentence: "{おととし}結婚[けっこん]しました。"
+  translation: We got married the year before last.
+  voice: female
+
+- id: kaaten
+  word: カーテン
+  meaning: curtain
+  sentence: "{カーテン}、開[あ]けるよ。朝[あさ]だよ！"
+  translation: I'm opening the curtains. It's morning!
+  voice: mature-female
+
+- id: kage
+  word: 影[かげ]
+  meaning: shadow
+  sentence: 顔[かお]、{影[かげ]}になってるよ。
+  translation: Your face is in shadow.
+  voice: mature-female
+
+- id: kyokutan
+  word: 極端[きょくたん]
+  type: na
+  meaning: extreme
+  sentence: それはちょっと{極端[きょくたん]}じゃない？
+  translation: Isn't that a bit extreme?
+  source: tatoeba:205459
+  voice: mature-male
+
+- id: kaki
+  word: カキ
+  meaning: oyster
+  sentence: "{カキ}食[た]べてお腹[なか]壊[こわ]しちゃって。"
+  translation: I ate oysters and got an upset stomach.
+  voice: female
+  note: Written the same way in kana, 柿 (persimmon) has a different accent.
+  sentence_note: お腹を壊す means "to get an upset stomach".
+
+- id: manin
+  word: 満員[まんいん]
+  meaning: full (of people), packed
+  sentence: "{満員[まんいん]}電車[でんしゃ]、本当[ほんとう]に嫌[いや]だ。"
+  translation: I really hate packed trains.
+  voice: female
+
+- id: kouchou
+  word: 校長[こうちょう]
+  meaning: school principal
+  sentence: "{校長[こうちょう]}先生[せんせい]に呼[よ]ばれちゃった。"
+  translation: I got called in by the principal.
+  voice: male
+
+- id: sakusaku
+  word: サクサク
+  meaning: crispy
+  sentence: この天[てん]ぷら、{サクサク}だね。
+  translation: This tempura is nice and crispy.
+  voice: mature-female
+
+- id: konsaato
+  word: コンサート
+  meaning: concert
+  sentence: "{コンサート}のチケットが取[と]れた！"
+  translation: I got tickets for the concert!
+  voice: mature-female
+
+- id: suibun
+  word: 水分[すいぶん]
+  meaning: fluids, moisture
+  sentence: "{水分[すいぶん]}をちゃんと取[と]ってね。"
+  translation: Make sure you drink enough fluids.
+  source: tatoeba:143632
+  voice: mature-male
+
+- id: doraibu
+  word: ドライブ
+  type: suru
+  meaning: drive (for fun)
+  sentence: 天気[てんき]いいし、{ドライブ}しない？
+  translation: The weather's nice, how about a drive?
+  voice: female

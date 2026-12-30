@@ -1,0 +1,405 @@
+- id: wazato
+  word: わざと
+  meaning: on purpose
+  sentence: "{わざと}じゃないよ。"
+  translation: I didn't do it on purpose.
+  source: tatoeba:2522589
+  voice: mature-female
+
+- id: haeru
+  word: 生[は]える
+  type: ichidan
+  meaning: to grow (hair, teeth, plants), to come in
+  sentence: 見[み]て、歯[は]が{生[は]えて}きたよ。
+  translation: Look, a tooth is coming in.
+  source: tatoeba:208598
+  voice: mature-male
+
+- id: shitsukoi
+  word: しつこい
+  meaning: persistent, pushy
+  sentence: "{しつこい}なあ。もう聞[き]かないで。"
+  translation: You don't give up, do you? Stop asking.
+  voice: male
+
+- id: netabare
+  word: ネタバレ
+  type: suru
+  meaning: spoiler
+  sentence: まだ見[み]てないの。{ネタバレ}やめて！
+  translation: I haven't seen it yet. No spoilers!
+  voice: female
+  accent: 0
+  sentence_accent: マ＼ダ ミ＼テナイノ ネタバレ ヤメテ
+
+- id: usagi
+  word: ウサギ
+  meaning: rabbit
+  sentence: あの雲[くも]、{ウサギ}みたい。
+  translation: That cloud looks like a rabbit to me.
+  source: tatoeba:11512192
+  voice: mature-female
+
+- id: misu
+  word: ミス
+  type: suru
+  meaning: mistake, slip
+  sentence: ごめん、俺[おれ]の{ミス}だ。
+  translation: Sorry, my mistake.
+  voice: mature-male
+
+- id: hansei
+  word: 反省[はんせい]
+  type: suru
+  meaning: reflecting on one's mistakes, being sorry
+  sentence: ちゃんと{反省[はんせい]}してる？
+  translation: Are you really sorry for what you did?
+  voice: mature-male
+
+- id: aikawarazu
+  word: 相変[あいか]わらず
+  meaning: as always, still the same
+  sentence: "{相変[あいか]わらず}元気[げんき]だね。"
+  translation: You're as lively as ever.
+  voice: mature-male
+  accent: 0
+
+- id: shikke
+  word: 湿気[しっけ]
+  meaning: humidity, damp
+  sentence: 日本[にほん]の夏[なつ]、{湿気[しっけ]}すごいね。
+  translation: Japanese summers are so humid.
+  voice: mature-female
+
+- id: kashikomarimashita
+  word: かしこまりました
+  meaning: certainly (to a customer)
+  sentence: "{かしこまりました}。すぐにお持[も]ちします。"
+  translation: Certainly. I'll bring it right away.
+  voice: female
+  sentence_note: お持ちします is a humble way to say "I will bring it".
+
+- id: kouban
+  word: 交番[こうばん]
+  meaning: police box (small local police station)
+  sentence: 財布[さいふ]なら{交番[こうばん]}に届[とど]いてるかも。
+  translation: Someone may have handed in your wallet at the police box.
+  voice: mature-female
+
+- id: kikai-opportunity
+  word: 機会[きかい]
+  meaning: opportunity, chance
+  sentence: また{機会[きかい]}があれば、ぜひ。
+  translation: If there's another chance, I'd love to.
+  voice: male
+  accent: 2
+  sentence_accent: マタ キカ＼イガ アレ＼バ ゼ＼ヒ
+  sentence_note: Often a polite way to turn down an invitation.
+
+- id: saku
+  word: 咲[さ]く
+  type: godan
+  meaning: to bloom
+  sentence: もう桜[さくら]が{咲[さ]いてる}よ。
+  translation: The cherry blossoms are already out.
+  voice: female
+
+- id: ninshin
+  word: 妊娠[にんしん]
+  type: suru
+  meaning: pregnancy, getting pregnant
+  sentence: 実[じつ]は、{妊娠[にんしん]}したの。
+  translation: Actually, I'm pregnant.
+  voice: female
+
+- id: shuugou
+  word: 集合[しゅうごう]
+  type: suru
+  meaning: meeting up, gathering (at a set place)
+  sentence: 朝[あさ]八時[はちじ]に駅[えき]に{集合[しゅうごう]}ね。
+  translation: Let's meet at the station at eight in the morning.
+  voice: male
+
+- id: kinosei
+  word: 気[き]のせい
+  meaning: just one's imagination
+  sentence: 音[おと]がしたけど、{気[き]のせい}か。
+  translation: I heard something, but maybe it's just my imagination.
+  voice: mature-male
+
+- id: shuuchuu
+  word: 集中[しゅうちゅう]
+  type: suru
+  meaning: concentration, focus
+  sentence: うるさくて{集中[しゅうちゅう]}できない。
+  translation: It's so noisy I can't concentrate.
+  voice: mature-female
+  sentence_accent: ウルサ＼クテ シュウチュウデキ＼ナイ
+
+- id: juuyou
+  word: 重要[じゅうよう]
+  type: na
+  meaning: important (a bit more formal than 大事)
+  sentence: そこ、{重要[じゅうよう]}だから覚[おぼ]えておいて。
+  translation: That part's important, so remember it.
+  voice: mature-male
+
+- id: shizumu
+  word: 沈[しず]む
+  type: godan
+  meaning: to sink; to set (of the sun)
+  sentence: もう日[ひ]が{沈[しず]む}よ。帰[かえ]ろう。
+  translation: The sun is setting. Let's go home.
+  voice: mature-female
+  sentence_accent: モ＼オ ヒガ シズム＼ヨ カエロ＼オ
+
+- id: gaishoku
+  word: 外食[がいしょく]
+  type: suru
+  meaning: eating out
+  sentence: 今日[きょう]は{外食[がいしょく]}にしない？
+  translation: How about eating out today?
+  voice: male
+
+- id: masuku
+  word: マスク
+  type: suru
+  meaning: (face) mask
+  sentence: なんで{マスク}してるの？
+  translation: Why are you wearing a mask?
+  source: tatoeba:10588280
+  voice: female
+
+- id: chaaji
+  word: チャージ
+  type: suru
+  meaning: adding money (to a transit or prepaid card)
+  sentence: カードに{チャージ}しないと。
+  translation: I need to add money to my card.
+  voice: mature-female
+  sentence_accent: カ＼アドニ チャ＼アジシナイト
+
+- id: mikan
+  word: みかん
+  meaning: mandarin orange
+  sentence: "{みかん}いっぱいもらったから、あげる。"
+  translation: I got lots of mandarins, so have some.
+  voice: male
+  sentence_accent: ミ＼カン イッパイ モラッタ＼カラ アゲル
+
+- id: tenshoku
+  word: 転職[てんしょく]
+  type: suru
+  meaning: changing jobs
+  sentence: "{転職[てんしょく]}しようか悩[なや]んでる。"
+  translation: I'm wondering whether to change jobs.
+  voice: male
+
+- id: mitsukaru
+  word: 見[み]つかる
+  type: godan
+  meaning: to be found
+  sentence: メガネが{見[み]つからない}んだけど。
+  translation: I can't find my glasses.
+  voice: female
+
+- id: urayamashii
+  word: 羨[うらや]ましい
+  meaning: envious, jealous (of someone's luck)
+  sentence: いいなあ、{羨[うらや]ましい}。
+  translation: Lucky you! I'm jealous.
+  voice: mature-male
+
+- id: wakasu
+  word: 沸[わ]かす
+  type: godan
+  meaning: to boil (water)
+  sentence: お湯[ゆ]、もう{沸[わ]かした}？
+  translation: Have you boiled the water yet?
+  voice: mature-male
+
+- id: kazaru
+  word: 飾[かざ]る
+  type: godan
+  meaning: to decorate, to put on display
+  sentence: この写真[しゃしん]、部屋[へや]に{飾[かざ]ろう}かな。
+  translation: I think I'll put this photo up in my room.
+  voice: mature-female
+
+- id: kisu
+  word: キス
+  type: suru
+  meaning: kiss
+  sentence: 昨日[きのう]、初[はじ]めて{キス}したんだ。
+  translation: We kissed for the first time yesterday.
+  voice: female
+
+- id: kazoeru
+  word: 数[かぞ]える
+  type: ichidan
+  meaning: to count
+  sentence: もう一回[いっかい]{数[かぞ]えて}。
+  translation: Count them one more time.
+  voice: male
+  sentence_accent: モオイッカ＼イ カゾ＼エテ
+
+- id: jidou
+  word: 自動[じどう]
+  meaning: automatic
+  sentence: 電気[でんき]は{自動[じどう]}で消[き]えるよ。
+  translation: The lights turn off automatically.
+  voice: mature-female
+
+- id: kousaten
+  word: 交差点[こうさてん]
+  meaning: intersection, crossroads
+  sentence: 次[つぎ]の{交差点[こうさてん]}を右[みぎ]です。
+  translation: Turn right at the next intersection.
+  voice: male
+
+- id: kitchin
+  word: キッチン
+  meaning: kitchen
+  sentence: 広[ひろ]い{キッチン}、いいなあ。
+  translation: Such a big kitchen. I'm jealous.
+  voice: mature-female
+
+- id: oiwai
+  word: お祝[いわ]い
+  type: suru
+  meaning: celebration; gift to celebrate something
+  sentence: 誕生日[たんじょうび]の{お祝[いわ]い}、何[なに]がいい？
+  translation: What would you like for your birthday?
+  voice: mature-male
+
+- id: kumo-spider
+  word: クモ
+  meaning: spider
+  sentence: "{クモ}だけは無理[むり]！"
+  translation: I can't stand spiders!
+  voice: male
+
+- id: tsunami
+  word: 津波[つなみ]
+  meaning: tsunami
+  sentence: "{津波[つなみ]}の心配[しんぱい]はありません。"
+  translation: There is no danger of a tsunami.
+  voice: male
+  speaker: male-announcer
+  sentence_note: This line is shown on TV after most earthquakes.
+
+- id: tate
+  word: 縦[たて]
+  meaning: lengthwise, vertical
+  sentence: "{縦[たて]}に切[き]ってください。"
+  translation: Cut it lengthwise, please.
+  voice: mature-male
+
+- id: kowareru
+  word: 壊[こわ]れる
+  type: ichidan
+  meaning: to break, to stop working
+  sentence: このパソコン、{壊[こわ]れてる}。
+  translation: This computer is broken.
+  source: tatoeba:1515649
+  voice: female
+
+- id: haishin
+  word: 配信[はいしん]
+  type: suru
+  meaning: streaming, live stream
+  sentence: 今夜[こんや]、{配信[はいしん]}やるよ。
+  translation: I'm streaming tonight.
+  voice: female
+  accent: 0
+  sentence_accent: コ＼ンヤ ハイシン ヤル＼ヨ
+
+- id: shutchou
+  word: 出張[しゅっちょう]
+  type: suru
+  meaning: business trip
+  sentence: 来週[らいしゅう]、{出張[しゅっちょう]}なんだ。
+  translation: I have a business trip next week.
+  source: tatoeba:12022953
+  voice: mature-male
+
+- id: shoutai
+  word: 招待[しょうたい]
+  type: suru
+  meaning: invitation
+  sentence: 結婚式[けっこんしき]、誰[だれ]を{招待[しょうたい]}する？
+  translation: Who shall we invite to the wedding?
+  voice: female
+
+- id: su
+  word: 酢[す]
+  meaning: vinegar
+  sentence: お{酢[す]}を少[すこ]し入[い]れると美味[おい]しいよ。
+  translation: It's good if you add a little vinegar.
+  voice: mature-female
+
+- id: seichou
+  word: 成長[せいちょう]
+  type: suru
+  meaning: growth, growing up
+  sentence: 子供[こども]の{成長[せいちょう]}は早[はや]いね。
+  translation: Kids grow up so fast.
+  source: tatoeba:11958182
+  voice: mature-male
+
+- id: moufu
+  word: 毛布[もうふ]
+  meaning: blanket
+  sentence: 寒[さむ]いから{毛布[もうふ]}貸[か]して。
+  translation: I'm cold, lend me a blanket.
+  voice: mature-female
+  sentence_accent: サム＼イカラ モ＼オフ カシテ
+
+- id: chuui
+  word: 注意[ちゅうい]
+  type: suru
+  meaning: being careful, attention; telling off
+  sentence: また先生[せんせい]に{注意[ちゅうい]}された。
+  translation: The teacher told me off again.
+  voice: female
+
+- id: itsunomanika
+  word: いつの間[ま]にか
+  meaning: before one knows it
+  sentence: "{いつの間[ま]にか}寝[ね]てた。"
+  translation: I fell asleep without noticing.
+  voice: mature-female
+  accent: 4
+  sentence_accent: イツノマ＼ニカ ネテタ
+
+- id: manseki
+  word: 満席[まんせき]
+  meaning: full, no seats left
+  sentence: すみません、今[いま]{満席[まんせき]}です。
+  translation: I'm sorry, we're full right now.
+  voice: female
+
+- id: hanashiau
+  word: 話[はな]し合[あ]う
+  type: godan
+  meaning: to talk (something) over
+  sentence: ちゃんと{話[はな]し合[あ]おう}よ。
+  translation: Let's talk this over properly.
+  voice: mature-female
+  sentence_accent: チャント ハナシアオ＼オヨ
+
+- id: ittan
+  word: 一旦[いったん]
+  meaning: for now, for a moment (before doing something else)
+  sentence: "{一旦[いったん]}家[いえ]に帰[かえ]るね。"
+  translation: I'm going home for a bit first.
+  voice: male
+
+- id: ryougae
+  word: 両替[りょうがえ]
+  type: suru
+  meaning: changing money
+  sentence: どこで{両替[りょうがえ]}できますか？
+  translation: Where can I change money?
+  voice: female
+  accent: 0

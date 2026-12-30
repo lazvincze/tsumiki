@@ -1,0 +1,377 @@
+- id: osusume
+  word: おすすめ
+  meaning: recommendation
+  sentence: "{おすすめ}は何[なん]ですか？"
+  translation: What do you recommend?
+  voice: mature-female
+
+- id: souieba
+  word: そういえば
+  meaning: come to think of it, speaking of which
+  sentence: "{そういえば}、あの話[はなし]どうなった？"
+  translation: Come to think of it, what happened with that thing?
+  voice: male
+
+- id: ban
+  word: 番[ばん]
+  meaning: turn; number (in an order)
+  sentence: 次[つぎ]は誰[だれ]の{番[ばん]}？
+  translation: Whose turn is it next?
+  voice: mature-male
+
+- id: atari
+  word: 辺[あた]り
+  meaning: area, vicinity (a little more formal than 辺)
+  sentence: この{辺[あた]り}は、夜[よる]は危[あぶ]ないよ。
+  translation: It's dangerous around here at night.
+  voice: mature-male
+
+- id: okashi
+  word: お菓子[かし]
+  meaning: sweets, snacks
+  sentence: 今度[こんど]一緒[いっしょ]に{お菓子[かし]}作[つく]ろうよ。
+  translation: Let's make some sweets together sometime.
+  source: tatoeba:3579364
+  voice: female
+  sentence_accent: コ＼ンド イッショニ オカ＼シ ツクロ＼オヨ
+
+- id: shio
+  word: 塩[しお]
+  meaning: salt
+  sentence: "{塩[しお]}、取[と]ってくれる？"
+  translation: Could you pass me the salt?
+  voice: male
+
+- id: kimi
+  word: 君[きみ]
+  meaning: you (familiar, to equals or juniors)
+  sentence: "{君[きみ]}なら大丈夫[だいじょうぶ]だよ。"
+  translation: You'll be fine.
+  voice: mature-male
+
+- id: tatsu-pass
+  word: 経[た]つ
+  type: godan
+  meaning: to pass (time)
+  sentence: あれからもう十年[じゅうねん]{経[た]つ}んだね。
+  translation: It's already been ten years since then, hasn't it?
+  voice: mature-female
+
+- id: hana
+  word: 花[はな]
+  meaning: flower
+  sentence: この{花[はな]}、何[なん]ていう名前[なまえ]？
+  translation: What's this flower called?
+  voice: female
+  sentence_accent: コノ ハナ ナ＼ンテイウ ナマエ
+
+- id: kanarazu
+  word: 必[かなら]ず
+  meaning: without fail, always
+  sentence: 明日[あした]は{必[かなら]ず}来[き]てください。
+  translation: Please make sure you come tomorrow.
+  voice: mature-male
+
+- id: ikkai
+  word: 一回[いっかい]
+  meaning: once, one time
+  sentence: "{一回[いっかい]}だけやってみようよ。"
+  translation: Let's try it just once.
+  voice: mature-female
+  sentence_accent: イッカ＼イダケ ヤッテミヨ＼オヨ
+
+- id: gakusei
+  word: 学生[がくせい]
+  meaning: student
+  sentence: "{学生[がくせい]}の時[とき]はよく飲[の]んでたなあ。"
+  translation: I used to drink a lot when I was a student.
+  voice: mature-male
+
+- id: uta
+  word: 歌[うた]
+  meaning: song
+  sentence: この{歌[うた]}、知[し]ってる？
+  translation: Do you know this song?
+  voice: mature-female
+
+- id: ongaku
+  word: 音楽[おんがく]
+  meaning: music
+  sentence: どんな{音楽[おんがく]}聞[き]くの？
+  translation: What kind of music do you listen to?
+  voice: male
+
+- id: kojin
+  word: 個人[こじん]
+  meaning: individual, personal
+  sentence: これは{個人[こじん]}の問題[もんだい]だから。
+  translation: This is a personal matter.
+  voice: female
+
+- id: ayamaru
+  word: 謝[あやま]る
+  type: godan
+  meaning: to apologize
+  sentence: "{謝[あやま]らなくて}もいいよ。"
+  translation: You don't have to apologize.
+  voice: mature-male
+
+- id: yasumu
+  word: 休[やす]む
+  type: godan
+  meaning: to rest, to take a day off
+  sentence: 疲[つか]れたら{休[やす]んで}いいよ。
+  translation: You can rest if you get tired.
+  voice: mature-male
+
+- id: yukkuri
+  word: ゆっくり
+  meaning: slowly; without hurrying
+  sentence: もう少[すこ]し{ゆっくり}話[はな]してください。
+  translation: Please speak a little more slowly.
+  voice: mature-female
+
+- id: otona
+  word: 大人[おとな]
+  meaning: adult, grown-up
+  sentence: "{大人[おとな]}になったら何[なに]になりたい？"
+  translation: What do you want to be when you grow up?
+  voice: mature-male
+
+- id: tsureteiku
+  word: 連[つ]れて行[い]く
+  type: godan
+  meaning: to take (a person somewhere)
+  sentence: 子供[こども]、病院[びょういん]に{連[つ]れて行[い]って}くるね。
+  translation: I'm going to take the kid to the hospital.
+  voice: mature-female
+  note: 連れて来る means "to bring (a person)".
+
+- id: haru
+  word: 貼[は]る
+  type: godan
+  meaning: to stick, to put up
+  sentence: この写真[しゃしん]、どこに{貼[は]る}？
+  translation: Where should we put up this photo?
+  voice: male
+
+- id: nioi
+  word: 匂[にお]い
+  meaning: smell
+  sentence: いい{匂[にお]い}がするね。
+  translation: Something smells good.
+  voice: female
+
+- id: rainen
+  word: 来年[らいねん]
+  meaning: next year
+  sentence: "{来年[らいねん]}、結婚[けっこん]するんだ。"
+  translation: I'm getting married next year.
+  voice: male
+
+- id: joutai
+  word: 状態[じょうたい]
+  meaning: state, condition
+  sentence: 今[いま]の{状態[じょうたい]}じゃ無理[むり]だよ。
+  translation: It's impossible in its current state.
+  voice: female
+
+- id: jouhou
+  word: 情報[じょうほう]
+  meaning: information
+  sentence: その{情報[じょうほう]}、どこで聞[き]いたの？
+  translation: Where did you get that information?
+  voice: male
+
+- id: egao
+  word: 笑顔[えがお]
+  meaning: smile, smiling face
+  sentence: みんな、いい{笑顔[えがお]}だね！
+  translation: What lovely smiles, everyone!
+  voice: male
+
+- id: irassharu
+  word: いらっしゃる
+  type: godan
+  meaning: to be, to come, to go (respectful)
+  sentence: 先生[せんせい]は{いらっしゃいます}か？
+  translation: Is the teacher in?
+  voice: mature-female
+
+- id: shoukai
+  word: 紹介[しょうかい]
+  type: suru
+  meaning: introduction; to introduce
+  sentence: 友達[ともだち]を{紹介[しょうかい]}するね。
+  translation: Let me introduce my friend.
+  voice: mature-male
+
+- id: yotei
+  word: 予定[よてい]
+  type: suru
+  meaning: plan, schedule
+  sentence: 今日[きょう]の夜[よる]何[なに]か{予定[よてい]}ある？
+  translation: Do you have any plans for tonight?
+  source: tatoeba:8601254
+  voice: mature-female
+
+- id: arienai
+  word: ありえない
+  meaning: impossible, unbelievable
+  sentence: "{ありえない}！一人[ひとり]で全部[ぜんぶ]食[た]べたの？"
+  translation: No way! You ate it all by yourself?
+  voice: male
+
+- id: katsu
+  word: 勝[か]つ
+  type: godan
+  meaning: to win
+  sentence: どっちが{勝[か]つ}と思[おも]う？
+  translation: Who do you think will win?
+  voice: mature-female
+
+- id: guruupu
+  word: グループ
+  meaning: group
+  sentence: あの{グループ}、うるさくない？
+  translation: Isn't that group a bit loud?
+  voice: male
+  sentence_accent: アノ グル＼ウプ ウルサ＼クナイ
+
+- id: shakai
+  word: 社会[しゃかい]
+  meaning: society, the real world
+  sentence: "{社会[しゃかい]}に出[で]たら大変[たいへん]だよ。"
+  translation: It's tough once you're out in the real world.
+  voice: mature-female
+
+- id: tonikaku
+  word: とにかく
+  meaning: anyway, in any case
+  sentence: "{とにかく}始[はじ]めてみよう。"
+  translation: Let's just get started anyway.
+  source: tatoeba:1073494
+  voice: male
+  sentence_accent: ト＼ニカク ハジメテミヨ＼オ
+
+- id: yakyuu
+  word: 野球[やきゅう]
+  meaning: baseball
+  sentence: テレビで{野球[やきゅう]}見[み]ない？
+  translation: Do you want to watch baseball on TV?
+  source: tatoeba:11779883
+  voice: female
+
+- id: tsuku-arrive
+  word: 着[つ]く
+  type: godan
+  meaning: to arrive
+  sentence: 駅[えき]に{着[つ]いたら}電話[でんわ]して。
+  translation: Call me when you get to the station.
+  voice: male
+
+- id: pasokon
+  word: パソコン
+  meaning: computer, PC
+  sentence: "{パソコン}、動[うご]かなくなっちゃった。"
+  translation: My computer stopped working.
+  voice: female
+  sentence_accent: パソコン ウゴカ＼ナク ナ＼ッチャッタ
+
+- id: machigaeru
+  word: 間違[まちが]える
+  type: ichidan
+  meaning: to make a mistake, to get wrong
+  sentence: すみません、{間違[まちが]えました}。
+  translation: Sorry, my mistake.
+  voice: mature-male
+
+- id: renshuu
+  word: 練習[れんしゅう]
+  type: suru
+  meaning: practice
+  sentence: もっと{練習[れんしゅう]}しないと。
+  translation: I need to practice more.
+  voice: mature-female
+
+- id: konya
+  word: 今夜[こんや]
+  meaning: tonight
+  sentence: "{今夜[こんや]}は早[はや]く寝[ね]よう。"
+  translation: Let's go to bed early tonight.
+  voice: male
+  sentence_accent: コ＼ンヤワ ハ＼ヤク ネヨ＼オ
+
+- id: e
+  word: 絵[え]
+  meaning: picture, drawing, painting
+  sentence: "{絵[え]}がうまいね。"
+  translation: You're good at drawing.
+  voice: mature-male
+
+- id: subarashii
+  word: 素晴[すば]らしい
+  meaning: wonderful, splendid
+  sentence: それは{素晴[すば]らしい}ですね。
+  translation: That's wonderful.
+  voice: mature-female
+
+- id: daisuki
+  word: 大好[だいす]き
+  type: na
+  meaning: loved; to love
+  sentence: これ、{大好[だいす]き}！
+  translation: I love this!
+  voice: male
+
+- id: kaigi
+  word: 会議[かいぎ]
+  meaning: meeting, conference
+  sentence: 今日[きょう]の{会議[かいぎ]}は何時[なんじ]からですか？
+  translation: What time does today's meeting start?
+  voice: mature-female
+
+- id: kikoeru
+  word: 聞[き]こえる
+  type: ichidan
+  meaning: can be heard, to be audible
+  sentence: 私[わたし]の声[こえ]、{聞[き]こえる}？
+  translation: Can you hear me?
+  voice: female
+
+- id: ame
+  word: 雨[あめ]
+  meaning: rain
+  sentence: "{雨[あめ]}が降[ふ]ってきた。"
+  translation: It's started raining.
+  voice: mature-female
+
+- id: ura
+  word: 裏[うら]
+  meaning: the back, reverse side; behind
+  sentence: "{裏[うら]}も見[み]てみて。"
+  translation: Look at the back, too.
+  voice: mature-male
+
+- id: eiga
+  word: 映画[えいが]
+  meaning: movie, film
+  sentence: 昨日[きのう]見[み]た{映画[えいが]}、どうだった？
+  translation: How was the movie you saw yesterday?
+  voice: female
+
+- id: tenki
+  word: 天気[てんき]
+  meaning: weather
+  sentence: 今日[きょう]はいい{天気[てんき]}ですね。
+  translation: Nice weather today, isn't it?
+  voice: male
+  sentence_accent: キョ＼オワ イ＼イ テ＼ンキデスネ
+
+- id: kasa
+  word: 傘[かさ]
+  meaning: umbrella
+  sentence: "{傘[かさ]}、持[も]って行[い]った方[ほう]がいいよ。"
+  translation: You should take an umbrella.
+  voice: mature-female
+  sentence_note: 〜た方がいい means "you should" or "it would be better to".

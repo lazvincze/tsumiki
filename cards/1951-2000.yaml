@@ -1,0 +1,384 @@
+- id: aho
+  word: アホ
+  type: na
+  meaning: idiot, silly (milder, common in Kansai)
+  sentence: "{アホ}なこと言[い]うなよ。"
+  translation: Don't talk nonsense.
+  voice: mature-male
+  note: In Kansai it is milder than バカ, elsewhere it can sound harsher.
+  sentence_note: な after a dictionary form means "don't" (blunt, mostly male).
+
+- id: hankachi
+  word: ハンカチ
+  meaning: handkerchief
+  sentence: "{ハンカチ}、ちゃんと持[も]った？"
+  translation: Do you have your handkerchief?
+  voice: mature-female
+
+- id: kin
+  word: 菌[きん]
+  meaning: germs, bacteria
+  sentence: 手[て]に{菌[きん]}がいっぱいついてるよ。
+  translation: Your hands are covered in germs.
+  voice: mature-male
+
+- id: shousetsu
+  word: 小説[しょうせつ]
+  meaning: novel
+  sentence: この{小説[しょうせつ]}、三回[さんかい]も読[よ]んだよ。
+  translation: I've read this novel three times.
+  voice: male
+
+- id: kankoukyaku
+  word: 観光客[かんこうきゃく]
+  meaning: tourist
+  sentence: 最近[さいきん]、{観光客[かんこうきゃく]}が多[おお]いね。
+  translation: There are a lot of tourists lately.
+  voice: mature-male
+
+- id: ayashii
+  word: 怪[あや]しい
+  meaning: suspicious, fishy
+  sentence: あの人[ひと]、ちょっと{怪[あや]しくない}？
+  translation: Isn't that person a bit suspicious?
+  voice: male
+  sentence_accent: アノ ヒト チョ＼ット アヤシ＼クナイ
+
+- id: eiyou
+  word: 栄養[えいよう]
+  meaning: nutrition, nutrients
+  sentence: "{栄養[えいよう]}のある物[もの]、食[た]べてる？"
+  translation: Are you eating nutritious food?
+  voice: mature-female
+
+- id: kareru
+  word: 枯[か]れる
+  type: ichidan
+  meaning: to wither, to die (of plants)
+  sentence: 水[みず]をあげないと{枯[か]れる}よ。
+  translation: It'll die if you don't water it.
+  voice: female
+  sentence_accent: ミズオ アゲナ＼イト カレル＼ヨ
+
+- id: kyanseru
+  word: キャンセル
+  type: suru
+  meaning: cancellation (of a booking or an order)
+  sentence: 予約[よやく]を{キャンセル}したいんですが。
+  translation: I'd like to cancel my reservation.
+  source: tatoeba:11058300
+  voice: male
+
+- id: saishin
+  word: 最新[さいしん]
+  meaning: latest, newest
+  sentence: これ、{最新[さいしん]}のスマホ？
+  translation: Is this the latest phone?
+  voice: mature-male
+
+- id: someru
+  word: 染[そ]める
+  type: ichidan
+  meaning: to dye
+  sentence: 髪[かみ]の毛[け]、{染[そ]めた}の？
+  translation: Did you dye your hair?
+  voice: mature-female
+
+- id: todokeru
+  word: 届[とど]ける
+  type: ichidan
+  meaning: to deliver, to bring (to someone)
+  sentence: あとで{届[とど]けて}あげるよ。
+  translation: I'll bring it over to you later.
+  voice: mature-male
+
+- id: suppai
+  word: 酸[す]っぱい
+  meaning: sour
+  sentence: このみかん、{酸[す]っぱい}！
+  translation: This mandarin is so sour!
+  source: tatoeba:192323
+  voice: male
+
+- id: toriniku
+  word: 鶏肉[とりにく]
+  meaning: chicken (meat)
+  sentence: "{鶏肉[とりにく]}、もう少[すこ]し焼[や]いた方[ほう]がいいよ。"
+  translation: You should cook the chicken a bit longer.
+  voice: mature-male
+
+- id: hizashi
+  word: 日差[ひざ]し
+  meaning: sunlight, sunshine
+  sentence: "{日差[ひざ]し}が気持[きも]ちいいね。"
+  translation: The sunshine feels nice, doesn't it?
+  voice: male
+
+- id: tenchou
+  word: 店長[てんちょう]
+  meaning: manager (of a store or restaurant)
+  sentence: ここの{店長[てんちょう]}、すごく優[やさ]しいよ。
+  translation: The manager here is really kind.
+  voice: female
+
+- id: saishuukai
+  word: 最終回[さいしゅうかい]
+  meaning: final episode
+  sentence: 昨日[きのう]の{最終回[さいしゅうかい]}、見[み]た？
+  translation: Did you see the final episode yesterday?
+  voice: female
+  accent: 3
+  sentence_accent: キノ＼オノ サイシュ＼ウカイ ミ＼タ
+
+- id: senaka
+  word: 背中[せなか]
+  meaning: (one's) back
+  sentence: なんか{背中[せなか]}が痒[かゆ]いな。
+  translation: My back itches for some reason.
+  voice: male
+
+- id: bou
+  word: 棒[ぼう]
+  meaning: stick, pole
+  sentence: その{棒[ぼう]}、何[なに]に使[つか]うの？
+  translation: What do you use that stick for?
+  voice: mature-male
+
+- id: tango
+  word: 単語[たんご]
+  meaning: word, vocabulary
+  sentence: 毎日[まいにち]、{単語[たんご]}十個[じゅっこ]覚[おぼ]えてるよ。
+  translation: I learn ten words a day.
+  voice: female
+
+- id: chokuzen
+  word: 直前[ちょくぜん]
+  meaning: just before, right before
+  sentence: 試合[しあい]の{直前[ちょくぜん]}は緊張[きんちょう]するよ。
+  translation: I get nervous right before a match.
+  source: tatoeba:1181120
+  voice: male
+
+- id: techou
+  word: 手帳[てちょう]
+  meaning: planner, pocket diary
+  sentence: 予定[よてい]は{手帳[てちょう]}に書[か]いてるよ。
+  translation: I write my plans in my planner.
+  voice: mature-male
+
+- id: joushiki
+  word: 常識[じょうしき]
+  meaning: common sense, common knowledge
+  sentence: これって日本[にほん]では{常識[じょうしき]}なの？
+  translation: Is this common knowledge in Japan?
+  voice: male
+
+- id: chuutohanpa
+  word: 中途半端[ちゅうとはんぱ]
+  type: na
+  meaning: half-done, halfhearted
+  sentence: "{中途[ちゅうと]半端[はんぱ]}にやらないで。"
+  translation: Don't do it halfway.
+  source: tatoeba:169031
+  voice: mature-male
+
+- id: tenjou
+  word: 天井[てんじょう]
+  meaning: ceiling
+  sentence: "{天井[てんじょう]}に何[なに]かいる！"
+  translation: There's something on the ceiling!
+  voice: male
+
+- id: doryoku
+  word: 努力[どりょく]
+  type: suru
+  meaning: effort
+  sentence: "{努力[どりょく]}が足[た]りないよ。"
+  translation: You're not trying hard enough.
+  voice: mature-male
+
+- id: naraberu
+  word: 並[なら]べる
+  type: ichidan
+  meaning: to line up, to set out
+  sentence: お皿[さら]を{並[なら]べて}くれる？
+  translation: Could you set out the plates?
+  source: tatoeba:92090
+  voice: mature-female
+
+- id: otoshimono
+  word: 落[お]とし物[もの]
+  meaning: lost item (something someone dropped)
+  sentence: これ、{落[お]とし物[もの]}みたいです。
+  translation: I think someone dropped this.
+  voice: male
+
+- id: kinoko
+  word: きのこ
+  meaning: mushroom
+  sentence: これ、食[た]べられる{きのこ}？
+  translation: Is this an edible mushroom?
+  voice: mature-male
+
+- id: niwatori
+  word: 鶏[にわとり]
+  meaning: chicken (the bird)
+  sentence: 朝[あさ]、{鶏[にわとり]}の声[こえ]で起[お]きた。
+  translation: I woke up to the rooster this morning.
+  voice: male
+
+- id: bangumi
+  word: 番組[ばんぐみ]
+  meaning: (TV or radio) program, show
+  sentence: 昨日[きのう]のあの{番組[ばんぐみ]}見[み]た？
+  translation: Did you see that show yesterday?
+  source: tatoeba:10588547
+  voice: female
+
+- id: pittari
+  word: ぴったり
+  meaning: exactly right, a perfect fit
+  sentence: サイズ、{ぴったり}だよ！
+  translation: It's exactly the right size!
+  voice: mature-male
+
+- id: bun-sentence
+  word: 文[ぶん]
+  meaning: sentence
+  sentence: この{文[ぶん]}、ちょっと長[なが]すぎるね。
+  translation: This sentence is a bit too long.
+  voice: male
+  sentence_accent: コノブ＼ン チョ＼ット ナガスギ＼ルネ
+
+- id: sukikirai
+  word: 好[す]き嫌[きら]い
+  type: suru
+  meaning: likes and dislikes, being picky (about food)
+  sentence: "{好[す]き嫌[きら]い}しないで食[た]べなさい。"
+  translation: Don't be picky, eat your food.
+  voice: female
+  sentence_accent: スキ＼キライ シナ＼イデ タベナサ＼イ
+
+- id: beddo
+  word: ベッド
+  meaning: bed
+  sentence: "{ベッド}で寝[ね]てもいいよ。"
+  translation: You can sleep in the bed.
+  voice: female
+  sentence_accent: ベ＼ッドデ ネテ＼モ イ＼イヨ
+
+- id: shouchi
+  word: 承知[しょうち]
+  type: suru
+  meaning: understanding, agreeing (formal)
+  sentence: はい、{承知[しょうち]}しました。
+  translation: Certainly, understood.
+  voice: male
+  note: 承知しました ("certainly, understood") is said to customers and bosses. More formal than わかりました.
+
+- id: mago
+  word: 孫[まご]
+  meaning: grandchild
+  sentence: おばあちゃん、{孫[まご]}には甘[あま]いよね。
+  translation: Grandma's always soft on her grandkids, isn't she?
+  voice: mature-female
+
+- id: rikon
+  word: 離婚[りこん]
+  type: suru
+  meaning: divorce
+  sentence: あの二人[ふたり]、{離婚[りこん]}したらしいよ。
+  translation: I heard those two got divorced.
+  voice: female
+
+- id: okozukai
+  word: お小遣[こづか]い
+  meaning: allowance, pocket money
+  sentence: 今月[こんげつ]の{お小遣[こづか]い}、もうないの？
+  translation: Is this month's allowance gone already?
+  voice: mature-female
+
+- id: marui
+  word: 丸[まる]い
+  meaning: round
+  sentence: "{丸[まる]い}テーブルが欲[ほ]しいな。"
+  translation: I want a round table.
+  voice: mature-male
+
+- id: kafunshou
+  word: 花粉症[かふんしょう]
+  meaning: hay fever, pollen allergy
+  sentence: 春[はる]は{花粉症[かふんしょう]}で大変[たいへん]なんだよ。
+  translation: Spring is rough because of my hay fever.
+  voice: male
+
+- id: kinniku
+  word: 筋肉[きんにく]
+  meaning: muscle
+  sentence: 最近[さいきん]、{筋肉[きんにく]}がついてきたんじゃない？
+  translation: You've been putting on muscle lately, haven't you?
+  voice: mature-male
+  sentence_note: "〜んじゃない？ is not a negative. It gives your guess: \"haven't you?\", \"I think you have\"."
+
+- id: soshitara
+  word: そしたら
+  meaning: and then, when that happened; in that case (casual)
+  sentence: "{そしたら}、急[きゅう]に雨[あめ]が降[ふ]ってきて。"
+  translation: And then it suddenly started raining...
+  voice: female
+  note: Short for そうしたら.
+
+- id: koukyuu
+  word: 高級[こうきゅう]
+  type: na
+  meaning: high-class, fancy, expensive
+  sentence: こんな{高級[こうきゅう]}な店[みせ]、初[はじ]めて。
+  translation: I've never been to a place this fancy.
+  voice: female
+
+- id: oshaberi
+  word: おしゃべり
+  type: suru
+  meaning: chatting; talkative person
+  sentence: 昨日[きのう]は朝[あさ]まで{おしゃべり}してた。
+  translation: We stayed up chatting until morning.
+  voice: female
+
+- id: anime
+  word: アニメ
+  meaning: anime
+  sentence: はい、{アニメ}で覚[おぼ]えました。
+  translation: Yes, I learned it from anime.
+  voice: female
+
+- id: unagi
+  word: うなぎ
+  meaning: eel
+  sentence: "{うなぎ}は高[たか]いけど美味[おい]しいね。"
+  translation: Eel is expensive, but it's delicious.
+  voice: mature-female
+
+- id: daunroodo
+  word: ダウンロード
+  type: suru
+  meaning: download
+  sentence: この映画[えいが]、{ダウンロード}できる？
+  translation: Can you download this movie?
+  voice: mature-female
+
+- id: roguin
+  word: ログイン
+  type: suru
+  meaning: logging in, login
+  sentence: なんか{ログイン}できないんだけど。
+  translation: I can't log in for some reason.
+  voice: mature-male
+
+- id: uwasa
+  word: 噂[うわさ]
+  type: suru
+  meaning: rumor, gossip
+  sentence: そんな{噂[うわさ]}、信[しん]じないでよ。
+  translation: Don't believe a rumor like that.
+  source: tatoeba:10668448
+  voice: mature-male

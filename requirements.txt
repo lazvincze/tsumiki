@@ -1,0 +1,4 @@
+genanki==0.13.1
+PyYAML==6.0.5
+SudachiPy==0.7.0
+sudachidict_core==20261015

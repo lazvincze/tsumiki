@@ -1,0 +1,400 @@
+- id: ooi
+  word: 多[おお]い
+  meaning: many, a lot
+  sentence: 今日[きょう]、やることが{多[おお]い}んだよね。
+  translation: I've got a lot to do today.
+  voice: mature-female
+  accent: 1
+
+- id: itadaku
+  word: いただく
+  type: godan
+  meaning: to receive; to eat, to drink (humble)
+  sentence: じゃあ、一[ひと]つ{いただきます}。
+  translation: Then I'll have one, thank you.
+  voice: mature-female
+
+- id: gomen
+  word: ごめん
+  meaning: sorry (casual)
+  sentence: 待[ま]たせて、{ごめん}ね。
+  translation: Sorry to keep you waiting.
+  source: tatoeba:10602871
+  voice: male
+  note: Casual form of ごめんなさい.
+
+- id: omoshiroi
+  word: 面白[おもしろ]い
+  meaning: interesting; funny
+  sentence: これ、すごく{面白[おもしろ]}そうだよ。
+  translation: This looks really interesting.
+  source: tatoeba:11527110
+  voice: female
+  sentence_note: "〜そう after an adjective without its い means \"looks …\": 面白そう, \"looks interesting\"."
+
+- id: gomennasai
+  word: ごめんなさい
+  meaning: I'm sorry (polite)
+  sentence: "{ごめんなさい}、もうしません。"
+  translation: I'm sorry, I won't do it again.
+  voice: male
+  sentence_accent: ゴメンナサ＼イ モ＼オ シマセ＼ン
+
+- id: takai
+  word: 高[たか]い
+  meaning: expensive; high, tall
+  sentence: それ{高[たか]}すぎじゃない？
+  translation: Isn't that too expensive?
+  source: tatoeba:13479050
+  voice: mature-male
+  sentence_note: "すぎ after an adjective without its い means \"too …\": 高すぎ, \"too expensive\"."
+
+- id: futatsu
+  word: 二[ふた]つ
+  meaning: two (things)
+  sentence: もう{二[ふた]つ}食[た]べたよ。
+  translation: I already ate two.
+  voice: male
+  note: "目 (め) after a counted number makes it an order: 一つ目 (the first one), 二つ目 (the second one)."
+
+- id: zettai
+  word: 絶対[ぜったい]
+  meaning: absolutely, definitely; (with negative) never
+  sentence: もう{絶対[ぜったい]}にしないよ。
+  translation: I definitely won't do that again.
+  source: tatoeba:194043
+  voice: mature-female
+
+- id: hitori
+  word: 一人[ひとり]
+  meaning: one person; alone
+  sentence: "{一人[ひとり]}で大丈夫[だいじょうぶ]？"
+  translation: Will you be OK on your own?
+  voice: mature-male
+
+- id: betsuni
+  word: 別[べつ]に
+  meaning: not really, nothing in particular
+  sentence: "{別[べつ]に}。何[なん]でもないよ。"
+  translation: Not really. It's nothing.
+  voice: female
+  note: As a one-word answer it can sound cold.
+  sentence_note: 何でもない means "it's nothing".
+
+- id: nihon
+  word: 日本[にほん]
+  meaning: Japan
+  sentence: いつ{日本[にほん]}に来[き]たんですか？
+  translation: When did you come to Japan?
+  voice: mature-female
+  accent: 2
+
+- id: mittsu
+  word: 三[みっ]つ
+  meaning: three (things)
+  sentence: 聞[き]きたいこと、{三[みっ]つ}あるんだけど。
+  translation: There are three things I want to ask.
+  voice: female
+
+- id: hayai
+  word: 早[はや]い
+  meaning: early; quick, soon
+  sentence: 今日[きょう]は{早[はや]い}ね。
+  translation: You're early today.
+  voice: mature-male
+  note: Same sound as 速い, which means "fast" in speed.
+
+- id: okaasan
+  word: お母[かあ]さん
+  meaning: mother, mom
+  sentence: "{お母[かあ]さん}は今[いま]どこ？"
+  translation: Where's your mom right now?
+  voice: female
+  accent: 2
+  sentence_accent: オカ＼アサンワ イ＼マ ド＼コ
+
+- id: hen-area
+  word: 辺[へん]
+  meaning: area, around (here or there)
+  sentence: この{辺[へん]}にあると思[おも]います。
+  translation: I think it's somewhere around here.
+  source: tatoeba:429473
+  voice: male
+
+- id: taihen
+  word: 大変[たいへん]
+  type: na
+  meaning: hard, tough, a lot of trouble
+  sentence: 今日[きょう]は{大変[たいへん]}だったよ。
+  translation: Today was tough.
+  voice: female
+
+- id: tadaima
+  word: ただいま
+  meaning: I'm home!
+  sentence: "{ただいま}。お母[かあ]さんは？"
+  translation: I'm home. Where's Mom?
+  voice: female
+  sentence_accent: タダイマ オカ＼アサンワ
+  note: Said when coming home. In formal announcements it means "now".
+  sentence_note: A question can end in は？ when the rest is clear, as in "where is …?" or "what about …?"
+
+- id: kawaru
+  word: 変[か]わる
+  type: godan
+  meaning: to change
+  sentence: あれから何[なに]か{変[か]わった}？
+  translation: Has anything changed since then?
+  voice: mature-male
+
+- id: yottsu
+  word: 四[よっ]つ
+  meaning: four (things)
+  sentence: 一人[ひとり]{四[よっ]つ}までだよ。
+  translation: Up to four per person.
+  voice: male
+
+- id: konna
+  word: こんな
+  meaning: such, like this
+  sentence: "{こんな}時間[じかん]に何[なに]してるの？"
+  translation: What are you doing at this hour?
+  source: tatoeba:4717909
+  voice: mature-female
+
+- id: watashitachi
+  word: 私[わたし]たち
+  meaning: we, us
+  sentence: "{私[わたし]たち}、もう帰[かえ]るね。"
+  translation: We're going home now.
+  voice: female
+  note: "〜たち makes a group of people: 子供たち (こどもたち, children)."
+
+- id: iroiro
+  word: いろいろ
+  meaning: various, all sorts of things
+  sentence: "{いろいろ}ありがとう。"
+  translation: Thanks for everything.
+  source: tatoeba:145951
+  voice: mature-male
+
+- id: omedetou
+  word: おめでとう
+  meaning: congratulations
+  sentence: え、本当[ほんとう]？{おめでとう}！
+  translation: Oh, really? Congratulations!
+  voice: mature-female
+  note: The polite form is おめでとうございます.
+  sentence_note: え shows surprise, like "what?" or "oh!"
+
+- id: tsuku
+  word: 付[つ]く
+  type: godan
+  meaning: to be attached, to stick; to come on
+  sentence: 何[なに]か{付[つ]いてる}よ。
+  translation: You've got something on you.
+  voice: mature-female
+
+- id: ippai
+  word: いっぱい
+  meaning: a lot, lots of (casual); full
+  sentence: 人[ひと]が{いっぱい}いるね。
+  translation: There are lots of people here.
+  voice: male
+  note: Written 一杯 when it means "one cup" or "one drink".
+
+- id: ee-surprise
+  word: えー
+  meaning: what?!, aww (surprise or complaint)
+  sentence: "{えー}、もう帰[かえ]るの？"
+  translation: Aww, you're leaving already?
+  voice: female
+  note: A drawn-out え. It sounds like ええ ("yes"), so go by the tone.
+
+- id: okaeri
+  word: おかえり
+  meaning: welcome home, welcome back
+  sentence: "{おかえり}！早[はや]かったね。"
+  translation: Welcome back! You're early.
+  voice: mature-female
+  note: The answer to ただいま.
+
+- id: gakkou
+  word: 学校[がっこう]
+  meaning: school
+  sentence: なんでこの{学校[がっこう]}にしたの？
+  translation: Why did you choose this school?
+  source: tatoeba:10987716
+  voice: female
+
+- id: itsutsu
+  word: 五[いつ]つ
+  meaning: five (things)
+  sentence: "{五[いつ]つ}も買[か]ったの？"
+  translation: You bought five?
+  voice: mature-female
+
+- id: yabai
+  word: やばい
+  meaning: bad, risky, in trouble; amazing (slang)
+  sentence: "{やばい}、もうこんな時間[じかん]だ。"
+  translation: Oh no, look at the time.
+  voice: male
+
+- id: umai
+  word: うまい
+  meaning: good, skillful; tasty (casual)
+  sentence: 絶対[ぜったい]{うまく}いくよ。
+  translation: It'll definitely work out.
+  voice: mature-female
+  note: For food, it is more casual than 美味しい.
+  sentence_note: うまくいく means "to go well".
+
+- id: uwa
+  word: うわ
+  meaning: whoa, ugh (surprise or disgust)
+  sentence: "{うわ}、何[なに]これ！"
+  translation: Whoa, what is this?
+  voice: mature-male
+  sentence_accent: ウワ ナ＼ニコレ
+
+- id: ittekimasu
+  word: 行[い]ってきます
+  meaning: I'm off (said when leaving home)
+  sentence: じゃあ、{行[い]ってきます}！
+  translation: All right, I'm off!
+  voice: mature-male
+  note: Literally "I'll go and come back".
+
+- id: noru
+  word: 乗[の]る
+  type: godan
+  meaning: to get on, to ride
+  sentence: みんな、もう{乗[の]った}？
+  translation: Is everybody on board?
+  voice: male
+
+- id: saisho
+  word: 最初[さいしょ]
+  meaning: beginning, first
+  sentence: "{最初[さいしょ]}は全然[ぜんぜん]わからなかった。"
+  translation: I didn't get it at all at first.
+  voice: female
+
+- id: konnichiha
+  word: こんにちは
+  meaning: hello, good afternoon
+  sentence: あ、先生[せんせい]、{こんにちは}。
+  translation: Oh, hello, Professor.
+  voice: male
+  note: Used in the daytime. The final sound is written は but read わ, as in こんばんは.
+
+- id: minasan
+  word: 皆[みな]さん
+  meaning: everyone (polite)
+  sentence: "{皆[みな]さん}、こんにちは！"
+  translation: Hello, everyone!
+  voice: mature-female
+
+- id: yameru
+  word: やめる
+  type: ichidan
+  meaning: to stop, to quit
+  sentence: "{やめて}。面白[おもしろ]くないし。"
+  translation: Stop. It's not funny.
+  source: tatoeba:10472615
+  voice: male
+  sentence_accent: ヤメテ オモシロ＼クナイシ
+  note: Written 辞める for quitting a job.
+  sentence_note: "し at the end gives a reason: \"because it's not funny\"."
+
+- id: konomae
+  word: この前[まえ]
+  meaning: the other day; last time (like このあいだ)
+  sentence: "{この前[まえ]}の話[はなし]、どうなった？"
+  translation: What happened with that thing you told me the other day?
+  voice: mature-male
+
+- id: tsukeru
+  word: つける
+  type: ichidan
+  meaning: to attach, to put on; to turn on
+  sentence: これ、どこに{つける}の？
+  translation: Where do I attach this?
+  voice: mature-male
+  note: Also written 付ける.
+
+- id: dotchi
+  word: どっち
+  meaning: which one (of two), which way
+  sentence: "{どっち}がいいと思[おも]う？"
+  translation: Which one do you think is better?
+  voice: mature-male
+
+- id: muttsu
+  word: 六[むっ]つ
+  meaning: six (things)
+  sentence: まだ{六[むっ]つ}あるよ。
+  translation: There are still six.
+  voice: mature-male
+
+- id: iru-need
+  word: 要[い]る
+  type: godan
+  meaning: to need
+  sentence: あ、それはもう{要[い]らない}よ。
+  translation: Oh, I don't need that anymore.
+  voice: mature-female
+
+- id: owaru
+  word: 終[お]わる
+  type: godan
+  meaning: to end, to be over
+  sentence: 学校[がっこう]、もう{終[お]わった}？
+  translation: Is school over already?
+  voice: mature-male
+
+- id: doushite
+  word: どうして
+  meaning: why (neutral)
+  sentence: "{どうして}言[い]わなかったの？"
+  translation: Why didn't you tell me?
+  voice: female
+
+- id: itsumo
+  word: いつも
+  meaning: always, usually
+  sentence: どうして{いつも}私[わたし]なの？
+  translation: Why is it always me?
+  source: tatoeba:10654693
+  voice: mature-female
+  sentence_note: After a noun or a な-adjective, this の is なの, just as んですか is なんですか.
+
+- id: kodomo
+  word: 子供[こども]
+  meaning: child
+  sentence: その時[とき]はまだ{子供[こども]}だったからね。
+  translation: I was still a kid back then, you know.
+  voice: male
+
+- id: mukashi
+  word: 昔[むかし]
+  meaning: long ago, the old days
+  sentence: "{昔[むかし]}と全然[ぜんぜん]変[か]わってないね。"
+  translation: You haven't changed at all since the old days.
+  source: tatoeba:231797
+  voice: mature-female
+
+- id: nanatsu
+  word: 七[なな]つ
+  meaning: seven (things)
+  sentence: え、{七[なな]つ}も食[た]べたの？
+  translation: Wait, you ate seven of them?
+  voice: female
+
+- id: shita
+  word: 下[した]
+  meaning: under, below; down, downstairs
+  sentence: "{下[した]}で待[ま]ってるね。"
+  translation: I'll be waiting downstairs.
+  voice: mature-female

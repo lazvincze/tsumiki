@@ -1,0 +1,386 @@
+- id: susumu
+  word: 進[すす]む
+  type: godan
+  meaning: to move forward, to make progress
+  sentence: 予定[よてい]より{進[すす]んでる}よ。
+  translation: It's ahead of schedule.
+  voice: male
+
+- id: furu-wave
+  word: 振[ふ]る
+  type: godan
+  meaning: to wave, to shake; to dump (a partner)
+  sentence: みんなに手[て]を{振[ふ]って}。
+  translation: Wave to everyone.
+  voice: female
+
+- id: houkou
+  word: 方向[ほうこう]
+  meaning: direction
+  sentence: 駅[えき]はどっちの{方向[ほうこう]}ですか？
+  translation: Which direction is the station?
+  voice: male
+
+- id: kuni
+  word: 国[くに]
+  meaning: country
+  sentence: いろんな{国[くに]}に行[い]ってみたい。
+  translation: I want to visit all sorts of countries.
+  voice: female
+  sentence_accent: イロンナ クニニ イッテミタ＼イ
+  sentence_note: 行ってみたい is 行ってみる + たい. It is not the みたい that means "it looks like".
+
+- id: getsuyoubi
+  word: 月曜日[げつようび]
+  meaning: Monday
+  sentence: "{月曜日[げつようび]}はちょっとダメかな。"
+  translation: Monday's not great for me.
+  voice: male
+  sentence_note: かな at the end means "I wonder". Here it only makes the "no" sound softer.
+
+- id: hiruyasumi
+  word: 昼休[ひるやす]み
+  meaning: lunch break
+  sentence: "{昼休[ひるやす]み}は何時[なんじ]まで？"
+  translation: Until when is your lunch break?
+  voice: mature-male
+
+- id: komakai
+  word: 細[こま]かい
+  meaning: fine, detailed, small
+  sentence: "{細[こま]かい}ことは気[き]にしないで。"
+  translation: Don't worry about the details.
+  voice: mature-female
+
+- id: soudan
+  word: 相談[そうだん]
+  type: suru
+  meaning: talking something over, asking for advice
+  sentence: ちょっと{相談[そうだん]}したいことがあるんだけど。
+  translation: There's something I'd like your advice on.
+  voice: male
+
+- id: sorezore
+  word: それぞれ
+  meaning: each, respectively
+  sentence: 人[ひと]{それぞれ}だよ。
+  translation: To each their own.
+  source: tatoeba:11257926
+  voice: mature-female
+
+- id: toujitsu
+  word: 当日[とうじつ]
+  meaning: the day itself, the day of (an event)
+  sentence: お金[かね]は{当日[とうじつ]}でいいですよ。
+  translation: You can pay on the day itself.
+  voice: mature-male
+
+- id: nidoto
+  word: 二度[にど]と
+  meaning: never again (with a negative)
+  sentence: あの店[みせ]、もう{二度[にど]と}行[い]かない。
+  translation: I'm never going to that place again.
+  voice: female
+
+- id: kayoubi
+  word: 火曜日[かようび]
+  meaning: Tuesday
+  sentence: "{火曜日[かようび]}なら行[い]けるよ。"
+  translation: I can go if it's on Tuesday.
+  voice: male
+
+- id: taipu
+  word: タイプ
+  meaning: type
+  sentence: あの人[ひと]、めっちゃ{タイプ}なんだけど！
+  translation: That person is so my type!
+  voice: female
+
+- id: nukeru
+  word: 抜[ぬ]ける
+  type: ichidan
+  meaning: to come out, to come off; to be missing
+  sentence: ここ、何[なに]か{抜[ぬ]けてない}？
+  translation: Isn't something missing here?
+  voice: mature-male
+
+- id: kawari
+  word: 代[か]わり
+  meaning: substitute, replacement, in place of
+  sentence: 私[わたし]の{代[か]わり}に行[い]ってくれない？
+  translation: Could you go in my place?
+  source: tatoeba:11009663
+  voice: mature-female
+
+- id: kanji-character
+  word: 漢字[かんじ]
+  meaning: kanji, Chinese character
+  sentence: この{漢字[かんじ]}、いつも忘[わす]れちゃう。
+  translation: I always forget this kanji.
+  voice: male
+
+- id: shima
+  word: 島[しま]
+  meaning: island
+  sentence: 小[ちい]さい{島[しま]}だから、歩[ある]いて回[まわ]れるよ。
+  translation: It's a small island, so you can walk around it.
+  voice: mature-female
+
+- id: yorokobu
+  word: 喜[よろこ]ぶ
+  type: godan
+  meaning: to be pleased, to be delighted
+  sentence: お母[かあ]さん、きっと{喜[よろこ]ぶ}よ。
+  translation: Mom will be so happy.
+  voice: mature-male
+  sentence_accent: オカ＼アサン キット ヨロコ＼ブヨ
+
+- id: ikinari
+  word: いきなり
+  meaning: suddenly, out of nowhere (more casual than 急に)
+  sentence: "{いきなり}言[い]われても困[こま]るよ。"
+  translation: You can't just spring that on me.
+  voice: female
+  sentence_note: "言われる is the passive of 言う, \"to be told\". Literally: \"Even if I'm suddenly told that, I'm at a loss.\""
+
+- id: riyuu
+  word: 理由[りゆう]
+  meaning: reason
+  sentence: "{理由[りゆう]}を教[おし]えてくれない？"
+  translation: Could you tell me the reason?
+  voice: male
+
+- id: shouyu
+  word: 醤油[しょうゆ]
+  meaning: soy sauce
+  sentence: "{醤油[しょうゆ]}をかけないで食[た]べてみて。"
+  translation: Try it without soy sauce.
+  voice: female
+
+- id: atarimae
+  word: 当[あ]たり前[まえ]
+  meaning: natural, obvious, a matter of course
+  sentence: そんなの、{当[あ]たり前[まえ]}でしょ。
+  translation: Well, that's obvious.
+  voice: mature-male
+  accent: 0
+  sentence_accent: ソンナノ アタリマエデショ
+  note: Before a noun it is 当たり前の.
+
+- id: suiyoubi
+  word: 水曜日[すいようび]
+  meaning: Wednesday
+  sentence: 今日[きょう]って、{水曜日[すいようび]}だよね？
+  translation: It's Wednesday today, isn't it?
+  source: tatoeba:11682687
+  voice: male
+
+- id: shougakusei
+  word: 小学生[しょうがくせい]
+  meaning: elementary school student
+  sentence: この本[ほん]、{小学生[しょうがくせい]}の時[とき]に読[よ]んだよ。
+  translation: I read this book when I was in elementary school.
+  source: tatoeba:10574502
+  voice: mature-male
+
+- id: manshon
+  word: マンション
+  meaning: apartment, condo (in a concrete building)
+  sentence: 新[あたら]しい{マンション}、どう？
+  translation: How's the new apartment?
+  voice: female
+  note: Not a mansion. アパート is usually a smaller, simpler building.
+
+- id: kinyoubi
+  word: 金曜日[きんようび]
+  meaning: Friday
+  sentence: "{金曜日[きんようび]}の夜[よる]、飲[の]みに行[い]かない？"
+  translation: Want to go for a drink on Friday night?
+  voice: male
+
+- id: imamade
+  word: 今[いま]まで
+  meaning: until now, so far
+  sentence: "{今[いま]まで}どこにいたの？"
+  translation: Where have you been all this time?
+  voice: mature-female
+
+- id: moushiwakenai
+  word: 申[もう]し訳[わけ]ない
+  meaning: (I'm) very sorry, I feel bad (stronger than ごめん)
+  sentence: "{申[もう]し訳[わけ]ない}けど、先[さき]に帰[かえ]るね。"
+  translation: I'm sorry, but I'm going to head home first.
+  voice: female
+  accent: 6
+  sentence_accent: モオシワケナ＼イケド サキニカ＼エルネ
+  note: The formal apology is 申し訳ありません or 申し訳ございません.
+
+- id: gogo
+  word: 午後[ごご]
+  meaning: afternoon, p.m.
+  sentence: "{午後[ごご]}から雨[あめ]だって。"
+  translation: They say it's going to rain starting in the afternoon.
+  voice: mature-female
+  sentence_note: "だって at the end passes on what you heard: \"they say …\"."
+
+- id: sotsugyou
+  word: 卒業[そつぎょう]
+  type: suru
+  meaning: graduation
+  sentence: はい、去年[きょねん]{卒業[そつぎょう]}しました。
+  translation: Yes, I graduated last year.
+  voice: male
+
+- id: ninzuu
+  word: 人数[にんずう]
+  meaning: number of people
+  sentence: "{人数[にんずう]}はもう決[き]まった？"
+  translation: Has the number of people been decided yet?
+  voice: female
+
+- id: udon
+  word: うどん
+  meaning: udon (thick wheat noodles)
+  sentence: "{うどん}でも食[た]べませんか？"
+  translation: Would you like to eat some udon?
+  source: tatoeba:1771715
+  voice: male
+
+- id: yoyuu
+  word: 余裕[よゆう]
+  meaning: leeway, room (in time, money or mind)
+  sentence: 時間[じかん]、まだ{余裕[よゆう]}あるよ。
+  translation: We've still got plenty of time.
+  voice: female
+
+- id: mokuyoubi
+  word: 木曜日[もくようび]
+  meaning: Thursday
+  sentence: じゃあ、{木曜日[もくようび]}にしよう。
+  translation: Okay, let's make it Thursday.
+  voice: mature-female
+
+- id: yoroshii
+  word: よろしい
+  meaning: good, all right (formal)
+  sentence: こちらで{よろしい}ですか？
+  translation: Is this all right?
+  voice: male
+
+- id: shujin
+  word: 主人[しゅじん]
+  meaning: (my) husband; master, owner
+  sentence: "{主人[しゅじん]}はすぐ戻[もど]ってきます。"
+  translation: My husband will be back soon.
+  source: tatoeba:11741931
+  voice: mature-female
+
+- id: suupaa
+  word: スーパー
+  meaning: supermarket
+  sentence: 帰[かえ]りに{スーパー}で卵[たまご]買[か]ってきて。
+  translation: Pick up some eggs at the supermarket on your way home.
+  source: tatoeba:7016514
+  voice: male
+
+- id: doubutsu
+  word: 動物[どうぶつ]
+  meaning: animal
+  sentence: "{動物[どうぶつ]}、好[す]きなの？"
+  translation: Do you like animals?
+  voice: female
+
+- id: hima
+  word: 暇[ひま]
+  type: na
+  meaning: free (not busy); free time
+  sentence: 月曜日[げつようび]の夜[よる]、{暇[ひま]}？
+  translation: Are you free Monday night?
+  source: tatoeba:7989448
+  voice: mature-female
+
+- id: kazu
+  word: 数[かず]
+  meaning: number, amount
+  sentence: "{数[かず]}が合[あ]わないんだけど。"
+  translation: The count's off.
+  voice: female
+  note: For digits and figures the word is 数字 (すうじ).
+
+- id: hareru
+  word: 晴[は]れる
+  type: ichidan
+  meaning: to be sunny, to clear up
+  sentence: 明日[あした]は{晴[は]れる}かな。
+  translation: I wonder if it'll be sunny tomorrow.
+  voice: mature-male
+  accent: 2
+
+- id: eigyou
+  word: 営業[えいぎょう]
+  type: suru
+  meaning: being open for business; sales (work)
+  sentence: 日曜日[にちようび]は{営業[えいぎょう]}してますか？
+  translation: Are you open on Sunday?
+  source: tatoeba:8754824
+  voice: male
+
+- id: kusuri
+  word: 薬[くすり]
+  meaning: medicine
+  sentence: この{薬[くすり]}、よく効[き]くよ。
+  translation: This medicine works really well.
+  voice: mature-female
+
+- id: jiyuu
+  word: 自由[じゆう]
+  type: na
+  meaning: free, freedom
+  sentence: "{自由[じゆう]}に使[つか]っていいよ。"
+  translation: Feel free to use it.
+  voice: mature-male
+  sentence_accent: ジユ＼ウニ ツカッテイ＼イヨ
+
+- id: chou
+  word: 超[ちょう]
+  meaning: super, really (slang, like めっちゃ)
+  sentence: "{超[ちょう]}楽[たの]しかった！"
+  translation: It was super fun!
+  voice: female
+
+- id: makeru
+  word: 負[ま]ける
+  type: ichidan
+  meaning: to lose, to be defeated
+  sentence: また{負[ま]けちゃった}。
+  translation: I lost again.
+  voice: mature-female
+
+- id: abura
+  word: 油[あぶら]
+  meaning: oil
+  sentence: "{油[あぶら]}、もうちょっと入[い]れて。"
+  translation: Add a bit more oil.
+  voice: male
+  sentence_accent: アブラ モオチョ＼ット イレテ
+
+- id: otouto
+  word: 弟[おとうと]
+  meaning: younger brother
+  sentence: "{弟[おとうと]}とは全然[ぜんぜん]似[に]てないよ。"
+  translation: I don't look like my younger brother at all.
+  voice: mature-female
+
+- id: kaigai
+  word: 海外[かいがい]
+  meaning: overseas, abroad
+  sentence: いえ、{海外[かいがい]}は初[はじ]めてです。
+  translation: No, this is my first time abroad.
+  voice: male
+
+- id: gakunen
+  word: 学年[がくねん]
+  meaning: school year, grade
+  sentence: 同[おな]じ{学年[がくねん]}だったよね？
+  translation: We were in the same year, weren't we?
+  voice: mature-female

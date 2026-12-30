@@ -1,0 +1,30 @@
+name: Tsumiki
+# Shown in the deck description. Never put it in the name: Anki would import that as a new deck.
+version: "1.0"
+date: 2026-12-30
+description: >-
+  The most common words in real Japanese conversation, each with a sentence that only uses words
+  you have already learned.<br><br>You should be able to read hiragana and katakana and know some basic grammar,
+  but you do not need to know any words.<br><br>On the front, <i>Reading</i> shows the word and its
+  sentence, while <i>Listening</i> only plays their audio.<br><br><b>How to start:</b> open <i>Reading</i> itself, not the
+  main deck, and study only that for two to three weeks. Then add <i>Listening</i>, which has the same
+  words in the same order. If you do not need to read Japanese, you can study only <i>Listening</i>.
+  Keep new cards in deck order, because the sentences build on earlier words.<br><br>Some sentences come from <a href="https://tatoeba.org">Tatoeba</a>
+  (<a href="https://creativecommons.org/licenses/by/2.0/fr/">CC BY 2.0 FR</a>). Many of these were adapted,
+  mostly to sound more like casual conversation or to fit the words you already know. All other
+  sentences, the meanings, the notes and the audio are AI-generated and human-reviewed.
+  Two of the voices are <a href="https://aiseiyou.com/">AI声優-金苗 and AI声優-銀芽</a> (AivisSpeech).<br><br>Source files, licenses and
+  corrections: <a href="https://github.com/lazvincze/tsumiki">github.com/lazvincze/tsumiki</a>
+output: tsumiki.apkg
+
+# All IDs were generated once at random. Never change them after the first
+# import: Anki uses them to recognise the decks and note type on re-import.
+deck_id: 1201575657
+# Each subdeck is a card type with its own front, templates/<key>.html. Never change their
+# order after the first import either, only add new ones at the end.
+subdecks:
+  reading: {id: 1831806831, name: "1. Reading"}
+  listening: {id: 2033038693, name: "2. Listening"}
+note_type:
+  id: 2025237201
+  name: Tsumiki

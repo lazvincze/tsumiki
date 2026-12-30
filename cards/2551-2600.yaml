@@ -1,0 +1,386 @@
+- id: perapera
+  word: ペラペラ
+  meaning: fluent
+  sentence: え、日本語[にほんご]{ペラペラ}だね！
+  translation: Wow, your Japanese is fluent!
+  voice: male
+
+- id: ushi
+  word: 牛[うし]
+  meaning: cow, cattle
+  sentence: 見[み]て、{牛[うし]}がいっぱいいる！
+  translation: Look, there are so many cows!
+  voice: female
+
+- id: uma
+  word: 馬[うま]
+  meaning: horse
+  sentence: うん、{馬[うま]}には一回[いっかい]だけ乗[の]ったことあるよ。
+  translation: Yeah, I've ridden a horse, just once.
+  voice: mature-male
+
+- id: suizokukan
+  word: 水族館[すいぞくかん]
+  meaning: aquarium
+  sentence: 雨[あめ]だから{水族館[すいぞくかん]}にしない？
+  translation: It's raining, so how about the aquarium?
+  voice: mature-female
+
+- id: un
+  word: 運[うん]
+  meaning: luck
+  sentence: "{運[うん]}がよかっただけだよ。"
+  translation: I was just lucky.
+  voice: mature-female
+
+- id: aimai
+  word: 曖昧[あいまい]
+  type: na
+  meaning: vague, unclear
+  sentence: "{曖昧[あいまい]}な返事[へんじ]しないで。"
+  translation: Don't give me a vague answer.
+  voice: mature-male
+
+- id: oshii
+  word: 惜[お]しい
+  meaning: so close!, almost; a pity (to waste or lose)
+  sentence: "{惜[お]しい}！もうちょっとだったのに！"
+  translation: So close! You almost had it!
+  source: tatoeba:10605308
+  voice: male
+  sentence_accent: オシ＼イ モオチョ＼ットダッタノニ
+
+- id: kukkii
+  word: クッキー
+  meaning: cookie
+  sentence: 最後[さいご]の{クッキー}食[た]べたの誰[だれ]？
+  translation: Who ate the last cookie?
+  voice: mature-female
+
+- id: asai
+  word: 浅[あさ]い
+  meaning: shallow
+  sentence: この川[かわ]、{浅[あさ]い}から大丈夫[だいじょうぶ]だよ。
+  translation: This river is shallow, so it's fine.
+  voice: female
+
+- id: shinken
+  word: 真剣[しんけん]
+  type: na
+  meaning: serious, in earnest (stronger than 真面目)
+  sentence: ちょっと、{真剣[しんけん]}に聞[き]いてよ。
+  translation: Come on, listen to me seriously.
+  voice: mature-female
+
+- id: jogingu
+  word: ジョギング
+  type: suru
+  meaning: jogging
+  sentence: 朝[あさ]から{ジョギング}？元気[げんき]だね。
+  translation: Jogging this early? You're full of energy.
+  voice: female
+
+- id: shinseki
+  word: 親戚[しんせき]
+  meaning: relative (family)
+  sentence: お正月[しょうがつ]は{親戚[しんせき]}がみんな集[あつ]まるんだ。
+  translation: All my relatives get together for New Year's.
+  voice: male
+
+- id: kiotsukau
+  word: 気[き]を使[つか]う
+  type: godan
+  meaning: to be considerate, to go out of one's way; to watch oneself (around others)
+  sentence: 親戚[しんせき]の家[いえ]は{気[き]を使[つか]う}から疲[つか]れる。
+  translation: Visiting relatives is tiring because I have to be on my best behavior.
+  voice: mature-female
+  accent: 0
+
+- id: marason
+  word: マラソン
+  meaning: marathon
+  sentence: まさか、{マラソン}に出[で]るの？
+  translation: You're not actually running a marathon, are you?
+  voice: male
+
+- id: sukkari
+  word: すっかり
+  meaning: completely
+  sentence: "{すっかり}忘[わす]れてた！"
+  translation: I completely forgot!
+  voice: mature-female
+
+- id: pantsu
+  word: パンツ
+  meaning: underpants; pants (in fashion)
+  sentence: "{パンツ}、まだ乾[かわ]いてないよ。"
+  translation: Your underpants aren't dry yet.
+  voice: female
+
+- id: butsukeru
+  word: ぶつける
+  type: ichidan
+  meaning: to hit, to bump (something)
+  sentence: 痛[いた]っ！頭[あたま]{ぶつけた}。
+  translation: Ow! I hit my head.
+  voice: female
+  sentence_note: 痛っ is 痛い cut short, as people say it when something suddenly hurts.
+
+- id: hinichi
+  word: 日[ひ]にち
+  meaning: date, day (of an event)
+  sentence: "{日[ひ]にち}を間違[まちが]えてた！"
+  translation: I had the wrong date!
+  voice: male
+
+- id: botan
+  word: ボタン
+  meaning: button
+  sentence: この{ボタン}、押[お]していい？
+  translation: Can I push this button?
+  source: tatoeba:11320540
+  voice: female
+
+- id: myouji
+  word: 名字[みょうじ]
+  meaning: family name
+  sentence: この{名字[みょうじ]}、何[なん]て読[よ]むんですか？
+  translation: How do you read this family name?
+  voice: mature-male
+  sentence_accent: コノミョ＼オジ ナ＼ンテ ヨ＼ムンデスカ
+
+- id: mukatsuku
+  word: ムカつく
+  type: godan
+  meaning: to be ticked off, to get on one's nerves (rough)
+  sentence: あいつ、本当[ほんとう]に{ムカつく}。
+  translation: That guy really ticks me off.
+  voice: male
+
+- id: suteeki
+  word: ステーキ
+  meaning: steak
+  sentence: 今日[きょう]は{ステーキ}焼[や]くよ！
+  translation: I'm making steak tonight!
+  voice: mature-male
+
+- id: wasabi
+  word: わさび
+  meaning: wasabi
+  sentence: "{わさび}は大丈夫[だいじょうぶ]？"
+  translation: Are you okay with wasabi?
+  voice: mature-female
+
+- id: medatsu
+  word: 目立[めだ]つ
+  type: godan
+  meaning: to stand out
+  sentence: その色[いろ]、{目立[めだ]つ}ね。
+  translation: That color stands out.
+  voice: mature-male
+
+- id: yaburu
+  word: 破[やぶ]る
+  type: godan
+  meaning: to tear; to break (a promise)
+  sentence: また約束[やくそく]{破[やぶ]った}の？
+  translation: You broke your promise again?
+  voice: mature-female
+
+- id: youyaku
+  word: ようやく
+  meaning: finally, at long last (more formal than やっと)
+  sentence: "{ようやく}春[はる]が来[き]たね。"
+  translation: Spring is finally here.
+  voice: mature-male
+
+- id: kansha
+  word: 感謝[かんしゃ]
+  type: suru
+  meaning: gratitude, being grateful
+  sentence: 本当[ほんとう]に{感謝[かんしゃ]}してます。
+  translation: I'm really grateful.
+  voice: male
+
+- id: hikidashi
+  word: 引[ひ]き出[だ]し
+  meaning: drawer
+  sentence: はさみは一番[いちばん]上[うえ]の{引[ひ]き出[だ]し}だよ。
+  translation: The scissors are in the top drawer.
+  voice: male
+
+- id: keizai
+  word: 経済[けいざい]
+  meaning: economy, economics
+  sentence: 大学[だいがく]で{経済[けいざい]}を勉強[べんきょう]してます。
+  translation: I'm studying economics in college.
+  source: tatoeba:102462
+  voice: female
+
+- id: koi-love
+  word: 恋[こい]
+  type: suru
+  meaning: (romantic) love
+  sentence: もしかして、{恋[こい]}してる？
+  translation: Are you in love, by any chance?
+  voice: mature-female
+  sentence_accent: モ＼シカシテ コ＼イシテル
+
+- id: genkai
+  word: 限界[げんかい]
+  meaning: limit (of what one can do or take)
+  sentence: もう{限界[げんかい]}だよ。
+  translation: I've reached my limit.
+  source: tatoeba:10282149
+  voice: mature-male
+
+- id: konogoro
+  word: この頃[ごろ]
+  meaning: these days, lately (less common than 最近)
+  sentence: "{この頃[ごろ]}、全然[ぜんぜん]会[あ]わないね。"
+  translation: We hardly ever see each other these days.
+  voice: female
+
+- id: furueru
+  word: 震[ふる]える
+  type: ichidan
+  meaning: to shake, to tremble
+  sentence: 手[て]、{震[ふる]えてる}よ。寒[さむ]いの？
+  translation: Your hands are shaking. Are you cold?
+  voice: male
+
+- id: aisuru
+  word: 愛[あい]する
+  type: irregular
+  meaning: to love
+  sentence: "{愛[あい]してる}よ。"
+  translation: I love you.
+  voice: mature-male
+  note: Much stronger than 好き and not said very often.
+
+- id: ueru
+  word: 植[う]える
+  type: ichidan
+  meaning: to plant
+  sentence: この木[き]はいつ{植[う]えた}の？
+  translation: When did you plant this tree?
+  source: tatoeba:9124796
+  voice: mature-female
+
+- id: muchuu
+  word: 夢中[むちゅう]
+  type: na
+  meaning: absorbed, crazy (about something)
+  sentence: 面白[おもしろ]くて、{夢中[むちゅう]}で読[よ]んじゃった。
+  translation: It was so good, I couldn't stop reading.
+  voice: female
+  sentence_accent: オモシロ＼クテ ムチュウデ ヨ＼ンジャッタ
+
+- id: oitsuku
+  word: 追[お]いつく
+  type: godan
+  meaning: to catch up (with)
+  sentence: 先[さき]に行[い]ってて。すぐ{追[お]いつく}から。
+  translation: Go on ahead. I'll catch up in a minute.
+  voice: male
+
+- id: hosu
+  word: 干[ほ]す
+  type: godan
+  meaning: to hang out to dry
+  sentence: 布団[ふとん]、{干[ほ]しといて}。
+  translation: Hang the futon out to dry, please.
+  voice: male
+  sentence_accent: フトン ホ＼シトイテ
+
+- id: seiji
+  word: 政治[せいじ]
+  meaning: politics
+  sentence: "{政治[せいじ]}の話[はなし]はやめよう。"
+  translation: Let's not talk about politics.
+  voice: mature-female
+  sentence_accent: セエジノ ハナシ＼ワ ヤメヨ＼オ
+
+- id: taisetsu
+  word: 大切[たいせつ]
+  type: na
+  meaning: precious, important (to one; a little warmer than 大事)
+  sentence: 体[からだ]を{大切[たいせつ]}にしてね。
+  translation: Take good care of yourself.
+  source: tatoeba:10212527
+  voice: mature-male
+
+- id: shihatsu
+  word: 始発[しはつ]
+  meaning: first train (of the day)
+  sentence: "{始発[しはつ]}まで飲[の]もうよ！"
+  translation: Let's drink until the first train!
+  voice: male
+  sentence_accent: シハツマ＼デ ノモ＼オヨ
+
+- id: komyunikeeshon
+  word: コミュニケーション
+  meaning: communication
+  sentence: もっと{コミュニケーション}取[と]らないとね。
+  translation: We really need to communicate more.
+  voice: mature-female
+
+- id: taeru
+  word: 耐[た]える
+  type: ichidan
+  meaning: to endure, to bear
+  sentence: 痛[いた]くて{耐[た]えられなかった}。
+  translation: It hurt so much I couldn't bear it.
+  voice: mature-male
+
+- id: konsento
+  word: コンセント
+  meaning: (wall) socket, outlet
+  sentence: この席[せき]、{コンセント}ないかな。
+  translation: I wonder if this seat has an outlet.
+  voice: female
+
+- id: tatakau
+  word: 戦[たたか]う
+  type: godan
+  meaning: to fight
+  sentence: 最後[さいご]まで{戦[たたか]おう}！
+  translation: Let's fight to the end!
+  source: tatoeba:170547
+  voice: mature-female
+
+- id: futsukayoi
+  word: 二日酔[ふつかよ]い
+  meaning: hangover
+  sentence: 今日[きょう]は{二日酔[ふつかよ]い}で何[なに]もできない。
+  translation: I'm so hungover I can't do anything today.
+  voice: male
+
+- id: tatamu
+  word: 畳[たた]む
+  type: godan
+  meaning: to fold (clothes, an umbrella)
+  sentence: 服[ふく]は自分[じぶん]で{畳[たた]んで}ね。
+  translation: Fold your own clothes.
+  voice: mature-male
+
+- id: chikyuu
+  word: 地球[ちきゅう]
+  meaning: the earth
+  sentence: 宇宙[うちゅう]から{地球[ちきゅう]}、見[み]てみたいな。
+  translation: I'd love to see the earth from space.
+  voice: female
+
+- id: hebi
+  word: ヘビ
+  meaning: snake
+  sentence: 今[いま]、{ヘビ}いなかった？
+  translation: Wasn't that a snake just now?
+  voice: female
+
+- id: honban
+  word: 本番[ほんばん]
+  meaning: the real thing (not practice), the actual performance
+  sentence: 明日[あした]が{本番[ほんばん]}だから緊張[きんちょう]してる。
+  translation: Tomorrow's the real thing, so I'm nervous.
+  voice: male
