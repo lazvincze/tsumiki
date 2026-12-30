@@ -276,7 +276,7 @@ def make_clip(card, kind):
     spellings = [written, kana] if kind == "sentence" else [kana, katakana]
     if len(kana.rstrip("ー")) > 1:  # the engine fails on a single sound (え, えー) with a full stop
         spellings.append(f"{written}。")
-    first, heard = None, []
+    clip, first, heard = MEDIA / clip_name(card, kind), None, []
     for query["kana"], query["speedScale"] in (
             [(written, 1)] * 3 + [(text, speed) for speed in (1, 1, 0.9) for text in spellings]):
         take = record(query, style_id)
@@ -289,7 +289,9 @@ def make_clip(card, kind):
         take = first
         unclear = f"{card['id']} {kind} ({voice_for(card, kind)['name']}): no clear take, heard {', '.join(heard)}"
         warning = f"{warning}\n{unclear}" if warning else unclear
-    soundfile.write(MEDIA / clip_name(card, kind), *take, format="MP3")
+        if clip.exists():  # with --check: an unclear new take may be worse than the old clip
+            return f"{warning}, so the old clip stays"
+    soundfile.write(clip, *take, format="MP3")
     return warning
 
 

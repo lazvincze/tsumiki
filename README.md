@@ -174,7 +174,8 @@ The first run downloads the voices and a speech recognition model (1.6 GB).
 The tool checks that:
 
 - the engine reads each text exactly as the card's readings say,
-- each word has the pitch accent given in the UniDic dictionary,
+- each word has the pitch accent given in the UniDic dictionary. It cannot check words that
+  are not listed there, such as お金 and most set phrases,
 - speech recognition understands each clip every time, also when it is played a little
   slower and faster. If not, the clip is recorded again, up to 12 times, also from the
   kana spelling and a little slower.
@@ -184,8 +185,9 @@ The accent of sentences is not checked, and the engine sometimes gets it wrong (
 katakana with long vowels written out (センセエ), `＼` where the pitch drops, and a space
 between phrases. Each phrase has one drop, or none if it is flat.
 
-The tool prints a warning for anything it could not solve. Add `--check` to check the
-existing clips again as well. The checks are fast with an Nvidia graphics card
+The tool prints a warning for anything it could not solve. Add `--check` to listen to the
+existing clips again as well, only at normal speed. It replaces an unclear one if a new
+recording is clear. The checks are fast with an Nvidia graphics card
 and slow without one.
 
 ## Sources
