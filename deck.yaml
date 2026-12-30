@@ -21,7 +21,7 @@ output: tsumiki.apkg
 # import: Anki uses them to recognise the decks and note type on re-import.
 deck_id: 1201575657
 # Each subdeck is a card type with its own front, templates/<key>.html. Never change their
-# order after the first import either, only add new ones at the end.
+# names or order after the first import either, only add new ones at the end.
 subdecks:
   reading: {id: 1831806831, name: "1. Reading"}
   listening: {id: 2033038693, name: "2. Listening"}

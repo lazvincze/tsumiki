@@ -21,6 +21,8 @@ README.md covers setup, the card format and data sources.
 - **Change an ID after it has been committed**: `deck_id`, the subdeck and note
   type IDs in `deck.yaml`, and the `id` of any card. The same goes for the order of
   the subdecks. Learners would lose their review history.
+- **Rename a subdeck.** Its name is also the name of the card type, so Anki then skips all notes in
+  every later update (tested). Renaming the main deck adds a second, empty set of decks.
 - **Change `FIELDS` in `build.py`** without asking. It changes the note type, so
   everyone who has already imported the deck needs special import settings (see
   "Download" in README.md). If a field is approved, add it at the end. Removing
