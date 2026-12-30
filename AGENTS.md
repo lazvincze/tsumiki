@@ -136,13 +136,15 @@ at their natural speed.
 - Never change a voice that already fits without a reason.
 - **"no clear take":** first look at what was heard. The same sounds in another spelling
   (家 for うち, 象 for ゾウ) are fine. Otherwise switch the card to another voice if
-  the sentence allows it, which solves most cases. Weak sounds at the start: まお が, ぱ, ぴ and ぺ;
-  にせ ら, り, る and れ; 金苗 ら, り, れ (like な) and ば; 銀芽 ち, つ and り.
+  the sentence allows it, which solves most cases. Weak sounds at the start: まお が, き, ば, ぱ, ぴ,
+  ぺ, ら and り; にせ ら, り, る and れ; 金苗 ら, り, れ (like な), ば and む; 銀芽 ち, つ and り.
   Inside a sentence 金苗 says す before て weakly (捨てれば like してれば).
+- **The same mistake in most takes** (月 like 好き, 剥く like 抜く) is a weakness of the voice, so more takes
+  rarely help. Compare all voices that fit the sentence, and count how many takes of each are understood.
 - **A new clip must not be worse than the old one.** Compare both before replacing a clip that is
   already in the deck.
 - **Shortened vowels:** the engine says some long vowels so short that they sound like another word
-  (ううん like うん, 苦労 like 黒, 会場 like 解除), in all four voices. `LONGER` in `tools/make_audio.py`
+  (ううん like うん, 苦労 like 黒, 一生 like 一緒), in all four voices. `LONGER` in `tools/make_audio.py`
   corrects this; add a word there if a long vowel is lost. Set `accent` on the card as well, because
   the engine guesses a different one for the longer spelling. Speech recognition does not always notice it (ほんと for
   本当). It also writes え? for えー at any length, so "no clear take" is fine for that card.
