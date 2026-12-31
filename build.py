@@ -24,6 +24,9 @@ KANJI = r"[一-鿿々〆ヶ0-9０-９]"
 READING = re.compile(rf"({KANJI}+)\[([^\]]+)\]")
 TARGET = re.compile(r"\{([^{}]+)\}")
 SOURCE = re.compile(r"tatoeba:\d+")
+# Anki shows cards as web pages, so HTML in a card could run scripts or track the learner. Square brackets
+# can play or load other files ([sound:...]).
+UNSAFE = re.compile(r"[<>&\[\]\\\x00-\x1f\x7f]")
 
 
 def plain(text):
@@ -52,6 +55,12 @@ def load_cards():
     return cards
 
 
+def find_links():
+    """Return all symbolic links, because a link could copy a private file into the public deck."""
+    paths = [ROOT / name for name in ("cards", "media", "templates", "deck.yaml")]
+    return [path for start in paths for path in (start, *start.rglob("*")) if path.is_symlink()]
+
+
 def check_format(cards):
     errors, seen = [], set()
     for number, card in enumerate(cards, start=1):
@@ -59,6 +68,12 @@ def check_format(cards):
         missing = [key for key in REQUIRED if not card.get(key)]
         errors += [f"{name}: missing {key}" for key in missing]
         errors += [f"{name}: unknown key '{key}'" for key in card.keys() - {*REQUIRED, *OPTIONAL}]
+        if not re.fullmatch(r"[a-z0-9-]+", str(card.get("id") or "-")):  # it becomes part of a file name
+            errors.append(f"card {number}: an id may only have a-z, 0-9 and -")
+        for key, value in card.items():
+            texts = value if isinstance(value, list) else [value]
+            if any(UNSAFE.search(READING.sub(r"\1\2", str(text))) for text in texts):
+                errors.append(f"card {number}: HTML and the characters < > & [ ] \\ are not allowed in the {key}")
         if name in seen:
             errors.append(f"{name}: id is used more than once")
         seen.add(name)
@@ -95,6 +110,8 @@ class SubdeckCard(genanki.Card):
 
 
 def main():
+    if links := find_links():
+        sys.exit("Build failed, symbolic links are not allowed:\n  " + "\n  ".join(map(str, links)))
     config = yaml.safe_load((ROOT / "deck.yaml").read_text(encoding="utf-8"))
     cards = load_cards()
 
@@ -158,7 +175,7 @@ def main():
         deck.add_note(note)
 
     decks = [deck] + [genanki.Deck(sub["id"], f"{config['name']}::{sub['name']}") for sub in subdecks.values()]
-    output = ROOT / "build" / config["output"]
+    output = ROOT / "build" / Path(config["output"]).name
     output.parent.mkdir(exist_ok=True)
     genanki.Package(decks, media_files=media).write_to_file(str(output))
     print(f"Built {output.relative_to(ROOT)}, version {config['version']}: {len(cards)} words, {len(subdecks) * len(cards)} cards")

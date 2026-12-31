@@ -33,7 +33,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from audio import PREFIX, SPEAKERS, VOICES, clip_name, voice_for  # noqa: E402
-from build import READING, load_cards, plain  # noqa: E402
+from build import READING, check_format, load_cards, plain  # noqa: E402
 from check import tokenizer  # noqa: E402
 
 ENGINE = "http://127.0.0.1:10101"
@@ -304,6 +304,8 @@ recogniser = None
 def main():
     global recogniser
     cards = load_cards()
+    if errors := check_format(cards):
+        sys.exit("Fix the cards first:\n  " + "\n  ".join(errors))
     clips = {clip_name(card, kind): (card, kind) for card in cards for kind in ("word", "sentence")}
     todo = [clip for name, clip in clips.items() if not (MEDIA / name).exists()]
     if todo or "--check" in sys.argv:
