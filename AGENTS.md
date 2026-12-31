@@ -115,6 +115,9 @@ food, clothes, health, travel, work, school, feelings, phones.
   near-synonym, show the difference with a short hint, such as "more polite than ちょっと"
   (compare 私 and 俺, する and やる). Use American spelling in all English on the cards
   (color, Mom).
+- **Translation:** what an American would say at that moment, with the tone of the Japanese: そうなんですか is "Oh, really?", because
+  "Is that so?" can sound doubtful, and 〜ない？ as a soft request is "Could you …?", not "Can't you …?". Keep the taught word visible where that still
+  sounds natural. If English cannot show a nuance, add a short note.
 - **No Meaning → Japanese cards:** the user removed that subdeck, because the deck is for
   understanding. So do not change a sentence or meaning only to make it point to one word.
 - **Readings:** check every `[reading]` in context. 何 is なに or なん, and
