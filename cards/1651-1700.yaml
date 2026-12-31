@@ -124,7 +124,7 @@
   word: 気[き]のせい
   meaning: just one's imagination
   sentence: 音[おと]がしたけど、{気[き]のせい}か。
-  translation: I heard something, but maybe it's just my imagination.
+  translation: I thought I heard something, but I guess it was just my imagination.
   voice: mature-male
 
 - id: shuuchuu
@@ -358,16 +358,16 @@
 - id: chuui
   word: 注意[ちゅうい]
   type: suru
-  meaning: being careful, attention; telling off
+  meaning: being careful, attention; warning (someone), telling (someone) to stop
   sentence: また先生[せんせい]に{注意[ちゅうい]}された。
-  translation: The teacher told me off again.
+  translation: I got a warning from the teacher again.
   voice: female
 
 - id: itsunomanika
   word: いつの間[ま]にか
   meaning: before one knows it
   sentence: "{いつの間[ま]にか}寝[ね]てた。"
-  translation: I fell asleep without noticing.
+  translation: I fell asleep before I knew it.
   voice: mature-female
   accent: 4
   sentence_accent: イツノマ＼ニカ ネテタ

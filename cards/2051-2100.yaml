@@ -39,7 +39,7 @@
   type: suru
   meaning: delivery
   sentence: "{配達[はいたつ]}は明日[あした]になるって。"
-  translation: They say the delivery will be tomorrow.
+  translation: They said the delivery won't come until tomorrow.
   voice: male
   sentence_note: って after a verb also passes on what you heard, like だって and んだって.
 
@@ -72,6 +72,7 @@
   sentence: え、{ピーマン}食[た]べられないの？
   translation: Wait, you can't eat green peppers?
   voice: male
+  sentence_note: 食べられない is often said about food that someone simply dislikes.
 
 - id: kasegu
   word: 稼[かせ]ぐ
@@ -297,7 +298,7 @@
 
 - id: hanamizu
   word: 鼻水[はなみず]
-  meaning: runny nose
+  meaning: runny nose, snot
   sentence: "{鼻水[はなみず]}出[で]てるよ。はい、ティッシュ。"
   translation: Your nose is running. Here, a tissue.
   voice: mature-male

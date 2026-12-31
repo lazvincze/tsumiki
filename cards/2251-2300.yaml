@@ -206,7 +206,7 @@
 
 - id: doushitemo
   word: どうしても
-  meaning: no matter what
+  meaning: no matter what; (with a negative) just can't, however hard one tries
   sentence: "{どうしても}思[おも]い出[だ]せない。"
   translation: I just can't remember it.
   voice: female
@@ -255,7 +255,7 @@
   word: 焼[や]き肉[にく]
   meaning: yakiniku (meat grilled at the table)
   sentence: "{焼[や]き肉[にく]}の匂[にお]い、服[ふく]に付[つ]いちゃった。"
-  translation: My clothes smell of yakiniku now.
+  translation: My clothes smell like yakiniku now.
   voice: female
 
 - id: rejibukuro
@@ -312,14 +312,14 @@
   type: suru
   meaning: power outage, blackout
   sentence: え、{停電[ていでん]}？真[ま]っ暗[くら]じゃん。
-  translation: A power outage? It's pitch dark.
+  translation: Wait, a power outage? It's pitch dark!
   voice: mature-male
 
 - id: raion
   word: ライオン
   meaning: lion
   sentence: "{ライオン}の赤[あか]ちゃんだって。見[み]に行[い]こう！"
-  translation: They say there's a lion cub. Let's go see it!
+  translation: I hear they have a baby lion! Let's go see it!
   voice: mature-female
 
 - id: risuto
@@ -371,9 +371,9 @@
   word: 丸[まる]
   meaning: circle
   sentence: 合[あ]ってるところに{丸[まる]}をつけて。
-  translation: Put a circle on the right ones.
+  translation: Circle the right ones.
   voice: mature-male
-  note: In Japan a circle means "correct" and a cross (バツ) means "wrong".
+  note: In Japan a circle means "correct" and an X (バツ) means "wrong".
 
 - id: i
   word: 胃[い]

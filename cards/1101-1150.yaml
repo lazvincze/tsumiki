@@ -42,7 +42,7 @@
   type: na
   meaning: the worst, awful
   sentence: "{最悪[さいあく]}、スマホ忘[わす]れた。"
-  translation: Oh no, I forgot my phone.
+  translation: Ugh, this is the worst. I forgot my phone.
   voice: male
 
 - id: jitensha
@@ -100,9 +100,9 @@
 
 - id: gasu
   word: ガス
-  meaning: gas
+  meaning: gas (for cooking and heating, not gasoline)
   sentence: "{ガス}、ちゃんと消[け]した？"
-  translation: Did you turn off the gas properly?
+  translation: Did you make sure to turn off the gas?
   voice: male
 
 - id: jikoshoukai
@@ -178,7 +178,7 @@
 
 - id: omiyage
   word: お土産[みやげ]
-  meaning: souvenir
+  meaning: gift brought back from a trip (often food), souvenir
   sentence: 家族[かぞく]に{お土産[みやげ]}買[か]わないと。
   translation: I have to buy souvenirs for my family.
   voice: mature-male
@@ -249,9 +249,9 @@
 
 - id: saa
   word: さあ
-  meaning: come on, well then; (as a reply) hmm, who knows
+  meaning: all right, come on; (as a reply) hmm, who knows
   sentence: "{さあ}、始[はじ]めましょう。"
-  translation: Well then, let's begin.
+  translation: All right, let's get started.
   source: tatoeba:216873
   voice: mature-male
 
@@ -275,7 +275,7 @@
   type: suru
   meaning: greeting, saying hello
   sentence: ちゃんと{挨拶[あいさつ]}した？
-  translation: Did you say hello properly?
+  translation: Did you remember to say hello?
   voice: mature-male
 
 - id: inaka
@@ -344,7 +344,7 @@
   word: 番号[ばんごう]
   meaning: number (for identifying something)
   sentence: 電話[でんわ]{番号[ばんごう]}、教[おし]えて。
-  translation: Tell me your phone number.
+  translation: Can you give me your phone number?
   voice: mature-male
 
 - id: hanashikakeru

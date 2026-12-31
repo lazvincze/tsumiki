@@ -42,7 +42,7 @@
   word: 昼休[ひるやす]み
   meaning: lunch break
   sentence: "{昼休[ひるやす]み}は何時[なんじ]まで？"
-  translation: Until when is your lunch break?
+  translation: What time does your lunch break end?
   voice: mature-male
 
 - id: komakai
@@ -72,7 +72,7 @@
   word: 当日[とうじつ]
   meaning: the day itself, the day of (an event)
   sentence: お金[かね]は{当日[とうじつ]}でいいですよ。
-  translation: You can pay on the day itself.
+  translation: You can just pay on the day of the event.
   voice: mature-male
 
 - id: nidoto
@@ -93,7 +93,7 @@
   word: タイプ
   meaning: type
   sentence: あの人[ひと]、めっちゃ{タイプ}なんだけど！
-  translation: That person is so my type!
+  translation: He's so my type!
   voice: female
 
 - id: nukeru
@@ -123,7 +123,7 @@
   word: 島[しま]
   meaning: island
   sentence: 小[ちい]さい{島[しま]}だから、歩[ある]いて回[まわ]れるよ。
-  translation: It's a small island, so you can walk around it.
+  translation: It's a small island, so you can get around on foot.
   voice: mature-female
 
 - id: yorokobu
@@ -159,7 +159,7 @@
 
 - id: atarimae
   word: 当[あ]たり前[まえ]
-  meaning: natural, obvious, a matter of course
+  meaning: obvious, only natural, to be expected
   sentence: そんなの、{当[あ]たり前[まえ]}でしょ。
   translation: Well, that's obvious.
   voice: mature-male
@@ -209,7 +209,7 @@
   word: 申[もう]し訳[わけ]ない
   meaning: (I'm) very sorry, I feel bad (stronger than ごめん)
   sentence: "{申[もう]し訳[わけ]ない}けど、先[さき]に帰[かえ]るね。"
-  translation: I'm sorry, but I'm going to head home first.
+  translation: I'm really sorry, but I'm going to head home before you.
   voice: female
   accent: 6
   sentence_accent: モオシワケナ＼イケド サキニカ＼エルネ
@@ -235,14 +235,14 @@
   word: 人数[にんずう]
   meaning: number of people
   sentence: "{人数[にんずう]}はもう決[き]まった？"
-  translation: Has the number of people been decided yet?
+  translation: Do we know the number of people yet?
   voice: female
 
 - id: udon
   word: うどん
   meaning: udon (thick wheat noodles)
   sentence: "{うどん}でも食[た]べませんか？"
-  translation: Would you like to eat some udon?
+  translation: Would you like to go get some udon or something?
   source: tatoeba:1771715
   voice: male
 
@@ -274,6 +274,7 @@
   translation: My husband will be back soon.
   source: tatoeba:11741931
   voice: mature-female
+  note: Someone else's husband is ご主人.
 
 - id: suupaa
   word: スーパー
@@ -335,7 +336,7 @@
 - id: jiyuu
   word: 自由[じゆう]
   type: na
-  meaning: free, freedom
+  meaning: freedom; free (to do as you like)
   sentence: "{自由[じゆう]}に使[つか]っていいよ。"
   translation: Feel free to use it.
   voice: mature-male
@@ -382,5 +383,5 @@
   word: 学年[がくねん]
   meaning: school year, grade
   sentence: 同[おな]じ{学年[がくねん]}だったよね？
-  translation: We were in the same year, weren't we?
+  translation: We were in the same grade, weren't we?
   voice: mature-female

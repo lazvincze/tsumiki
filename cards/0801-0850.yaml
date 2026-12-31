@@ -36,7 +36,7 @@
 
 - id: mijikai
   word: 短[みじか]い
-  meaning: short
+  meaning: short (in length or time)
   sentence: 日[ひ]が{短[みじか]く}なってきた。
   translation: The days are getting shorter.
   source: tatoeba:122949
@@ -89,9 +89,9 @@
 
 - id: toire
   word: トイレ
-  meaning: toilet, restroom
+  meaning: bathroom, restroom; toilet
   sentence: ちょっと{トイレ}行[い]ってくる。
-  translation: I'm just going to the restroom.
+  translation: I'm just going to run to the bathroom.
   voice: mature-female
 
 - id: booru
@@ -134,7 +134,7 @@
 - id: fushigi
   word: 不思議[ふしぎ]
   type: na
-  meaning: mysterious, strange
+  meaning: mysterious, strange (hard to explain, not negative like 変)
   sentence: "{不思議[ふしぎ]}だよね、なんでだろう。"
   translation: It's strange, isn't it? I wonder why.
   voice: female
@@ -213,7 +213,7 @@
 
 - id: usui
   word: 薄[うす]い
-  meaning: thin; weak (taste), light (color)
+  meaning: thin (flat things); weak (taste), light (color)
   sentence: このコーヒー、ちょっと{薄[うす]くない}？
   translation: Isn't this coffee a bit weak?
   voice: male
@@ -239,7 +239,7 @@
   type: godan
   meaning: to line up, to stand in line
   sentence: みんな{並[なら]んでる}よ。
-  translation: Everyone's lining up.
+  translation: Everyone's standing in line.
   voice: male
 
 - id: ibento
@@ -251,7 +251,7 @@
 
 - id: hosoi
   word: 細[ほそ]い
-  meaning: thin, slender; narrow
+  meaning: thin (long things), slender; narrow
   sentence: もう少[すこ]し{細[ほそ]く}切[き]って。
   translation: Cut it a little thinner.
   voice: male
@@ -291,7 +291,7 @@
   type: godan
   meaning: to work, to be effective
   sentence: コーヒー飲[の]んでも全然[ぜんぜん]{効[き]かない}。
-  translation: Even drinking coffee doesn't work on me at all.
+  translation: Even when I drink coffee, it doesn't work on me at all.
   voice: mature-male
   sentence_note: "〜ても or 〜でも after a verb means \"even if\": 飲んでも, \"even if I drink\"."
 
@@ -308,7 +308,7 @@
   word: なんとなく
   meaning: somehow, for no particular reason
   sentence: "{なんとなく}そう思[おも]っただけ。"
-  translation: I just thought so, for no particular reason.
+  translation: No real reason, I just thought so.
   voice: mature-male
   accent: 4
 
@@ -330,7 +330,7 @@
   word: 内容[ないよう]
   meaning: content, what something is about
   sentence: 話[はなし]の{内容[ないよう]}は覚[おぼ]えてない。
-  translation: I don't remember what the talk was about.
+  translation: I don't remember what the conversation was about.
   voice: male
 
 - id: baito
@@ -338,7 +338,7 @@
   type: suru
   meaning: part-time job
   sentence: ごめん、今日[きょう]{バイト}なんだ。
-  translation: Sorry, I've got my part-time job today.
+  translation: Sorry, I have to work my part-time job today.
   voice: female
   note: Short for アルバイト.
 

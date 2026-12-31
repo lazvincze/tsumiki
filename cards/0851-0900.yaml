@@ -54,7 +54,7 @@
   word: 砂糖[さとう]
   meaning: sugar
   sentence: ううん、{砂糖[さとう]}は要[い]らない。
-  translation: No, I don't need sugar.
+  translation: No, no sugar for me.
   voice: male
 
 - id: shitsumon
@@ -78,7 +78,7 @@
   word: 流[なが]れ
   meaning: flow, course (of events)
   sentence: だいたいの{流[なが]れ}はわかった？
-  translation: Did you get the general flow of it?
+  translation: Did you get the general flow of things?
   voice: mature-male
 
 - id: sen
@@ -92,9 +92,9 @@
 - id: tantou
   word: 担当[たんとう]
   type: suru
-  meaning: being in charge; person in charge
+  meaning: being responsible for (a task, a client); the person handling it
   sentence: "{担当[たんとう]}は私[わたし]です。"
-  translation: I'm in charge.
+  translation: I'm the one handling this.
   source: tatoeba:3496677
   voice: male
 
@@ -110,7 +110,7 @@
   word: トマト
   meaning: tomato
   sentence: "{トマト}、嫌[きら]いなの？"
-  translation: Don't you like tomatoes?
+  translation: You don't like tomatoes?
   voice: mature-male
 
 - id: kyouiku
@@ -197,9 +197,9 @@
 
 - id: umi
   word: 海[うみ]
-  meaning: sea, ocean
+  meaning: sea, ocean; the beach (as a place to go)
   sentence: 夏[なつ]はやっぱり{海[うみ]}だよね。
-  translation: Summer's all about the sea, isn't it?
+  translation: Summer's all about the beach, isn't it?
   voice: male
 
 - id: kawa
@@ -220,7 +220,7 @@
   word: 生徒[せいと]
   meaning: pupil, student (up to high school)
   sentence: うちの学校[がっこう]の{生徒[せいと]}じゃないね。
-  translation: They're not a student at our school.
+  translation: That's not one of our students, is it?
   voice: mature-female
 
 - id: doyoubi
@@ -233,7 +233,7 @@
 - id: omoidasu
   word: 思[おも]い出[だ]す
   type: godan
-  meaning: to remember, to recall
+  meaning: to recall, to remember (when it comes back to you, unlike 覚えている)
   sentence: 今[いま]、{思[おも]い出[だ]した}！
   translation: I just remembered!
   voice: female

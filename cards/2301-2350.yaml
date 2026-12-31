@@ -19,6 +19,7 @@
   sentence: "{ストーブ}の近[ちか]くに置[お]かないで。"
   translation: Don't put it near the heater.
   voice: mature-male
+  note: A room heater, not a kitchen stove.
 
 - id: kakureru
   word: 隠[かく]れる
@@ -64,7 +65,7 @@
   word: 景色[けしき]
   meaning: scenery, view
   sentence: 上[うえ]から見[み]る{景色[けしき]}は最高[さいこう]だよ。
-  translation: The view from the top is the best.
+  translation: The view from the top is amazing.
   voice: male
 
 - id: komugiko
@@ -128,16 +129,16 @@
 - id: takkyuu
   word: 卓球[たっきゅう]
   type: suru
-  meaning: table tennis
+  meaning: ping-pong, table tennis
   sentence: 温泉[おんせん]で{卓球[たっきゅう]}しようよ。
-  translation: Let's play table tennis at the hot spring.
+  translation: Let's play ping-pong at the hot spring.
   voice: mature-female
 
 - id: chokusetsu
   word: 直接[ちょくせつ]
   meaning: directly, in person
   sentence: "{直接[ちょくせつ]}聞[き]いた方[ほう]がいいよ。"
-  translation: You'd better ask them directly.
+  translation: You should ask them directly.
   voice: mature-male
 
 - id: basuke

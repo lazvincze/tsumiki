@@ -120,7 +120,7 @@
   type: godan
   meaning: to gather, to get together
   sentence: みんな、もう{集[あつ]まってる}よ。
-  translation: Everyone has already gathered.
+  translation: Everyone's already here.
   voice: female
 
 - id: onna
@@ -248,9 +248,9 @@
 
 - id: koosu
   word: コース
-  meaning: course
+  meaning: set menu, package (restaurant, salon …); course, route
   sentence: どの{コース}にしますか？
-  translation: Which course would you like?
+  translation: Which set menu would you like?
   voice: male
 
 - id: netto

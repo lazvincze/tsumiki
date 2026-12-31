@@ -4,11 +4,11 @@
   word: そう
   meaning: so; that's right; that way
   sentence: "{そう}なんですか？"
-  translation: Is that so?
+  translation: Oh, really?
   source: tatoeba:2744751
   voice: male
   accent: 1
-  sentence_note: んです explains something, and んですか asks for an explanation or, as here, reacts to news. After そう, a noun or a な-adjective it is なんです.
+  sentence_note: んです explains something, and んですか asks for an explanation or, as here, reacts to news. After そう, a noun or a な-adjective, んです becomes なんです. Without なん, そうですか is closer to "I see".
 
 - id: hai
   word: はい
@@ -33,7 +33,7 @@
   type: godan
   meaning: to say
   sentence: 何[なに]{言[い]ってる}の！
-  translation: What are you saying!
+  translation: What are you talking about?!
   voice: male
   note: Written いう, but pronounced ゆう.
   sentence_note: 言ってる is short for 言っている. In speech, the い of ている and ていて is usually dropped. の at the end of a question is the casual form of んですか. Said sharply, as here, it is a complaint.
@@ -153,6 +153,7 @@
   translation: It's already gotten better.
   source: tatoeba:12698946
   voice: mature-male
+  sentence_note: よく is a form of いい. よくなる means "to get better".
 
 - id: kuru
   word: 来[く]る
@@ -171,6 +172,7 @@
   translation: Do you have a minute?
   source: tatoeba:202862
   voice: male
+  note: Trailing off with ちょっと… is a polite way to say no. It also gets someone's attention, like "hey".
 
 - id: koto
   word: こと
@@ -192,7 +194,7 @@
 
 - id: sugoi
   word: すごい
-  meaning: amazing; terrific
+  meaning: amazing, great; incredible (also of bad things)
   sentence: これ、{すごく}ない？
   translation: Isn't this amazing?
   voice: female
@@ -220,7 +222,7 @@
   type: godan
   meaning: to understand; to know
   sentence: 言[い]いたいことは{わかる}よ。
-  translation: I know what you mean.
+  translation: I understand what you're trying to say.
   source: tatoeba:174815
   voice: male
   note: Also often written 分かる.
@@ -255,7 +257,7 @@
   word: 今[いま]
   meaning: now; just now
   sentence: "{今[いま]}、何[なん]て言[い]ったんですか？"
-  translation: What did you just say?
+  translation: What did you say just now?
   source: tatoeba:9722185
   voice: mature-male
   sentence_accent: イ＼マ ナ＼ンテ イッタ＼ンデスカ
@@ -354,6 +356,7 @@
   source: tatoeba:157194
   voice: mature-male
   note: Also written 後.
+  sentence_note: 行く is also used for going to where the listener is or will be. English often says "come" there.
 
 - id: kanji
   word: 感[かん]じ

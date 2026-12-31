@@ -26,7 +26,7 @@
 - id: yobu
   word: 呼[よ]ぶ
   type: godan
-  meaning: to call, to invite
+  meaning: to call (someone's name, someone over, a taxi); to invite
   sentence: 下[した]の名前[なまえ]で{呼[よ]んで}いい？
   translation: Can I call you by your first name?
   source: tatoeba:11635293
@@ -165,7 +165,7 @@
   word: 授業[じゅぎょう]
   meaning: class, lesson
   sentence: では、{授業[じゅぎょう]}を始[はじ]めます。
-  translation: Now, let's start the class.
+  translation: All right, let's begin class.
   source: tatoeba:10954030
   voice: mature-female
   sentence_note: では is the formal form of じゃあ.
@@ -174,7 +174,7 @@
   word: 以上[いじょう]
   meaning: more than, or more
   sentence: これ{以上[いじょう]}食[た]べられない。
-  translation: I can't eat any more than this.
+  translation: I can't eat any more.
   voice: male
   sentence_note: "食べられない is \"can't eat\". Verbs like 食べる take られる for \"can\", others change their last sound: 会える."
 
@@ -215,7 +215,7 @@
   type: suru
   meaning: study
   sentence: 今日[きょう]はちゃんと{勉強[べんきょう]}した？
-  translation: Did you study properly today?
+  translation: Did you get your studying done today?
   voice: mature-female
 
 - id: koe
@@ -262,6 +262,7 @@
   translation: Let's eat outside.
   voice: male
   sentence_accent: ソ＼トデ タベヨ＼オヨ
+  sentence_note: 外で食べる can also mean "to eat out".
 
 - id: okyakusan
   word: お客[きゃく]さん
@@ -282,7 +283,7 @@
 - id: modoru
   word: 戻[もど]る
   type: godan
-  meaning: to go back, to return
+  meaning: to go back, to come back (to where one was)
   sentence: すぐ{戻[もど]る}から待[ま]ってて。
   translation: I'll be right back, so wait here.
   voice: female
@@ -343,7 +344,7 @@
 - id: kigasuru
   word: 気[き]がする
   type: irregular
-  meaning: to have a feeling, to feel like
+  meaning: to have a feeling (that …), to get the impression
   sentence: なんか忘[わす]れた{気[き]がする}。
   translation: I feel like I've forgotten something.
   source: tatoeba:12508764

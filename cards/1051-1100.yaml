@@ -199,9 +199,9 @@
 
 - id: hi-fire
   word: 火[ひ]
-  meaning: fire, flame
+  meaning: fire, flame; heat (on a stove)
   sentence: "{火[ひ]}を消[け]すの、忘[わす]れないでね。"
-  translation: Don't forget to put out the fire.
+  translation: Don't forget to turn off the stove.
   source: tatoeba:186725
   voice: male
 
@@ -268,7 +268,7 @@
 
 - id: junban
   word: 順番[じゅんばん]
-  meaning: turn, order
+  meaning: turn; order (sequence)
   sentence: 今[いま]、{順番[じゅんばん]}を待[ま]ってるところ。
   translation: I'm waiting for my turn right now.
   source: tatoeba:12047513
@@ -294,7 +294,7 @@
   type: godan
   meaning: to be in time, to make it
   sentence: 今日[きょう]、会社[かいしゃ]{間[ま]に合[あ]った}？
-  translation: Were you on time for work today?
+  translation: Did you make it to work on time today?
   source: tatoeba:172065
   voice: female
 
@@ -353,7 +353,7 @@
 - id: hiraku
   word: 開[ひら]く
   type: godan
-  meaning: to open; to hold (an event)
+  meaning: to open (a book, a file, a shop); to hold (an event)
   sentence: 三十[さんじゅっ]ページを{開[ひら]いて}ください。
   translation: Please open to page thirty.
   voice: mature-female

@@ -197,7 +197,7 @@
   word: 牛丼[ぎゅうどん]
   meaning: bowl of rice topped with beef
   sentence: "{牛丼[ぎゅうどん]}なら安[やす]くて早[はや]いよ。"
-  translation: Beef bowls are cheap and quick.
+  translation: A beef bowl would be cheap and quick.
   voice: male
   note: "丼 (どん) is a bowl of rice with a topping: カツ丼 (pork cutlet), 天丼 (tempura)."
 
@@ -206,7 +206,7 @@
   type: suru
   meaning: recording (video, TV)
   sentence: 昨日[きのう]のドラマ、{録画[ろくが]}した？
-  translation: Did you record yesterday's drama?
+  translation: Did you record yesterday's show?
   voice: male
 
 - id: mizugi

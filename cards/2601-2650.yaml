@@ -3,7 +3,7 @@
   type: godan
   meaning: to dig
   sentence: 犬[いぬ]が庭[にわ]に穴[あな]を{掘[ほ]っちゃった}。
-  translation: The dog dug a hole in the garden.
+  translation: The dog dug a hole in the yard.
   source: tatoeba:101988
   voice: female
 
@@ -268,7 +268,7 @@
 - id: housou
   word: 放送[ほうそう]
   type: suru
-  meaning: broadcast, airing
+  meaning: broadcast, airing; announcement (over loudspeakers)
   sentence: あの番組[ばんぐみ]、いつ{放送[ほうそう]}するの？
   translation: When does that show air?
   voice: mature-female
@@ -354,9 +354,9 @@
 
 - id: kakari
   word: 係[かかり]
-  meaning: the person on duty, being in charge of (a task)
+  meaning: person in charge (of a task), staff member
   sentence: "{係[かかり]}の人[ひと]に聞[き]いてください。"
-  translation: Please ask the person on duty.
+  translation: Please ask the staff member in charge.
   voice: mature-male
 
 - id: hodou
@@ -383,7 +383,7 @@
 
 - id: koibito
   word: 恋人[こいびと]
-  meaning: boyfriend or girlfriend, lover
+  meaning: boyfriend or girlfriend, partner
   sentence: "{恋人[こいびと]}ができたんだって？"
   translation: I hear you're seeing someone?
   voice: mature-male

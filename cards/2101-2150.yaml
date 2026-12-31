@@ -28,7 +28,7 @@
   type: suru
   meaning: check-in
   sentence: "{チェックイン}は三時[さんじ]からです。"
-  translation: Check-in is from three.
+  translation: Check-in starts at three.
   voice: mature-female
 
 - id: mikata
@@ -108,7 +108,7 @@
   word: 牛肉[ぎゅうにく]
   meaning: beef
   sentence: "{牛肉[ぎゅうにく]}って最近[さいきん]高[たか]いよね。"
-  translation: Beef has become expensive lately, hasn't it?
+  translation: Beef's gotten so expensive lately, hasn't it?
   voice: mature-female
 
 - id: madamada
@@ -130,9 +130,9 @@
 
 - id: darui
   word: だるい
-  meaning: sluggish, heavy (of the body)
+  meaning: sluggish, heavy (of the body); a drag, too much trouble (casual)
   sentence: 体[からだ]が{だるい}。風邪[かぜ]っぽいなあ。
-  translation: My body feels heavy. I think I'm coming down with a cold.
+  translation: I feel so sluggish. I think I'm coming down with a cold.
   voice: male
   sentence_accent: カラダガ ダル＼イ カゼッポ＼イナア
   sentence_note: "っぽい means \"-ish, seems like\": 風邪っぽい (feeling a cold coming), 子供っぽい (childish)."
@@ -141,7 +141,7 @@
   word: 謎[なぞ]
   meaning: mystery, riddle
   sentence: あの人[ひと]は{謎[なぞ]}が多[おお]いね。
-  translation: There's a lot of mystery about that person.
+  translation: That person's a real mystery.
   voice: mature-female
 
 - id: mori
@@ -163,7 +163,7 @@
   word: 港[みなと]
   meaning: harbor, port
   sentence: "{港[みなと]}まで散歩[さんぽ]してきたよ。"
-  translation: I walked to the harbor.
+  translation: I took a walk down to the harbor.
   voice: male
 
 - id: yousu
@@ -274,7 +274,7 @@
 - id: saitei
   word: 最低[さいてい]
   type: na
-  meaning: awful (person, behavior); the lowest, at least
+  meaning: awful, the worst (person, behavior); the lowest; at least
   sentence: あいつ、{最低[さいてい]}だね。
   translation: That guy's awful.
   source: tatoeba:10100139
@@ -304,9 +304,9 @@
 
 - id: takuhaibin
   word: 宅配便[たくはいびん]
-  meaning: parcel delivery (service)
+  meaning: package delivery (service)
   sentence: "{宅配便[たくはいびん]}です！"
-  translation: Parcel delivery!
+  translation: Package delivery!
   voice: male
 
 - id: tokkuni

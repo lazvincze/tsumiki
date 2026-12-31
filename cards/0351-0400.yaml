@@ -3,7 +3,7 @@
   type: godan
   meaning: to die
   sentence: "{死[し]んだら}どうなるんだろう？"
-  translation: What happens when we die?
+  translation: I wonder what happens when we die.
   source: tatoeba:8584542
   voice: mature-male
   sentence_note: だろう with a question word means "I wonder …".
@@ -20,7 +20,7 @@
   type: godan
   meaning: to hurry
   sentence: "{急[いそ]いで}！もう時間[じかん]ないよ。"
-  translation: Hurry! We're out of time.
+  translation: Hurry! We're running out of time.
   voice: mature-female
 
 - id: atchi
@@ -163,9 +163,9 @@
 
 - id: shouganai
   word: しょうがない
-  meaning: it can't be helped, there's no choice
+  meaning: there's nothing you can do about it, it can't be helped
   sentence: もう終[お]わったことだし、{しょうがない}よ。
-  translation: It's over and done with, so it can't be helped.
+  translation: It's over and done with, so there's nothing you can do about it.
   voice: mature-female
   sentence_accent: モ＼オ オワッタコト＼ダシ ショオガナ＼イヨ
 
@@ -287,7 +287,7 @@
 
 - id: okashii
   word: おかしい
-  meaning: strange, odd; funny
+  meaning: strange, odd, not right; funny (laughable)
   sentence: なんか{おかしくない}？
   translation: Isn't something a bit off?
   voice: mature-male
@@ -312,7 +312,7 @@
   type: godan
   meaning: to be decided
   sentence: いつ来[く]るか{決[き]まったら}教[おし]えて。
-  translation: Let me know once it's decided when you're coming.
+  translation: Let me know once you've decided when you're coming.
   source: tatoeba:3685593
   voice: male
 
@@ -375,7 +375,7 @@
   word: 基本[きほん]
   meaning: basics, foundation; basically
   sentence: まずは{基本[きほん]}から。
-  translation: Let's start from the basics.
+  translation: Let's start with the basics.
   source: tatoeba:10650598
   voice: mature-female
 
@@ -393,7 +393,7 @@
   type: na
   meaning: rude; excuse me (when leaving or entering)
   sentence: じゃあ、お先[さき]に{失礼[しつれい]}します。
-  translation: Well then, I'll be heading off.
+  translation: Well, I'll be heading out.
   source: tatoeba:205818
   voice: female
   sentence_note: お先に失礼します is the usual phrase when you leave work before others.

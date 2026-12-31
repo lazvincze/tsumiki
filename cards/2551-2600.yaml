@@ -69,7 +69,7 @@
   type: na
   meaning: serious, in earnest (stronger than 真面目)
   sentence: ちょっと、{真剣[しんけん]}に聞[き]いてよ。
-  translation: Come on, listen to me seriously.
+  translation: Come on, take what I'm saying seriously.
   voice: mature-female
 
 - id: jogingu
@@ -143,9 +143,9 @@
 
 - id: myouji
   word: 名字[みょうじ]
-  meaning: family name
+  meaning: last name, family name
   sentence: この{名字[みょうじ]}、何[なん]て読[よ]むんですか？
-  translation: How do you read this family name?
+  translation: How do you read this last name?
   voice: mature-male
   sentence_accent: コノミョ＼オジ ナ＼ンテ ヨ＼ムンデスカ
 
@@ -287,9 +287,9 @@
 - id: hosu
   word: 干[ほ]す
   type: godan
-  meaning: to hang out to dry
+  meaning: to hang out (to dry or to air)
   sentence: 布団[ふとん]、{干[ほ]しといて}。
-  translation: Hang the futon out to dry, please.
+  translation: Hang the futon out to air, please.
   voice: male
   sentence_accent: フトン ホ＼シトイテ
 
@@ -343,7 +343,7 @@
 - id: tatakau
   word: 戦[たたか]う
   type: godan
-  meaning: to fight
+  meaning: to fight (in a battle, a match, against an illness)
   sentence: 最後[さいご]まで{戦[たたか]おう}！
   translation: Let's fight to the end!
   source: tatoeba:170547

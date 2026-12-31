@@ -18,7 +18,7 @@
   type: godan
   meaning: to swim
   sentence: 海[うみ]で{泳[およ]ぎたい}な。
-  translation: I want to swim in the sea.
+  translation: I want to swim in the ocean.
   voice: male
   sentence_accent: ウ＼ミデ オヨギタ＼イナ
 
@@ -58,7 +58,7 @@
 - id: kenka
   word: 喧嘩[けんか]
   type: suru
-  meaning: fight, quarrel
+  meaning: argument, fight (with words or fists)
   sentence: "{喧嘩[けんか]}はやめて！"
   translation: Stop fighting!
   source: tatoeba:175417
@@ -70,7 +70,7 @@
   type: godan
   meaning: to punch, to hit (a person)
   sentence: 喧嘩[けんか]しても、{殴[なぐ]っちゃ}ダメだよ。
-  translation: Even if you're having an argument, you mustn't hit anyone.
+  translation: Even if you're having an argument, you can't hit anyone.
   voice: mature-female
 
 - id: koshou
@@ -146,7 +146,7 @@
   type: na
   meaning: unnecessary, uncalled for; all the more
   sentence: "{余計[よけい]}なこと言[い]わないでよ。"
-  translation: Don't go saying unnecessary things.
+  translation: Don't go saying things you don't need to.
   voice: female
 
 - id: uketsuke
@@ -158,7 +158,7 @@
 
 - id: osoroshii
   word: 恐[おそ]ろしい
-  meaning: terrible, terrifying
+  meaning: terrifying, frightening
   sentence: 考[かんが]えるだけで{恐[おそ]ろしい}。
   translation: It's terrifying just to think about.
   voice: mature-male
@@ -186,7 +186,7 @@
 
 - id: kouhai
   word: 後輩[こうはい]
-  meaning: junior (younger student or colleague)
+  meaning: someone who started after you (at school, work or a club)
   sentence: あの子[こ]は大学[だいがく]の{後輩[こうはい]}だよ。
   translation: She was a few years below me in college.
   voice: male

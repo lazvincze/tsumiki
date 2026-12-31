@@ -56,7 +56,7 @@
   word: ほとんど
   meaning: almost all, mostly; (with negative) hardly
   sentence: 昨日[きのう]は{ほとんど}寝[ね]てない。
-  translation: I hardly slept yesterday.
+  translation: I hardly slept last night.
   voice: female
   sentence_accent: キノ＼オワ ホト＼ンド ネテナイ
 
@@ -74,6 +74,7 @@
   translation: I can't cook at all.
   voice: mature-female
   sentence_accent: リョ＼オリワ マッタク デキ＼ナインデス
+  note: On its own, まったく！ is a sigh of annoyance, like "honestly!".
 
 - id: konbanwa
   word: こんばんは
@@ -102,7 +103,7 @@
 - id: raku
   word: 楽[らく]
   type: na
-  meaning: easy, comfortable
+  meaning: easy (little effort), comfortable
   sentence: こっちの方[ほう]が{楽[らく]}だよ。
   translation: This way is easier.
   voice: mature-female
@@ -126,7 +127,7 @@
   word: 彼[かれ]
   meaning: he, him; boyfriend
   sentence: "{彼[かれ]}とはもう会[あ]ってないよ。"
-  translation: I'm not seeing him anymore.
+  translation: I don't see him anymore.
   voice: female
 
 - id: oku-back
@@ -266,7 +267,7 @@
 - id: imeeji
   word: イメージ
   type: suru
-  meaning: image, impression
+  meaning: idea one has of something, image, impression
   sentence: "{イメージ}と全然[ぜんぜん]違[ちが]った。"
   translation: It was totally different from what I had imagined.
   voice: mature-female
@@ -305,7 +306,7 @@
 - id: komaru
   word: 困[こま]る
   type: godan
-  meaning: to be in trouble, to have a problem
+  meaning: to have a problem, to be stuck, to not know what to do
   sentence: "{困[こま]った}ことがあったら言[い]ってね。"
   translation: Let me know if you have any trouble.
   voice: mature-female
@@ -341,7 +342,7 @@
   word: 鍵[かぎ]
   meaning: key, lock
   sentence: "{鍵[かぎ]}、ちゃんとかけた？"
-  translation: Did you lock the door properly?
+  translation: Did you make sure to lock the door?
   voice: female
   sentence_note: 鍵をかける means "to lock".
 

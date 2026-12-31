@@ -45,7 +45,7 @@
 - id: houkoku
   word: 報告[ほうこく]
   type: suru
-  meaning: report
+  meaning: reporting back, report
   sentence: 結果[けっか]はすぐ{報告[ほうこく]}してください。
   translation: Please report the results right away.
   voice: female
@@ -68,7 +68,7 @@
 - id: hanareru
   word: 離[はな]れる
   type: ichidan
-  meaning: to be apart, to be away from
+  meaning: to move away, to leave; to be apart
   sentence: もう少[すこ]し{離[はな]れて}立[た]って。
   translation: Stand a little farther away.
   voice: mature-male
@@ -84,10 +84,10 @@
   word: 仲[なか]
   meaning: relationship (between people)
   sentence: クラスに{仲[なか]}がいい人[ひと]いる？
-  translation: Is there anyone in your class you get along with?
+  translation: Are you close with anyone in your class?
   source: tatoeba:3589670
   voice: mature-male
-  sentence_note: 仲がいい means "to get along well".
+  sentence_note: 仲がいい means "to be close, to get along well".
 
 - id: naku
   word: 泣[な]く
@@ -118,7 +118,7 @@
   type: ichidan
   meaning: to tidy up, to put away
   sentence: 早[はや]く部屋[へや]{片付[かたづ]けて}。
-  translation: Hurry up and tidy your room.
+  translation: Hurry up and clean up your room.
   voice: mature-male
 
 - id: shokuji
@@ -126,14 +126,14 @@
   type: suru
   meaning: meal, having a meal
   sentence: 今度[こんど]、お{食事[しょくじ]}でもどうですか？
-  translation: Would you like to have a meal together sometime?
+  translation: Would you like to go out for a meal sometime?
   voice: female
 
 - id: subete
   word: 全[すべ]て
   meaning: all, everything (more formal)
   sentence: この人[ひと]の本[ほん]は{全[すべ]て}読[よ]みました。
-  translation: I've read all of this person's books.
+  translation: I've read all of this author's books.
   source: tatoeba:10508868
   voice: mature-male
 
@@ -184,7 +184,7 @@
 
 - id: bai
   word: 倍[ばい]
-  meaning: times, -fold; double
+  meaning: double, twice as much; (after a number) times, -fold
   sentence: 値段[ねだん]が{倍[ばい]}になってる。
   translation: The price has doubled.
   voice: male
@@ -207,9 +207,9 @@
 
 - id: pointo
   word: ポイント
-  meaning: point
+  meaning: key point, point
   sentence: "{ポイント}は三[みっ]つあります。"
-  translation: There are three points.
+  translation: There are three key points.
   voice: mature-female
   note: Also the points collected on a ポイントカード in shops.
 
@@ -227,7 +227,7 @@
   type: ichidan
   meaning: to lower; to clear away (dishes)
   sentence: お皿[さら]を{下[さ]げて}ください。
-  translation: Please take these dishes away.
+  translation: Could you clear these plates, please?
   source: tatoeba:9207349
   voice: mature-female
 
@@ -319,7 +319,7 @@
   type: ichidan
   meaning: to go over, to exceed
   sentence: 百人[ひゃくにん]は{超[こ]えてる}よ。
-  translation: There are more than a hundred people.
+  translation: There are easily over a hundred people.
   voice: mature-male
   note: For crossing a mountain or a border it is written 越える.
 

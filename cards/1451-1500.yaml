@@ -16,7 +16,7 @@
 - id: kamau
   word: 構[かま]う
   type: godan
-  meaning: to mind, to care about
+  meaning: to mind (mostly in the negative); to give (someone) attention
   sentence: 私[わたし]は{構[かま]わない}よ。
   translation: I don't mind.
   voice: female
@@ -73,7 +73,7 @@
   type: godan
   meaning: to pick up, to find (something on the ground)
   sentence: これ、駅[えき]で{拾[ひろ]った}んだけど。
-  translation: I found this at the station.
+  translation: Um, I found this at the station…
   voice: mature-male
 
 - id: makaseru
@@ -111,7 +111,7 @@
 - id: daietto
   word: ダイエット
   type: suru
-  meaning: diet
+  meaning: diet, trying to lose weight
   sentence: 明日[あした]から{ダイエット}する！
   translation: I'm starting a diet tomorrow!
   voice: mature-female
@@ -189,7 +189,7 @@
 - id: kensa
   word: 検査[けんさ]
   type: suru
-  meaning: test, examination (medical), inspection
+  meaning: medical test, checkup; inspection
   sentence: "{検査[けんさ]}、どうだった？"
   translation: How did the tests go?
   voice: mature-male
@@ -227,7 +227,7 @@
 - id: shiawase
   word: 幸[しあわ]せ
   type: na
-  meaning: happiness; happy
+  meaning: happy (deeply content); happiness
   sentence: 今[いま]、すごく{幸[しあわ]せ}。
   translation: I'm so happy right now.
   voice: male
@@ -335,7 +335,7 @@
 
 - id: akarui
   word: 明[あか]るい
-  meaning: bright, light; cheerful
+  meaning: bright, well-lit; cheerful
   sentence: この部屋[へや]は{明[あか]るくて}いいね。
   translation: This room is nice and bright.
   voice: mature-male

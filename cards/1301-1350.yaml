@@ -139,7 +139,7 @@
 - id: tokui
   word: 得意[とくい]
   type: na
-  meaning: good at, one's strong point
+  meaning: good at, one's strong point (also said about yourself, unlike 上手)
   sentence: 計算[けいさん]は{得意[とくい]}だよ。
   translation: I'm good with numbers.
   source: tatoeba:107957
@@ -222,7 +222,7 @@
 
 - id: eakon
   word: エアコン
-  meaning: air conditioner
+  meaning: air conditioner (for cooling and heating)
   sentence: "{エアコン}つけてもいい？"
   translation: Can I turn on the air conditioner?
   voice: female

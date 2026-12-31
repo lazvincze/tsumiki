@@ -46,7 +46,7 @@
   word: 君[きみ]
   meaning: you (familiar, to equals or juniors)
   sentence: "{君[きみ]}なら大丈夫[だいじょうぶ]だよ。"
-  translation: You'll be fine.
+  translation: Knowing you, you'll be fine.
   voice: mature-male
 
 - id: tatsu-pass
@@ -82,7 +82,7 @@
 
 - id: gakusei
   word: 学生[がくせい]
-  meaning: student
+  meaning: student (mostly in college)
   sentence: "{学生[がくせい]}の時[とき]はよく飲[の]んでたなあ。"
   translation: I used to drink a lot when I was a student.
   voice: mature-male
@@ -143,7 +143,7 @@
   type: godan
   meaning: to take (a person somewhere)
   sentence: 子供[こども]、病院[びょういん]に{連[つ]れて行[い]って}くるね。
-  translation: I'm going to take the kid to the hospital.
+  translation: I'm taking the kid to the doctor. I'll be back.
   voice: mature-female
   note: 連れて来る means "to bring (a person)".
 
@@ -173,7 +173,7 @@
   word: 状態[じょうたい]
   meaning: state, condition
   sentence: 今[いま]の{状態[じょうたい]}じゃ無理[むり]だよ。
-  translation: It's impossible in its current state.
+  translation: It's not going to work the way things are now.
   voice: female
 
 - id: jouhou
@@ -187,7 +187,7 @@
   word: 笑顔[えがお]
   meaning: smile, smiling face
   sentence: みんな、いい{笑顔[えがお]}だね！
-  translation: What lovely smiles, everyone!
+  translation: Great smiles, everyone!
   voice: male
 
 - id: irassharu

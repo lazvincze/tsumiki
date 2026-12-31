@@ -10,7 +10,7 @@
   word: 缶[かん]
   meaning: can (for drinks, food)
   sentence: "{缶[かん]}ビール買[か]ってきて。"
-  translation: Go and buy some cans of beer.
+  translation: Go buy some cans of beer, will you?
   voice: mature-male
 
 - id: jimaku
@@ -24,7 +24,7 @@
   word: 近所[きんじょ]
   meaning: neighborhood, neighbors
   sentence: "{近所[きんじょ]}の人[ひと]に聞[き]いたんだけど。"
-  translation: I heard this from a neighbor.
+  translation: So, I heard this from a neighbor…
   voice: mature-female
 
 - id: koutsuu
@@ -59,7 +59,7 @@
 
 - id: iyahon
   word: イヤホン
-  meaning: earphones
+  meaning: earphones, earbuds
   sentence: "{イヤホン}してて聞[き]こえなかった。"
   translation: I had my earphones in and didn't hear you.
   voice: female
@@ -177,7 +177,7 @@
   word: ぐるぐる
   meaning: round and round
   sentence: ずっと同[おな]じ場所[ばしょ]を{ぐるぐる}回[まわ]ってるよ。
-  translation: We keep going round and round the same place.
+  translation: We've been going around in circles this whole time.
   voice: mature-male
 
 - id: adana
@@ -279,7 +279,7 @@
   type: godan
   meaning: to wring, to squeeze
   sentence: タオル、ちゃんと{絞[しぼ]って}ね。
-  translation: Wring out the towel properly.
+  translation: Wring out the towel well, OK?
   source: tatoeba:13155643
   voice: mature-female
 
@@ -303,7 +303,7 @@
   word: お世話[せわ]になりました
   meaning: thank you for everything you have done
   sentence: 長[なが]い間[あいだ]、{お世話[せわ]になりました}。
-  translation: Thank you for everything over all this time.
+  translation: Thank you for everything over the years.
   voice: mature-female
   accent: [2, 3]
   note: Said when leaving a job, a school or a host.
@@ -328,9 +328,9 @@
 
 - id: tsugou
   word: 都合[つごう]
-  meaning: one's convenience, whether the time suits
+  meaning: one's convenience, whether a time works for someone
   sentence: "{都合[つごう]}のいい日[ひ]を教[おし]えて。"
-  translation: Let me know which day suits you.
+  translation: Let me know what day works for you.
   voice: mature-female
 
 - id: jisa

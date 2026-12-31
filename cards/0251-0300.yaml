@@ -1,6 +1,6 @@
 - id: douzo
   word: どうぞ
-  meaning: please, go ahead
+  meaning: go ahead, please (when offering, not when asking); here you are
   sentence: "{どうぞ}、入[はい]ってください。"
   translation: Please, come in.
   voice: male
@@ -130,7 +130,7 @@
   word: 最後[さいご]
   meaning: last, the end
   sentence: "{最後[さいご]}に会[あ]ったのはいつ？"
-  translation: When did you last meet?
+  translation: When was the last time you saw each other?
   source: tatoeba:11013809
   voice: male
 
@@ -299,7 +299,7 @@
   word: 会社[かいしゃ]
   meaning: company, office
   sentence: "{会社[かいしゃ]}まで車[くるま]で行[い]ってます。"
-  translation: I go to the office by car.
+  translation: I drive to the office.
   voice: mature-female
 
 - id: aruku
@@ -394,5 +394,5 @@
   type: godan
   meaning: to sell
   sentence: 車[くるま]、{売[う]っちゃった}の？
-  translation: Did you sell your car?
+  translation: You sold your car?
   voice: mature-female

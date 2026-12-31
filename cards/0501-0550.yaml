@@ -57,7 +57,7 @@
   type: godan
   meaning: to fly; to jump
   sentence: あ、何[なに]か{飛[と]んでる}。
-  translation: Oh, something's flying.
+  translation: Oh, there's something flying around.
   voice: female
 
 - id: oniisan
@@ -344,7 +344,7 @@
 
 - id: nama
   word: 生[なま]
-  meaning: raw, fresh; live
+  meaning: raw, fresh; live (music, TV); draft (beer)
   sentence: これ、{生[なま]}で食[た]べても大丈夫[だいじょうぶ]？
   translation: Is it OK to eat this raw?
   source: tatoeba:8743355
@@ -368,7 +368,7 @@
 - id: okoru
   word: 怒[おこ]る
   type: godan
-  meaning: to get angry
+  meaning: to get angry; to scold, to yell at
   sentence: まだ{怒[おこ]ってる}？
   translation: Are you still angry?
   voice: mature-male

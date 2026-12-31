@@ -33,7 +33,7 @@
   type: suru
   meaning: tasting (to check the flavor)
   sentence: ちょっと{味見[あじみ]}してくれる？
-  translation: Can you have a taste for me?
+  translation: Can you taste this for me?
   voice: mature-female
 
 - id: batabata
@@ -74,7 +74,7 @@
   word: ダサい
   meaning: uncool, tacky
   sentence: その服[ふく]、ちょっと{ダサくない}？
-  translation: Isn't that outfit a bit uncool?
+  translation: Isn't that outfit kind of tacky?
   voice: male
   sentence_accent: ソノ フク チョ＼ット ダサ＼クナイ
   note: Blunt, so only for close friends.
@@ -132,7 +132,7 @@
   type: ichidan
   meaning: to have (problems, debts); to hold in one's arms
   sentence: 一人[ひとり]で{抱[かか]えない}でね。
-  translation: Don't carry it all by yourself.
+  translation: Don't try to deal with it all on your own, OK?
   voice: mature-female
 
 - id: nisemono
@@ -211,9 +211,9 @@
 
 - id: nijikai
   word: 二次会[にじかい]
-  meaning: second party (after the first one ends)
+  meaning: after-party (at a second place, after the first party ends)
   sentence: "{二次会[にじかい]}行[い]く人[ひと]！"
-  translation: Who's coming to the second round?
+  translation: Who's coming to the after-party?
   voice: male
   accent: 2
 
@@ -302,7 +302,7 @@
   word: 店内[てんない]
   meaning: inside the shop
   sentence: "{店内[てんない]}でお召[め]し上[あ]がりですか？"
-  translation: Will you be eating in?
+  translation: Will that be for here?
   voice: mature-female
   sentence_note: Staff ask this in cafés and fast-food places. The other choice is お持ち帰り (おもちかえり).
 

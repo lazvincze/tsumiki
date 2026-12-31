@@ -190,7 +190,7 @@
 - id: tsuku
   word: 付[つ]く
   type: godan
-  meaning: to be attached, to stick; to come on
+  meaning: to be attached, to stick; to come on (a light)
   sentence: 何[なに]か{付[つ]いてる}よ。
   translation: You've got something on you.
   voice: mature-female
@@ -310,9 +310,9 @@
 
 - id: konomae
   word: この前[まえ]
-  meaning: the other day; last time (like このあいだ)
+  meaning: the other day; last time
   sentence: "{この前[まえ]}の話[はなし]、どうなった？"
-  translation: What happened with that thing you told me the other day?
+  translation: What happened with that thing we talked about the other day?
   voice: mature-male
 
 - id: tsukeru

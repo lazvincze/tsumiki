@@ -12,6 +12,7 @@
   sentence: ちょっと{黙[だま]ってて}。
   translation: Be quiet for a second.
   voice: mature-male
+  note: Telling someone 黙って is blunt. 静かにして is softer.
 
 - id: omimai
   word: お見舞[みま]い
@@ -85,9 +86,9 @@
 
 - id: douryou
   word: 同僚[どうりょう]
-  meaning: colleague
+  meaning: coworker, colleague
   sentence: "{同僚[どうりょう]}が一人[ひとり]辞[や]めるんだって。"
-  translation: Apparently one of my colleagues is quitting.
+  translation: Apparently one of my coworkers is quitting.
   voice: female
 
 - id: fooku
@@ -230,7 +231,7 @@
 
 - id: gimon
   word: 疑問[ぎもん]
-  meaning: doubt, question (in one's mind)
+  meaning: question (in one's mind), doubt
   sentence: ずっと{疑問[ぎもん]}に思[おも]ってたんだけど。
   translation: There's something I've always wondered about.
   voice: mature-female
@@ -240,14 +241,14 @@
   type: suru
   meaning: visit (to a factory, a class …) to see how it works
   sentence: はい、{見学[けんがく]}だけでも大丈夫[だいじょうぶ]です。
-  translation: Yes, you're welcome to just have a look.
+  translation: Yes, you're welcome to just come and watch.
   voice: female
 
 - id: rouka
   word: 廊下[ろうか]
-  meaning: corridor, hallway
+  meaning: hallway, corridor
   sentence: "{廊下[ろうか]}は走[はし]らないで！"
-  translation: No running in the corridor!
+  translation: No running in the hallway!
   voice: mature-female
 
 - id: genin
@@ -283,7 +284,7 @@
   type: godan
   meaning: to spend (time)
   sentence: お正月[しょうがつ]は実家[じっか]で{過[す]ごす}の？
-  translation: Are you spending New Year at your parents' place?
+  translation: Are you spending New Year's at your parents' place?
   voice: mature-male
 
 - id: seifuku
@@ -356,7 +357,7 @@
   word: 気温[きおん]
   meaning: air temperature
   sentence: 明日[あした]の{気温[きおん]}、三十五度[さんじゅうごど]だって。
-  translation: They say it'll be 35 degrees tomorrow.
+  translation: They say the temperature will be 35°C (95°F) tomorrow.
   voice: mature-male
 
 - id: fuzakeru
@@ -366,6 +367,7 @@
   sentence: "{ふざけないで}よ！"
   translation: Stop messing around!
   voice: mature-female
+  sentence_note: Also said in real anger, like "Are you kidding me?!"
 
 - id: heikin
   word: 平均[へいきん]

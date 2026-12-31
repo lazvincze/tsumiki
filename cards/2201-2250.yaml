@@ -1,8 +1,8 @@
 - id: ensoku
   word: 遠足[えんそく]
-  meaning: school outing
+  meaning: field trip, school outing
   sentence: 明日[あした]の{遠足[えんそく]}、雨[あめ]だったらどうしよう。
-  translation: What if it rains on the school trip tomorrow?
+  translation: What if it rains on the field trip tomorrow?
   voice: female
 
 - id: yuubinkyoku
@@ -150,9 +150,9 @@
 
 - id: mochi
   word: 餅[もち]
-  meaning: rice cake (made of pounded rice)
+  meaning: mochi, rice cake (made of pounded rice)
   sentence: お{餅[もち]}、何個[なんこ]食[た]べる？
-  translation: How many rice cakes will you have?
+  translation: How many pieces of mochi do you want?
   voice: mature-male
 
 - id: kezuru
@@ -190,7 +190,7 @@
   word: 半額[はんがく]
   meaning: half price
   sentence: これ、{半額[はんがく]}だって！買[か]おう！
-  translation: This is half price! Let's buy it!
+  translation: It says this is half price! Let's buy it!
   voice: male
 
 - id: jishin-confidence
@@ -257,7 +257,7 @@
   word: 電源[でんげん]
   meaning: power (switch), power supply
   sentence: "{電源[でんげん]}、入[はい]ってる？"
-  translation: Is it switched on?
+  translation: Is the power on?
   voice: male
 
 - id: kinen
@@ -265,7 +265,7 @@
   type: suru
   meaning: no smoking; quitting smoking
   sentence: ここは{禁煙[きんえん]}ですよ。
-  translation: It's no smoking here.
+  translation: There's no smoking here.
   voice: mature-female
 
 - id: honmono

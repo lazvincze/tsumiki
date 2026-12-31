@@ -2,7 +2,7 @@
   word: ちょうだい
   meaning: please give me; please (do) (casual)
   sentence: 紙[かみ]一枚[いちまい]{ちょうだい}。
-  translation: Give me a piece of paper.
+  translation: Can I have a piece of paper?
   voice: female
 
 - id: fukuro
@@ -17,9 +17,9 @@
 - id: magaru
   word: 曲[ま]がる
   type: godan
-  meaning: to turn, to bend
+  meaning: to turn (a corner, left or right); to bend
   sentence: 左[ひだり]に{曲[ま]がって}ください。
-  translation: Please turn to the left.
+  translation: Please turn left.
   source: tatoeba:13152284
   voice: mature-male
   sentence_accent: ヒダリニ マガッテクダサ＼イ
@@ -86,9 +86,9 @@
 
 - id: sorosoro
   word: そろそろ
-  meaning: soon, about time
+  meaning: it's about time (to do something), soon
   sentence: "{そろそろ}帰[かえ]ろうか。"
-  translation: Shall we head home soon?
+  translation: Shall we start heading home?
   voice: mature-female
   sentence_accent: ソ＼ロソロ カエロ＼オカ
 
@@ -117,9 +117,9 @@
 
 - id: nimotsu
   word: 荷物[にもつ]
-  meaning: luggage, baggage; package
+  meaning: bags, things you have with you; luggage; package
   sentence: "{荷物[にもつ]}はここに置[お]いてください。"
-  translation: Please leave your luggage here.
+  translation: Please put your things here.
   voice: female
 
 - id: kaban
@@ -323,7 +323,7 @@
   word: ありがたい
   meaning: much appreciated, something to be thankful for
   sentence: 親[おや]って{ありがたい}ですね。
-  translation: Parents are something to be thankful for, aren't they?
+  translation: You really come to appreciate your parents, don't you?
   source: tatoeba:11047882
   voice: male
 

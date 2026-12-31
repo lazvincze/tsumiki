@@ -1,9 +1,9 @@
 - id: aho
   word: アホ
   type: na
-  meaning: idiot, silly (milder, common in Kansai)
+  meaning: idiot, silly (common in Kansai)
   sentence: "{アホ}なこと言[い]うなよ。"
-  translation: Don't talk nonsense.
+  translation: Don't say stupid stuff like that.
   voice: mature-male
   note: In Kansai it is milder than バカ, elsewhere it can sound harsher.
   sentence_note: な after a dictionary form means "don't" (blunt, mostly male).
@@ -33,7 +33,7 @@
   word: 観光客[かんこうきゃく]
   meaning: tourist
   sentence: 最近[さいきん]、{観光客[かんこうきゃく]}が多[おお]いね。
-  translation: There are a lot of tourists lately.
+  translation: There have been a lot of tourists lately.
   voice: mature-male
 
 - id: ayashii
@@ -272,7 +272,7 @@
   type: suru
   meaning: understanding, agreeing (formal)
   sentence: はい、{承知[しょうち]}しました。
-  translation: Certainly, understood.
+  translation: Yes, understood.
   voice: male
   note: 承知しました ("certainly, understood") is said to customers and bosses. More formal than わかりました.
 

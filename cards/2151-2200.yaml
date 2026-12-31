@@ -114,7 +114,7 @@
   word: おそらく
   meaning: probably, most likely (formal)
   sentence: "{おそらく}明日[あした]には届[とど]くと思[おも]います。"
-  translation: It will most likely arrive tomorrow.
+  translation: It will most likely arrive by tomorrow.
   voice: mature-female
 
 - id: oomori
@@ -141,7 +141,7 @@
 
 - id: otonashii
   word: おとなしい
-  meaning: quiet, well-behaved
+  meaning: quiet, gentle, well-behaved
   sentence: この犬[いぬ]は{おとなしい}から大丈夫[だいじょうぶ]。
   translation: This dog's gentle, so don't worry.
   source: tatoeba:11263436
@@ -216,9 +216,9 @@
 
 - id: chuuko
   word: 中古[ちゅうこ]
-  meaning: second-hand
+  meaning: used, second-hand
   sentence: "{中古[ちゅうこ]}だけど、きれいだよ。"
-  translation: It's second-hand, but it's in good shape.
+  translation: It's used, but it's in good shape.
   voice: male
 
 - id: koucha
@@ -253,7 +253,7 @@
 - id: yabureru
   word: 破[やぶ]れる
   type: ichidan
-  meaning: to tear, to get ripped
+  meaning: to get torn, to get ripped
   sentence: ズボン、{破[やぶ]れてる}よ。
   translation: Your pants are ripped.
   voice: female

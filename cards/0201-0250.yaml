@@ -73,7 +73,7 @@
   word: 行[い]ってらっしゃい
   meaning: have a good day; see you later (to someone leaving home)
   sentence: "{行[い]ってらっしゃい}。早[はや]く帰[かえ]ってきてね。"
-  translation: See you later. Come home soon, OK?
+  translation: See you later. Come home early, OK?
   voice: mature-female
   note: The answer to 行ってきます.
 
@@ -240,7 +240,7 @@
   word: お金[かね]
   meaning: money
   sentence: "{お金[かね]}全部[ぜんぶ]使[つか]っちゃったの？"
-  translation: Did you spend all your money?
+  translation: You spent all your money?
   source: tatoeba:9964410
   voice: female
   sentence_note: 使っちゃった is short for 使ってしまった, "ended up using" or "used up".
@@ -399,7 +399,7 @@
   sentence: "{すみません}、これください。"
   translation: Excuse me, I'll take this one, please.
   voice: mature-female
-  note: Often すいません when speaking.
+  note: Often すいません when speaking. To strangers and at work this is the usual apology, because ごめんなさい is more personal.
 
 - id: onegaishimasu
   word: お願[ねが]いします

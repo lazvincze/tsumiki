@@ -15,7 +15,7 @@
 - id: kininaru
   word: 気[き]になる
   type: godan
-  meaning: to be on one's mind, to be curious about
+  meaning: to be on one's mind, to be curious about; to bother (a noise, a smell)
   sentence: ずっと{気[き]になってた}んだよね。
   translation: I've been wondering about it for a long time.
   voice: mature-female
@@ -122,7 +122,7 @@
 - id: suu
   word: 吸[す]う
   type: godan
-  meaning: to breathe in; to smoke
+  meaning: to smoke; to breathe in, to suck
   sentence: 外[そと]で{吸[す]って}ください。
   translation: Please smoke outside.
   voice: male

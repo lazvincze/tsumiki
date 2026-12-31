@@ -126,7 +126,7 @@
   type: godan
   meaning: to give up (a seat), to let someone have
   sentence: あの人[ひと]に席[せき]{譲[ゆず]ろう}よ。
-  translation: Let's give up a seat for that person.
+  translation: Let's give that person our seat.
   voice: male
 
 - id: kikkake
@@ -138,7 +138,7 @@
 
 - id: kaette
   word: かえって
-  meaning: on the contrary, if anything
+  meaning: if anything, actually (the opposite of what was intended)
   sentence: 手伝[てつだ]うと{かえって}邪魔[じゃま]かな。
   translation: Would I just get in the way if I helped?
   voice: male
@@ -169,9 +169,9 @@
 
 - id: undoukai
   word: 運動会[うんどうかい]
-  meaning: sports day
+  meaning: sports day (a yearly school event, like field day)
   sentence: "{運動会[うんどうかい]}、晴[は]れるといいね。"
-  translation: I hope it's sunny for the sports day.
+  translation: I hope it's sunny for sports day.
   voice: mature-male
 
 - id: koutai
@@ -269,7 +269,7 @@
   word: 大[たい]して
   meaning: (not) very, (not) particularly (plays something down)
   sentence: "{大[たい]して}難[むずか]しくないよ。"
-  translation: It's not very difficult.
+  translation: It's not that hard.
   source: tatoeba:11660439
   voice: mature-male
   sentence_accent: タ＼イシテ ムズカシ＼クナイヨ

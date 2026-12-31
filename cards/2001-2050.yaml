@@ -23,7 +23,7 @@
   word: ざっくり
   meaning: roughly, broadly (explaining, estimating)
   sentence: "{ざっくり}説明[せつめい]するね。"
-  translation: I'll explain it roughly.
+  translation: I'll give you a rough outline.
   voice: mature-male
 
 - id: guchi
@@ -309,7 +309,7 @@
   type: suru
   meaning: present, gift
   sentence: はい、誕生日[たんじょうび]{プレゼント}！
-  translation: Here, your birthday present!
+  translation: Here's your birthday present!
   voice: male
 
 - id: moriagaru
@@ -317,7 +317,7 @@
   type: godan
   meaning: to get lively, to have a great time (a group)
   sentence: 昨日[きのう]の飲[の]み会[かい]、{盛[も]り上[あ]がった}ね。
-  translation: We had a great time out drinking last night.
+  translation: We had a great time out drinking last night, didn't we?
   voice: male
 
 - id: jimu

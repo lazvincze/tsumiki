@@ -10,7 +10,7 @@
   word: 美味[おい]しい
   meaning: delicious, tasty
   sentence: すごく{美味[おい]しい}でしょ？
-  translation: It tastes very good, doesn't it?
+  translation: It's really good, right?
   source: tatoeba:9553167
   voice: mature-male
   note: Also written おいしい.
@@ -91,6 +91,7 @@
   translation: So what are you trying to say?
   source: tatoeba:11351777
   voice: mature-male
+  note: At the start of a reply it can sound impatient, like "as I said".
 
 - id: ni-two
   word: 二[に]
@@ -134,7 +135,7 @@
   word: へえ
   meaning: oh, really? (mild surprise or interest)
   sentence: "{へえ}、そうなんだ。"
-  translation: Oh, is that so?
+  translation: Oh, I didn't know that.
   voice: mature-male
 
 - id: aa-oh
@@ -273,13 +274,13 @@
   sentence: それ、もう{知[し]ってる}よ。
   translation: I already know that.
   voice: male
-  note: "\"I know\" is 知ってる, but \"I don't know\" is 知らない."
+  note: "\"I know\" is 知ってる, but \"I don't know\" is 知らない. As a reply, 知らない can sound cold. わからない is softer."
 
 - id: roku
   word: 六[ろく]
   meaning: six
   sentence: "{六時[ろくじ]}に行[い]くね。"
-  translation: I'll go at six.
+  translation: I'll be there at six.
   voice: mature-male
 
 - id: kou
@@ -351,7 +352,7 @@
   source: tatoeba:10589642
   voice: female
   note: Also written だめ or 駄目.
-  sentence_note: しちゃ is short for しては.
+  sentence_note: しちゃ is short for しては. 〜てはダメ means "must not".
 
 - id: nana
   word: 七[なな]

@@ -114,9 +114,9 @@
 - id: awateru
   word: 慌[あわ]てる
   type: ichidan
-  meaning: to panic, to be in a fluster
+  meaning: to get flustered, to rush; to panic
   sentence: "{慌[あわ]てなくて}いいよ。"
-  translation: There's no need to panic.
+  translation: No need to rush.
   source: tatoeba:9101661
   voice: female
 
@@ -141,7 +141,7 @@
   word: 点数[てんすう]
   meaning: score, marks
   sentence: テストの{点数[てんすう]}、どうだった？
-  translation: How was your test score?
+  translation: What score did you get on the test?
   voice: male
 
 - id: pekopeko

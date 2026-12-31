@@ -16,13 +16,13 @@
   word: 日帰[ひがえ]り
   meaning: day trip
   sentence: "{日帰[ひがえ]り}で行[い]ける温泉[おんせん]ある？"
-  translation: Is there a hot spring we can visit in a day?
+  translation: Is there a hot spring close enough for a day trip?
   voice: female
 
 - id: gorogoro
   word: ゴロゴロ
   type: suru
-  meaning: lazing around
+  meaning: lazing around; rumbling (thunder, stomach)
   sentence: 休[やす]みの日[ひ]は家[いえ]で{ゴロゴロ}してる。
   translation: On my days off I just laze around at home.
   voice: mature-male

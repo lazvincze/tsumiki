@@ -24,9 +24,9 @@
 
 - id: niwa
   word: 庭[にわ]
-  meaning: garden, yard
+  meaning: yard, garden
   sentence: "{庭[にわ]}に猫[ねこ]がいるよ。"
-  translation: There's a cat in the garden.
+  translation: There's a cat in the yard.
   voice: mature-female
 
 - id: osananajimi
@@ -132,7 +132,7 @@
 
 - id: kossori
   word: こっそり
-  meaning: secretly, on the quiet
+  meaning: secretly, on the sly
   sentence: "{こっそり}教[おし]えてあげる。"
   translation: I'll tell you in secret.
   voice: mature-female
@@ -246,7 +246,7 @@
   word: 上司[じょうし]
   meaning: (one's) boss
   sentence: "{上司[じょうし]}に怒[おこ]られた。"
-  translation: I got told off by my boss.
+  translation: My boss got mad at me.
   voice: female
 
 - id: buka
@@ -266,9 +266,9 @@
 
 - id: kantoku
   word: 監督[かんとく]
-  meaning: director (of a film); coach
+  meaning: director (of a movie); coach
   sentence: この{監督[かんとく]}の映画[えいが]、全部[ぜんぶ]見[み]たよ。
-  translation: I've seen all of this director's films.
+  translation: I've seen all of this director's movies.
   voice: male
 
 - id: fuufu
@@ -329,7 +329,7 @@
   word: 一人[ひとり]っ子[こ]
   meaning: only child
   sentence: "{一人[ひとり]っ子[こ]}だから、兄弟[きょうだい]が欲[ほ]しかったなあ。"
-  translation: I'm an only child, so I really wanted siblings.
+  translation: I'm an only child, so I always wanted a brother or sister.
   voice: mature-female
 
 - id: kansou
@@ -371,7 +371,7 @@
   type: na
   meaning: splendid, impressive, admirable; proper, full-fledged
   sentence: もう{立派[りっぱ]}な大人[おとな]だよ。
-  translation: You're a proper adult now.
+  translation: You're a full-fledged adult now.
   voice: mature-female
 
 - id: janken

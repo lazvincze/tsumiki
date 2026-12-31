@@ -229,7 +229,7 @@
   word: 明日[あした]
   meaning: tomorrow
   sentence: "{明日[あした]}また来[く]るね。"
-  translation: I'll come again tomorrow.
+  translation: I'll come back tomorrow.
   voice: mature-female
 
 - id: hirugohan
@@ -258,7 +258,7 @@
 
 - id: mondai
   word: 問題[もんだい]
-  meaning: problem, question
+  meaning: problem; question (on a test)
   sentence: それで{問題[もんだい]}ないよ。
   translation: That's no problem.
   voice: female

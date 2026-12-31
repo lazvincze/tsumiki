@@ -289,9 +289,9 @@
 
 - id: shoumikigen
   word: 賞味期限[しょうみきげん]
-  meaning: best-before date
+  meaning: best-by date
   sentence: この牛乳[ぎゅうにゅう]、{賞味[しょうみ]期限[きげん]}切[き]れてるよ。
-  translation: This milk is past its best-before date.
+  translation: This milk is past its best-by date.
   voice: male
 
 - id: senjitsu
@@ -366,9 +366,9 @@
 - id: sasu-umbrella
   word: さす
   type: godan
-  meaning: to put up (an umbrella)
+  meaning: to open, to hold (an umbrella)
   sentence: 傘[かさ]{ささない}の？濡[ぬ]れるよ。
-  translation: Aren't you putting up your umbrella? You'll get wet.
+  translation: Aren't you going to open your umbrella? You'll get wet.
   voice: mature-male
 
 - id: nagameru

@@ -102,7 +102,7 @@
 
 - id: shuugakuryokou
   word: 修学旅行[しゅうがくりょこう]
-  meaning: school trip
+  meaning: school trip (a big one lasting several days)
   sentence: "{修学[しゅうがく]旅行[りょこう]}、楽[たの]しかった？"
   translation: Did you have fun on your school trip?
   voice: mature-male
@@ -241,7 +241,7 @@
 - id: keikaku
   word: 計画[けいかく]
   type: suru
-  meaning: plan, planning
+  meaning: plan (worked out in detail), planning
   sentence: 旅行[りょこう]の{計画[けいかく]}を立[た]てようよ。
   translation: Let's plan our trip.
   voice: female
@@ -265,7 +265,7 @@
   word: ポケット
   meaning: pocket
   sentence: 鍵[かぎ]なら{ポケット}に入[はい]ってるよ。
-  translation: The keys are in my pocket.
+  translation: The keys? They're in my pocket.
   voice: mature-female
 
 - id: shorui
@@ -294,14 +294,14 @@
   word: つい
   meaning: (do something) without meaning to; just (a moment ago, yesterday …)
   sentence: "{つい}たくさん買[か]っちゃった。"
-  translation: I ended up buying a lot.
+  translation: I couldn't help myself and bought a lot.
   voice: mature-female
 
 - id: rekishi
   word: 歴史[れきし]
   meaning: history
   sentence: この店[みせ]、結構[けっこう]{歴史[れきし]}があるんだよ。
-  translation: This place has quite a history.
+  translation: This place has a long history, you know.
   voice: mature-male
 
 - id: anshin
@@ -369,7 +369,7 @@
 
 - id: nakama
   word: 仲間[なかま]
-  meaning: companion, one's group, fellow
+  meaning: one's group, the people one does something with; teammate, friend
   sentence: いい{仲間[なかま]}ができてよかったね。
   translation: I'm glad you've found a good group of friends.
   voice: mature-male

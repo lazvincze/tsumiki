@@ -95,7 +95,7 @@
   word: ごま
   meaning: sesame
   sentence: "{ごま}を入[い]れるともっと美味[おい]しくなるよ。"
-  translation: It gets even tastier if you add sesame.
+  translation: It tastes even better if you add sesame seeds.
   voice: mature-female
 
 - id: saizu
@@ -204,7 +204,7 @@
 
 - id: daigakusei
   word: 大学生[だいがくせい]
-  meaning: university student
+  meaning: college student, university student
   sentence: え、まだ{大学生[だいがくせい]}なの？
   translation: Wait, you're still in college?
   voice: female
@@ -315,7 +315,7 @@
 
 - id: youchien
   word: 幼稚園[ようちえん]
-  meaning: kindergarten
+  meaning: kindergarten, preschool (ages 3 to 5)
   sentence: この子[こ]は来年[らいねん]から{幼稚園[ようちえん]}です。
   translation: This one starts kindergarten next year.
   voice: mature-male

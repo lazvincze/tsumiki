@@ -125,7 +125,7 @@
 
 - id: kaiin
   word: 会員[かいいん]
-  meaning: member
+  meaning: member (registered, of a gym, a store …)
   sentence: "{会員[かいいん]}カードはお持[も]ちですか？"
   translation: Do you have a membership card?
   voice: male
@@ -259,7 +259,7 @@
   word: スピード
   meaning: speed
   sentence: もう少[すこ]し{スピード}落[お]とせない？
-  translation: Can't you slow down a little?
+  translation: Could you slow down a little?
   source: tatoeba:11351894
   voice: mature-female
 

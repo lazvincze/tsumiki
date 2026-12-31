@@ -111,7 +111,7 @@
   word: 本人[ほんにん]
   meaning: the person in question
   sentence: "{本人[ほんにん]}に聞[き]いてみたら？"
-  translation: Why don't you ask the person themselves?
+  translation: Why don't you ask the person directly?
   voice: mature-female
 
 - id: kekkonshiki
@@ -156,7 +156,7 @@
   type: godan
   meaning: to laugh, to smile
   sentence: そんなに{笑[わら]わないで}よ。
-  translation: Don't laugh at me like that.
+  translation: Don't laugh so hard!
   voice: female
 
 - id: michi
@@ -184,8 +184,9 @@
   word: 病院[びょういん]
   meaning: hospital, clinic
   sentence: "{病院[びょういん]}には行[い]ったの？"
-  translation: Did you go to the hospital?
+  translation: Did you go to the doctor?
   voice: mature-female
+  note: 病院に行く often just means "to go to the doctor".
 
 - id: tochuu
   word: 途中[とちゅう]
@@ -213,7 +214,7 @@
   word: あんな
   meaning: that kind of, like that (often critical)
   sentence: "{あんな}男[おとこ]、嫌[きら]い。"
-  translation: I don't like men like that.
+  translation: I can't stand guys like that.
   source: tatoeba:10635049
   voice: mature-female
 
@@ -362,9 +363,9 @@
 
 - id: senpai
   word: 先輩[せんぱい]
-  meaning: senior (at school or work)
+  meaning: someone who started before you (at school, work or a club)
   sentence: 大学[だいがく]の{先輩[せんぱい]}に教[おし]えてもらった。
-  translation: Someone ahead of me at my university told me about it.
+  translation: Someone a few years ahead of me in college told me about it.
   voice: female
 
 - id: moshikashite

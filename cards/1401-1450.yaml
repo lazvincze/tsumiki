@@ -101,7 +101,7 @@
   word: そば
   meaning: beside, by one's side; near
   sentence: ずっと{そば}にいてね。
-  translation: Stay by my side, okay?
+  translation: Always stay by my side, OK?
   voice: male
   sentence_accent: ズット ソ＼バニ イテネ
 
@@ -150,7 +150,7 @@
   type: ichidan
   meaning: to heat up, to warm up
   sentence: こちら、{温[あたた]めます}か？
-  translation: Shall I heat this up for you?
+  translation: Would you like this heated up?
   source: tatoeba:2806584
   voice: mature-male
 
@@ -243,7 +243,7 @@
   word: きちんと
   meaning: neatly, properly (a bit more formal than ちゃんと)
   sentence: 部屋[へや]は{きちんと}片付[かたづ]けてね。
-  translation: Tidy your room properly.
+  translation: Clean up your room properly, OK?
   voice: mature-male
 
 - id: sewa
@@ -251,7 +251,7 @@
   type: suru
   meaning: looking after, taking care of (a person, an animal)
   sentence: 子供[こども]の{世話[せわ]}で忙[いそが]しくて。
-  translation: I'm busy looking after the kids.
+  translation: I've been so busy looking after the kids…
   voice: mature-female
 
 - id: soosu
@@ -260,6 +260,7 @@
   sentence: "{ソース}はかける？"
   translation: Do you want sauce on it?
   voice: male
+  note: On its own, it usually means a brown sauce similar to Worcestershire sauce, not soy sauce.
 
 - id: ninjin
   word: 人参[にんじん]
@@ -277,9 +278,9 @@
 
 - id: bunshou
   word: 文章[ぶんしょう]
-  meaning: writing, text, sentences
+  meaning: writing, text, passage
   sentence: この{文章[ぶんしょう]}、誰[だれ]が書[か]いたの？
-  translation: Who wrote this text?
+  translation: Who wrote this passage?
   voice: mature-male
 
 - id: tenkiyohou
@@ -370,6 +371,7 @@
   translation: It's raining, so we can't do the laundry.
   voice: female
   sentence_accent: ア＼メダカラ センタクデキ＼ナイネ
+  sentence_note: In Japan, laundry is usually hung outside to dry.
 
 - id: dansu
   word: ダンス

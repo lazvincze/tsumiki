@@ -56,7 +56,7 @@
   word: 草[くさ]
   meaning: grass, weeds
   sentence: 庭[にわ]の{草[くさ]}を取[と]らないと。
-  translation: I have to pull the weeds in the garden.
+  translation: I have to pull the weeds in the yard.
   voice: mature-female
   note: On the internet, 草 means "lol".
 
@@ -78,7 +78,7 @@
 
 - id: shifuto
   word: シフト
-  meaning: (work) shift
+  meaning: (work) shift; shift schedule
   sentence: 来週[らいしゅう]の{シフト}、もう出[で]た？
   translation: Is the shift schedule for next week out yet?
   voice: female
@@ -113,6 +113,7 @@
   translation: It was such a shock.
   source: tatoeba:12698894
   voice: mature-male
+  note: Also said about being hurt or disappointed, even by small things.
 
 - id: yakunitatsu
   word: 役[やく]に立[た]つ
@@ -350,7 +351,7 @@
   word: 長袖[ながそで]
   meaning: long sleeves
   sentence: 今日[きょう]は{長袖[ながそで]}の方[ほう]がいいよ。
-  translation: You'd better wear long sleeves today.
+  translation: You should wear long sleeves today.
   voice: female
 
 - id: ichibu

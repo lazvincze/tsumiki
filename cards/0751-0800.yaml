@@ -33,8 +33,9 @@
   word: しっかり
   meaning: firmly, properly, well
   sentence: 朝[あさ]は{しっかり}食[た]べた方[ほう]がいいよ。
-  translation: You should eat well in the morning.
+  translation: You should eat a good breakfast.
   voice: mature-male
+  note: しっかりして！ means "pull yourself together!". Someone who is しっかりしてる is reliable.
 
 - id: chikara
   word: 力[ちから]
@@ -116,7 +117,7 @@
 
 - id: katai
   word: 硬[かた]い
-  meaning: hard, tough
+  meaning: hard (not soft), stiff; tough (meat)
   sentence: この肉[にく]、ちょっと{硬[かた]い}ね。
   translation: This meat is a bit tough.
   voice: mature-female
@@ -150,7 +151,7 @@
   type: na
   meaning: possible
   sentence: 明日[あした]までって{可能[かのう]}ですか？
-  translation: Would by tomorrow be possible?
+  translation: Would it be possible by tomorrow?
   voice: mature-male
 
 - id: shiryou
@@ -265,7 +266,7 @@
   type: ichidan
   meaning: to divide, to share
   sentence: みんなで{分[わ]けよう}。
-  translation: Let's share it among everyone.
+  translation: Let's all share it.
   voice: mature-male
   sentence_accent: ミンナ＼デ ワケヨ＼オ
 
@@ -280,7 +281,7 @@
   word: 一生懸命[いっしょうけんめい]
   meaning: as hard as one can, with all one's might
   sentence: "{一生[いっしょう]懸命[けんめい]}練習[れんしゅう]したのに！"
-  translation: And I practiced so hard!
+  translation: But I practiced so hard!
   voice: male
   sentence_note: "のに at the end shows regret or annoyance: \"even though …\"."
 
@@ -342,7 +343,7 @@
   word: 普段[ふだん]
   meaning: usually, normally
   sentence: "{普段[ふだん]}はお酒[さけ]飲[の]まないんだけど。"
-  translation: I don't usually drink alcohol.
+  translation: I don't usually drink, but…
   voice: male
 
 - id: musume

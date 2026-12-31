@@ -68,8 +68,9 @@
   word: おかげ
   meaning: thanks to
   sentence: 全部[ぜんぶ]、先生[せんせい]の{おかげ}です。
-  translation: It's all thanks to my teacher.
+  translation: It's all thanks to you.
   voice: male
+  sentence_note: Said to a teacher or a doctor. Japanese uses titles and names where English says "you".
 
 - id: kau-pet
   word: 飼[か]う
@@ -122,7 +123,7 @@
   type: godan
   meaning: to be a big help; to be saved, to survive
   sentence: 手伝[てつだ]ってくれて{助[たす]かった}よ。
-  translation: Thanks for helping me out. You saved me.
+  translation: Thanks for helping me out. That was a big help.
   voice: mature-female
 
 - id: tataku
@@ -269,7 +270,7 @@
   word: 責任[せきにん]
   meaning: responsibility
   sentence: 全部[ぜんぶ]私[わたし]の{責任[せきにん]}です。
-  translation: It's all my responsibility.
+  translation: I take full responsibility.
   source: tatoeba:4864773
   voice: female
 
@@ -297,7 +298,7 @@
 
 - id: menkyo
   word: 免許[めんきょ]
-  meaning: license
+  meaning: license (on its own usually a driver's license)
   sentence: うん、{免許[めんきょ]}は持[も]ってるよ。
   translation: Yeah, I have a license.
   voice: male
@@ -312,16 +313,16 @@
 
 - id: kaikei
   word: 会計[かいけい]
-  meaning: the bill; paying, accounting
+  meaning: the check, the bill; paying, accounting
   sentence: お{会計[かいけい]}は一緒[いっしょ]でいいですか？
-  translation: Is it okay to put it all on one bill?
+  translation: Will you be paying together?
   voice: mature-female
 
 - id: betsubetsu
   word: 別々[べつべつ]
   meaning: separate, separately
   sentence: 会計[かいけい]は{別々[べつべつ]}でお願[ねが]いします。
-  translation: Separate bills, please.
+  translation: Separate checks, please.
   voice: male
   note: Mostly used as 別々に and, before a noun, 別々の.
 

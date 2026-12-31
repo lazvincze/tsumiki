@@ -25,7 +25,7 @@
   type: suru
   meaning: failure, mistake
   sentence: "{失敗[しっぱい]}しても大丈夫[だいじょうぶ]だよ。"
-  translation: It's OK if you fail.
+  translation: It's OK if you mess up.
   voice: mature-female
 
 - id: tanoshimi
@@ -39,12 +39,12 @@
   word: 南[みなみ]
   meaning: south
   sentence: もっと{南[みなみ]}に行[い]けば暖[あたた]かいよ。
-  translation: It's warm if you go further south.
+  translation: It's warmer if you go farther south.
   voice: male
 
 - id: chinamini
   word: ちなみに
-  meaning: incidentally, just for reference
+  meaning: by the way, incidentally (adds to the topic, while ところで changes it)
   sentence: "{ちなみに}、これはいくらだったの？"
   translation: Just out of curiosity, how much was this?
   voice: female
@@ -157,7 +157,7 @@
   word: 夕飯[ゆうはん]
   meaning: dinner, supper
   sentence: 今日[きょう]の{夕飯[ゆうはん]}、何[なに]？
-  translation: What's for dinner today?
+  translation: What's for dinner tonight?
   voice: male
 
 - id: heta
@@ -228,7 +228,7 @@
   type: na
   meaning: not good at, not fond of
   sentence: 運動[うんどう]はちょっと{苦手[にがて]}なんだよね。
-  translation: I'm not much good at sports.
+  translation: I'm not very good at sports.
   voice: male
 
 - id: hipparu
@@ -282,7 +282,7 @@
   word: コンビニ
   meaning: convenience store
   sentence: ちょっと{コンビニ}行[い]ってくるね。
-  translation: I'm going to the convenience store.
+  translation: I'm just going to the convenience store. Be right back.
   source: tatoeba:3335510
   voice: male
 
@@ -328,7 +328,7 @@
   word: バナナ
   meaning: banana
   sentence: "{バナナ}、もう黒[くろ]くなってるよ。"
-  translation: The bananas have already gone black.
+  translation: The bananas have already turned black.
   voice: mature-female
 
 - id: mimi
