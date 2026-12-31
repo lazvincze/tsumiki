@@ -144,7 +144,7 @@ at their natural speed.
   (家 for うち, 象 for ゾウ) are fine. Otherwise switch the card to another voice if
   the sentence allows it, which solves most cases. Weak sounds at the start: まお が, き, ば, ぱ, ぴ,
   ぺ, ら and り; にせ ら, り, る and れ; 金苗 ら, り, れ (like な), ば and む; 銀芽 ち, つ and り.
-  Inside a sentence 金苗 says す before て weakly (捨てれば like してれば).
+  Inside a sentence 金苗 says す before て weakly (捨てれば like してれば). Its high ぬ can sound like な (息抜き).
 - **The same mistake in most takes** (月 like 好き, 剥く like 抜く) is a weakness of the voice, so more takes
   rarely help. Compare all voices that fit the sentence, and count how many takes of each are understood.
 - **A new clip must not be worse than the old one.** Compare both before replacing a clip that is
