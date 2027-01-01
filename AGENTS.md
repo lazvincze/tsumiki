@@ -182,7 +182,7 @@ at their natural speed.
   each commit to one topic.
 - After changing templates or `build.py`, test an import into a throwaway
   collection with the `anki` Python package, installed outside this project's
-  `.venv`.
+  `.venv`. If the look of the cards changes, or the card `asobu`, renew the pictures in `docs/` as well.
 - **Versions:** when the user wants a new version, raise `version` and `date` in
   `deck.yaml`, build, commit and add a Git tag (`v1.1`). Use 1.1, 1.2 and so on for
   corrections and new words, 2.0 only for something big such as a new subdeck.

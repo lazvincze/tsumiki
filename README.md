@@ -5,6 +5,11 @@ conversation, where each example sentence uses only words you have already learn
 
 積み木 (*tsumiki*) means "building blocks": every sentence builds on the words before it.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/card-dark.png">
+  <img src="docs/card.png" width="900" alt="The card for 遊ぶ. The Reading front shows the word and the sentence 明日、うちに遊びに来ない？. The Listening front only has two play buttons. The back of both adds the readings, the verb forms, the meaning, the translation (Do you want to come over to my place tomorrow?) and a short note.">
+</picture>
+
 **Status:** complete, with 2,754 words, two cards each, and audio for every word and
 sentence.
 
@@ -23,6 +28,25 @@ new version adds a field to the cards, set two options in Anki's import window:
 turn on "Merge note types" and set "Update notes" to "Always".
 
 The deck description in Anki shows which version you have imported.
+
+## How it was made
+
+I am a software engineer learning Japanese, and I made this deck with AI for my own study. In
+other decks, I often ran into sentences with several words I didn't know yet, and the difficulty
+went up and down. Here, a script checks every sentence for unknown words, so there are no
+exceptions.
+
+AI wrote the meanings, the translations, the notes and most of the sentences. This is how they
+were checked:
+
+- Several AI models reviewed the cards in several rounds, one of them only for natural Japanese
+  and one only for the English translations. I also checked part of the cards myself and chose
+  the voices by ear. About 700 sentences were rewritten.
+- The pitch accent of the words was compared with a dictionary (UniDic), and the accent of over
+  300 sentences was corrected.
+- Every recording was checked with speech recognition, and unclear ones were recorded again.
+
+[Sources](#sources) lists where the words, sentences and voices come from.
 
 ## Who it is for
 
@@ -99,6 +123,7 @@ Then import `build/tsumiki.apkg` into Anki (File > Import).
 | `deck.yaml` | Version, deck names and IDs |
 | `templates/` | Card HTML and CSS (both subdecks share `back.html`) |
 | `media/` | Audio clips, made by `tools/make_audio.py` |
+| `docs/` | The card picture in this README |
 | `build.py` | Checks the cards and writes `build/tsumiki.apkg` |
 | `check.py` | Checks that sentences only use words taught so far |
 | `forms.py` | Builds the verb forms shown on the back |
