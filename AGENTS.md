@@ -6,6 +6,10 @@ sentence uses only its new word and words taught earlier. The learner wants to f
 grammar (particles, word order), but no vocabulary at all, not even はい or numbers.
 README.md covers setup, the card format and data sources.
 
+"The user" in this file is the maintainer, `lazvincze` on GitHub. If you work for someone else, the
+card rules apply to you too, but work in a fork and open a pull request. Do not push to `main`,
+change the version or make a release.
+
 ## Commands
 
 ```bash
@@ -174,7 +178,7 @@ at their natural speed.
 
 ## Conventions
 
-- Commit and push to `main` whenever it makes sense, without asking first. Keep
+- For the maintainer: commit and push to `main` whenever it makes sense, without asking first. Keep
   each commit to one topic.
 - After changing templates or `build.py`, test an import into a throwaway
   collection with the `anki` Python package, installed outside this project's
@@ -185,4 +189,6 @@ at their natural speed.
   Then create a GitHub release for the tag with `build/tsumiki.apkg`, because the download link in
   README.md points to the latest release. The repository and the deck are public: never move a tag,
   replace the file in a release or rewrite pushed commits.
+- **AnkiWeb:** the user shares each version there by hand, from Anki. Every update hides the deck's page for
+  24 hours, so collect small corrections and release them together.
 - Keep README.md up to date, including the word count under "Status".
