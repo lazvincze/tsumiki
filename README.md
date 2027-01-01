@@ -5,10 +5,12 @@ conversation, where each example sentence uses only words you have already learn
 
 積み木 (*tsumiki*) means "building blocks": every sentence builds on the words before it.
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/card-dark.png">
   <img src="docs/card.png" width="900" alt="The card for 遊ぶ. The Reading front shows the word and the sentence 明日、うちに遊びに来ない？. The Listening front only has two play buttons. The back of both adds the readings, the verb forms, the meaning, the translation (Do you want to come over to my place tomorrow?) and a short note.">
 </picture>
+</p>
 
 **Status:** complete, with 2,754 words, two cards each, and audio for every word and
 sentence.
