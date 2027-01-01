@@ -37,7 +37,7 @@ of everything said.
 ## How it works
 
 - **One new word at a time.** A sentence contains its new word plus earlier ones.
-- **Two ways to practise**, each in its own subdeck: *Reading* (the front shows the word and
+- **Two ways to practice**, each in its own subdeck: *Reading* (the front shows the word and
   its sentence) and *Listening* (the front only plays their audio). See
   [Suggested way to study](#suggested-way-to-study).
 - **Natural spelling.** Words appear in their most common form, in kanji or kana.
@@ -73,7 +73,11 @@ Some tips that help either way:
 - If reviews pile up, pause new cards for a while: in the options of the subdeck, set
   "New cards/day" to 0 for "This deck".
 
-Found a mistake or a sentence that sounds unnatural? Please open an issue on GitHub.
+## Feedback
+
+Found a mistake, a sentence that sounds unnatural or audio that is hard to understand? Please
+[open an issue](https://github.com/lazvincze/tsumiki/issues) and name the word, so that the card
+is easy to find.
 
 ## Build the deck
 
@@ -222,7 +226,7 @@ and slow without one.
   金苗 and 銀芽 have their [own terms](https://aiseiyou.com/), all others are under the Aivis
   Common Model License (ACML) 1.0.
 
-## Licence
+## License
 
 - **Code** (everything except `cards/` and `media/`): [MIT](LICENSE).
 - **Cards** (`cards/`): [CC BY 4.0](cards/LICENSE). Credit "Tsumiki" with a link to this
