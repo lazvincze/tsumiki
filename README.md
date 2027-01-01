@@ -10,9 +10,13 @@ sentence.
 
 ## Download
 
-Download [tsumiki.apkg](https://github.com/lazvincze/tsumiki/releases/latest/download/tsumiki.apkg)
-(about 90 MB) and import it into Anki: File > Import on a computer, or open the file with
-Anki on your phone. See [Suggested way to study](#suggested-way-to-study) for how to start.
+Get the deck from [AnkiWeb](https://ankiweb.net/shared/info/906789010), or download
+[tsumiki.apkg](https://github.com/lazvincze/tsumiki/releases/latest/download/tsumiki.apkg)
+from GitHub (about 90 MB). Both are the same deck, but the AnkiWeb page can be unavailable for a
+day after an update.
+
+Import the file into Anki: File > Import on a computer, or open it with Anki on your phone. See
+[Suggested way to study](#suggested-way-to-study) for how to start.
 
 Importing a newer version updates your cards and keeps your review history. If a
 new version adds a field to the cards, set two options in Anki's import window:
